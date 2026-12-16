@@ -93,6 +93,11 @@
 | 084 | 모래 위의 질주 | Samba Funk / 하드 보사 리듬·펑크 기타·브라스, 카니발 | 2분 47초 (167초) | [084-samba-funk-carnival.mp3](tracks/084-samba-funk-carnival.mp3) | 2026-12-17 |
 | 085 | 별빛 유적의 모험 | Game Orchestral / 현악 스타카토·브라스 팡파르·팀파니, 유적 탐험 | 2분 16초 (136초) | [085-ruins-adventure-orchestra.mp3](tracks/085-ruins-adventure-orchestra.mp3) | 2026-12-17 |
 | 086 | 겨울 기차역 | Cello & Piano Duo / 첼로·피아노 실내악, 겨울 플랫폼 | 2분 46초 (166초) | [086-winter-station-cello-piano.mp3](tracks/086-winter-station-cello-piano.mp3) | 2026-12-17 |
+| 087 | 안개 연못의 왈츠 | Harp Solo / 콘서트 하프 독주, 안개 낀 연못 | 2분 28초 (148초) | [087-misty-pond-harp-solo.mp3](tracks/087-misty-pond-harp-solo.mp3) | 2026-12-17 |
+| 088 | 항구의 축제 | Steel Pan Calypso / 스틸팬·콩가·오프비트 기타, 항구의 축제 | 2분 37초 (157초) | [088-harbor-calypso-steelpan.mp3](tracks/088-harbor-calypso-steelpan.mp3) | 2026-12-17 |
+| 089 | 느린 파도 | Reggae Dub / 오프비트 스캥크 기타·원드롭 드럼, 느린 오후 | 2분 51초 (171초) | [089-slow-wave-reggae-dub.mp3](tracks/089-slow-wave-reggae-dub.mp3) | 2026-12-17 |
+| 090 | 비 오는 밤 카페 | Deep Lo-Fi Cafe / 빗소리·로즈 피아노·테이프 히스 | 2분 40초 (160초) | [090-rainy-night-cafe-deep-lofi.mp3](tracks/090-rainy-night-cafe-deep-lofi.mp3) | 2026-12-17 |
+| 091 | 하얀 방의 마림바 | Minimal Marimba & Vibraphone / 마림바·비브라폰 반복 패턴 | 2분 41초 (161초) | [091-white-room-marimba-vibraphone.mp3](tracks/091-white-room-marimba-vibraphone.mp3) | 2026-12-17 |
 
 ## 폴더 구조
 
@@ -185,7 +190,12 @@ music-library/
     ├── 083-underwater-city-ambient-dub.mp3
     ├── 084-samba-funk-carnival.mp3
     ├── 085-ruins-adventure-orchestra.mp3
-    └── 086-winter-station-cello-piano.mp3
+    ├── 086-winter-station-cello-piano.mp3
+    ├── 087-misty-pond-harp-solo.mp3
+    ├── 088-harbor-calypso-steelpan.mp3
+    ├── 089-slow-wave-reggae-dub.mp3
+    ├── 090-rainy-night-cafe-deep-lofi.mp3
+    └── 091-white-room-marimba-vibraphone.mp3
 ```
 
 ## 파일 이름 규칙
