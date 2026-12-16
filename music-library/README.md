@@ -63,6 +63,11 @@
 | 054 | 먼지 낀 오솔길 | Americana Western / 리버브 클린 기타·트레몰로, 석양의 길 | 2분 46초 (166초) | [054-dusty-trail-western.mp3](tracks/054-dusty-trail-western.mp3) | 2026-12-17 |
 | 055 | 궤도를 도는 빛 | Berlin School / 모듈러 신스 아르페지오, 우주의 궤도 | 2분 53초 (173초) | [055-orbiting-light.mp3](tracks/055-orbiting-light.mp3) | 2026-12-17 |
 | 056 | 금요일 밤의 스윙 | Big Band Swing / 브라스 섹션·색소폰 솔로, 금요일 밤 | 2분 38초 (158초) | [056-friday-night-swing.mp3](tracks/056-friday-night-swing.mp3) | 2026-12-17 |
+| 057 | 겨울 아침의 유리창 | New Age Piano / 그랜드 피아노·넓은 리버브, 겨울 아침의 고요 | 2분 59초 (179초) | [057-new-age-piano-morning.mp3](tracks/057-new-age-piano-morning.mp3) | 2026-12-17 |
+| 058 | 테이프 히스의 밤 | Deep Lo-Fi Study Beat / 테이프 히스·뮤트 트럼펫, 늦은 밤의 집중 루프 | 2분 57초 (177초) | [058-deep-lofi-study-beat.mp3](tracks/058-deep-lofi-study-beat.mp3) | 2026-12-17 |
+| 059 | 라운지의 저녁 시계 | Lounge Chillhouse / 일렉트릭 피아노·나일론 기타, 호텔 라운지의 저녁 | 2분 57초 (177초) | [059-lounge-chillhouse.mp3](tracks/059-lounge-chillhouse.mp3) | 2026-12-17 |
+| 060 | 골목 끝 노을 | Indie Acoustic / 핑거피킹 기타·브러시 드럼, 해질녘 산책 | 2분 55초 (175초) | [060-indie-acoustic-walk.mp3](tracks/060-indie-acoustic-walk.mp3) | 2026-12-17 |
+| 061 | 로즈 피아노의 오후 | Electric Jazz Quartet / 펜더 로즈·클린 기타 유니슨, 비밥 그루브 | 3분 1초 (181초) | [061-electric-jazz-quartet.mp3](tracks/061-electric-jazz-quartet.mp3) | 2026-12-17 |
 
 ## 폴더 구조
 
@@ -125,7 +130,12 @@ music-library/
     ├── 053-cathedral-light.mp3
     ├── 054-dusty-trail-western.mp3
     ├── 055-orbiting-light.mp3
-    └── 056-friday-night-swing.mp3
+    ├── 056-friday-night-swing.mp3
+    ├── 057-new-age-piano-morning.mp3
+    ├── 058-deep-lofi-study-beat.mp3
+    ├── 059-lounge-chillhouse.mp3
+    ├── 060-indie-acoustic-walk.mp3
+    └── 061-electric-jazz-quartet.mp3
 ```
 
 ## 파일 이름 규칙
