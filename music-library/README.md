@@ -38,6 +38,11 @@
 | 029 | 호텔 라운지의 왈츠 | Jazz Waltz / 피아노 트리오 3박자 연주 | 3분 02초 (182초) | [029-hotel-lounge-waltz.mp3](tracks/029-hotel-lounge-waltz.mp3) | 2026-12-17 |
 | 030 | 넓은 지평선 | Cinematic / 오케스트라 시네마틱 스코어 | 2분 57초 (177초) | [030-wide-horizon-cinematic.mp3](tracks/030-wide-horizon-cinematic.mp3) | 2026-12-17 |
 | 031 | 칼림바의 아침 | World Acoustic / 칼림바·마림바, 맑은 아침 | 2분 54초 (174초) | [031-kalimba-morning-world.mp3](tracks/031-kalimba-morning-world.mp3) | 2026-12-17 |
+| 032 | 모래 위의 삼바 | Brazilian Samba / 카바키뉴·판데이루·나일론 기타 어쿠스틱 삼바 | 2분 40초 (160초) | [032-samba-de-areia.mp3](tracks/032-samba-de-areia.mp3) | 2026-12-17 |
+| 033 | 골목의 탱고 | Nuevo Tango / 반도네온·바이올린·피아노, 어두운 골목의 정서 | 2분 49초 (169초) | [033-nuevo-tango.mp3](tracks/033-nuevo-tango.mp3) | 2026-12-17 |
+| 034 | 바로크의 아침 | Baroque Chamber / 하프시코드·플룻·비올라 다 감바 실내악 | 2분 30초 (150초) | [034-baroque-morning.mp3](tracks/034-baroque-morning.mp3) | 2026-12-17 |
+| 035 | 빗소리 붐뱁 | Boom-Bap Jazz Hip-Hop / 빈티지 드럼·업라이트 베이스, 비 오는 오후 | 2분 49초 (169초) | [035-boombap-rain.mp3](tracks/035-boombap-rain.mp3) | 2026-12-17 |
+| 036 | 창밖의 비 | Ambient Soundscape / 유리창의 빗소리·천둥·신스 패드 | 2분 59초 (179초) | [036-rain-window-ambient.mp3](tracks/036-rain-window-ambient.mp3) | 2026-12-17 |
 
 ## 폴더 구조
 
@@ -75,7 +80,12 @@ music-library/
     ├── 028-dusty-rain-trip-hop.mp3
     ├── 029-hotel-lounge-waltz.mp3
     ├── 030-wide-horizon-cinematic.mp3
-    └── 031-kalimba-morning-world.mp3
+    ├── 031-kalimba-morning-world.mp3
+    ├── 032-samba-de-areia.mp3
+    ├── 033-nuevo-tango.mp3
+    ├── 034-baroque-morning.mp3
+    ├── 035-boombap-rain.mp3
+    └── 036-rain-window-ambient.mp3
 ```
 
 ## 파일 이름 규칙
