@@ -88,6 +88,11 @@
 | 079 | 동트기 전 | Uplifting Trance / 138 BPM 슈퍼소우 아르페지오 | 2분 59초 (179초) | [079-uplifting-trance-dawn.mp3](tracks/079-uplifting-trance-dawn.mp3) | 2026-12-17 |
 | 080 | 오래된 마당의 에튀드 | Classical Guitar / 나일론 기타 트레몰로·알아이레 | 2분 38초 (158초) | [080-classical-guitar-etude.mp3](tracks/080-classical-guitar-etude.mp3) | 2026-12-17 |
 | 081 | 작은 클럽의 셔플 | Hammond Organ Jazz Trio / 해먼드 오르간·재즈 기타·셔플 드럼 | 2분 59초 (179초) | [081-hammond-organ-trio.mp3](tracks/081-hammond-organ-trio.mp3) | 2026-12-17 |
+| 082 | 늦은 밤의 색소폰 | Jazz Ballad / 테너 색소폰·피아노 트리오, 밤의 재즈 바 | 2분 39초 (159초) | [082-late-night-jazz-ballad.mp3](tracks/082-late-night-jazz-ballad.mp3) | 2026-12-17 |
+| 083 | 물밑의 도시 | Ambient Dub / 깊은 서브 베이스·딜레이 코드, 물속의 도시 | 2분 46초 (166초) | [083-underwater-city-ambient-dub.mp3](tracks/083-underwater-city-ambient-dub.mp3) | 2026-12-17 |
+| 084 | 모래 위의 질주 | Samba Funk / 하드 보사 리듬·펑크 기타·브라스, 카니발 | 2분 47초 (167초) | [084-samba-funk-carnival.mp3](tracks/084-samba-funk-carnival.mp3) | 2026-12-17 |
+| 085 | 별빛 유적의 모험 | Game Orchestral / 현악 스타카토·브라스 팡파르·팀파니, 유적 탐험 | 2분 16초 (136초) | [085-ruins-adventure-orchestra.mp3](tracks/085-ruins-adventure-orchestra.mp3) | 2026-12-17 |
+| 086 | 겨울 기차역 | Cello & Piano Duo / 첼로·피아노 실내악, 겨울 플랫폼 | 2분 46초 (166초) | [086-winter-station-cello-piano.mp3](tracks/086-winter-station-cello-piano.mp3) | 2026-12-17 |
 
 ## 폴더 구조
 
@@ -175,7 +180,12 @@ music-library/
     ├── 078-shoegaze-wall-of-sound.mp3
     ├── 079-uplifting-trance-dawn.mp3
     ├── 080-classical-guitar-etude.mp3
-    └── 081-hammond-organ-trio.mp3
+    ├── 081-hammond-organ-trio.mp3
+    ├── 082-late-night-jazz-ballad.mp3
+    ├── 083-underwater-city-ambient-dub.mp3
+    ├── 084-samba-funk-carnival.mp3
+    ├── 085-ruins-adventure-orchestra.mp3
+    └── 086-winter-station-cello-piano.mp3
 ```
 
 ## 파일 이름 규칙
