@@ -98,6 +98,11 @@
 | 089 | 느린 파도 | Reggae Dub / 오프비트 스캥크 기타·원드롭 드럼, 느린 오후 | 2분 51초 (171초) | [089-slow-wave-reggae-dub.mp3](tracks/089-slow-wave-reggae-dub.mp3) | 2026-12-17 |
 | 090 | 비 오는 밤 카페 | Deep Lo-Fi Cafe / 빗소리·로즈 피아노·테이프 히스 | 2분 40초 (160초) | [090-rainy-night-cafe-deep-lofi.mp3](tracks/090-rainy-night-cafe-deep-lofi.mp3) | 2026-12-17 |
 | 091 | 하얀 방의 마림바 | Minimal Marimba & Vibraphone / 마림바·비브라폰 반복 패턴 | 2분 41초 (161초) | [091-white-room-marimba-vibraphone.mp3](tracks/091-white-room-marimba-vibraphone.mp3) | 2026-12-17 |
+| 092 | 강가의 슬라이드 | Slide Guitar Blues / 병목 슬라이드 기타·하모니카, 강가의 오후 | 2분 49초 (169초) | [092-riverside-slide-blues.mp3](tracks/092-riverside-slide-blues.mp3) | 2026-12-17 |
+| 093 | 수평선 위로 | Melodic Future Bass / 피아노·플럭 신스·808 베이스, 새벽 수평선 | 2분 51초 (171초) | [093-over-the-horizon-future-bass.mp3](tracks/093-over-the-horizon-future-bass.mp3) | 2026-12-17 |
+| 094 | 정원의 아침 | Wind Quintet / 플루트·오보에·클라리넷·호른·바순, 맑은 아침 | 2분 41초 (161초) | [094-garden-morning-woodwind-quintet.mp3](tracks/094-garden-morning-woodwind-quintet.mp3) | 2026-12-17 |
+| 095 | 파도 타는 오후 | Surf Rock / 트왱기 기타·리버브, 파도 타는 오후 | 2분 21초 (141초) | [095-wave-rider-surf-rock.mp3](tracks/095-wave-rider-surf-rock.mp3) | 2026-12-17 |
+| 096 | 골목의 클레즈머 | Klezmer / 클라리넷·아코디언·심벌로, 유대 마을의 축제 | 2분 46초 (166초) | [096-alley-klezmer-clarinet.mp3](tracks/096-alley-klezmer-clarinet.mp3) | 2026-12-17 |
 
 ## 폴더 구조
 
@@ -195,7 +200,12 @@ music-library/
     ├── 088-harbor-calypso-steelpan.mp3
     ├── 089-slow-wave-reggae-dub.mp3
     ├── 090-rainy-night-cafe-deep-lofi.mp3
-    └── 091-white-room-marimba-vibraphone.mp3
+    ├── 091-white-room-marimba-vibraphone.mp3
+    ├── 092-riverside-slide-blues.mp3
+    ├── 093-over-the-horizon-future-bass.mp3
+    ├── 094-garden-morning-woodwind-quintet.mp3
+    ├── 095-wave-rider-surf-rock.mp3
+    └── 096-alley-klezmer-clarinet.mp3
 ```
 
 ## 파일 이름 규칙
