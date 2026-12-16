@@ -18,6 +18,26 @@
 | 009 | 새벽 네 시의 편지 | Ballad / 한국어 여성 보컬, 잔잔한 새벽 감성 | 2분 36초 (156초) | [009-letter-at-four-am.mp3](tracks/009-letter-at-four-am.mp3) | 2026-12-17 |
 | 010 | 아침의 발걸음 | Indie Pop / 한국어 남성 보컬, 밝은 출근길 | 3분 00초 (180초) | [010-morning-step-indie-pop.mp3](tracks/010-morning-step-indie-pop.mp3) | 2026-12-17 |
 | 011 | 깊은 밤의 숨 | Ambient / 수면·명상용, 미니멀 첼로와 앰비언트 패드 | 2분 25초 (145초) | [011-deep-night-breath.mp3](tracks/011-deep-night-breath.mp3) | 2026-12-17 |
+| 012 | 자정의 합류 | Fusion Jazz / 7박자 일렉트릭 피아노·슬랩 베이스 연주 | 2분 44초 (164초) | [012-midnight-merge-fusion-jazz.mp3](tracks/012-midnight-merge-fusion-jazz.mp3) | 2026-12-17 |
+| 013 | 네온 아케이드 | Synthwave / 80년대 레트로 신스, 밤 드라이브 | 3분 00초 (180초) | [013-neon-arcade-synthwave.mp3](tracks/013-neon-arcade-synthwave.mp3) | 2026-12-17 |
+| 014 | 노을 테라스 | Chillout / 다운템포 칠아웃, 해질녘 휴식 | 2분 57초 (177초) | [014-sunset-terrace-chillout.mp3](tracks/014-sunset-terrace-chillout.mp3) | 2026-12-17 |
+| 015 | 숲길의 손끝 | Acoustic Fingerstyle / 핑거스타일 기타 솔로 | 2분 56초 (176초) | [015-forest-path-fingerstyle.mp3](tracks/015-forest-path-fingerstyle.mp3) | 2026-12-17 |
+| 016 | 겨울 창가의 사중주 | Chamber / 현악 4중주 실내악 | 2분 42초 (162초) | [016-winter-window-string-quartet.mp3](tracks/016-winter-window-string-quartet.mp3) | 2026-12-17 |
+| 017 | 오르골 자장가 | Lullaby / 오르골·첼레스타 자장가 연주 | 2분 28초 (148초) | [017-music-box-lullaby.mp3](tracks/017-music-box-lullaby.mp3) | 2026-12-17 |
+| 018 | 언덕 위의 지그 | Celtic Folk / 피들·틴휘슬 켈틱 연주 | 3분 02초 (182초) | [018-highland-jig-celtic-folk.mp3](tracks/018-highland-jig-celtic-folk.mp3) | 2026-12-17 |
+| 019 | 저녁의 볼레로 | Latin Acoustic / 나일론 기타 볼레로 연주 | 2분 57초 (177초) | [019-evening-bolero-latin.mp3](tracks/019-evening-bolero-latin.mp3) | 2026-12-17 |
+| 020 | 첫눈의 선율 | Neoclassical / 피아노·바이올린 네오클래식 | 2분 50초 (170초) | [020-first-snow-neoclassical.mp3](tracks/020-first-snow-neoclassical.mp3) | 2026-12-17 |
+| 021 | 깊은 집중의 흐름 | Ambient / 딥 포커스 앰비언트 사운드스케이프 | 2분 55초 (175초) | [021-deep-focus-drift.mp3](tracks/021-deep-focus-drift.mp3) | 2026-12-17 |
+| 022 | 안개 골목 | Dream Pop / 리버브 기타 드림팝 연주 | 2분 55초 (175초) | [022-foggy-alley-dream-pop.mp3](tracks/022-foggy-alley-dream-pop.mp3) | 2026-12-17 |
+| 023 | 새벽 세 시의 통화 | R&B / 한국어 여성 보컬, 늦은 밤의 그리움 | 3분 01초 (181초) | [023-three-am-call-rnb.mp3](tracks/023-three-am-call-rnb.mp3) | 2026-12-17 |
+| 024 | 종이배 | Indie Folk / 영어 남성 보컬, 어쿠스틱 포크 | 3분 00초 (180초) | [024-paper-boat-indie-folk.mp3](tracks/024-paper-boat-indie-folk.mp3) | 2026-12-17 |
+| 025 | 창가의 화분 | Acoustic Pop / 한국어 여성 보컬, 소소한 하루 | 2분 59초 (179초) | [025-window-planter-acoustic-pop.mp3](tracks/025-window-planter-acoustic-pop.mp3) | 2026-12-17 |
+| 026 | 먼 길로 가는 집 | Pop Ballad / 영어 남성 보컬, 피아노 발라드 | 3분 02초 (182초) | [026-long-way-home-ballad.mp3](tracks/026-long-way-home-ballad.mp3) | 2026-12-17 |
+| 027 | 한낮의 그루브 | Funk / 클라비넷·색소폰 펑크 그루브 연주 | 3분 01초 (181초) | [027-daylight-groove-funk.mp3](tracks/027-daylight-groove-funk.mp3) | 2026-12-17 |
+| 028 | 먼지 내린 빗소리 | Trip-Hop / 다운템포 트립합, 비 오는 밤 | 2분 59초 (179초) | [028-dusty-rain-trip-hop.mp3](tracks/028-dusty-rain-trip-hop.mp3) | 2026-12-17 |
+| 029 | 호텔 라운지의 왈츠 | Jazz Waltz / 피아노 트리오 3박자 연주 | 3분 02초 (182초) | [029-hotel-lounge-waltz.mp3](tracks/029-hotel-lounge-waltz.mp3) | 2026-12-17 |
+| 030 | 넓은 지평선 | Cinematic / 오케스트라 시네마틱 스코어 | 2분 57초 (177초) | [030-wide-horizon-cinematic.mp3](tracks/030-wide-horizon-cinematic.mp3) | 2026-12-17 |
+| 031 | 칼림바의 아침 | World Acoustic / 칼림바·마림바, 맑은 아침 | 2분 54초 (174초) | [031-kalimba-morning-world.mp3](tracks/031-kalimba-morning-world.mp3) | 2026-12-17 |
 
 ## 폴더 구조
 
@@ -35,7 +55,27 @@ music-library/
     ├── 008-fireplace-in-december.mp3
     ├── 009-letter-at-four-am.mp3
     ├── 010-morning-step-indie-pop.mp3
-    └── 011-deep-night-breath.mp3
+    ├── 011-deep-night-breath.mp3
+    ├── 012-midnight-merge-fusion-jazz.mp3
+    ├── 013-neon-arcade-synthwave.mp3
+    ├── 014-sunset-terrace-chillout.mp3
+    ├── 015-forest-path-fingerstyle.mp3
+    ├── 016-winter-window-string-quartet.mp3
+    ├── 017-music-box-lullaby.mp3
+    ├── 018-highland-jig-celtic-folk.mp3
+    ├── 019-evening-bolero-latin.mp3
+    ├── 020-first-snow-neoclassical.mp3
+    ├── 021-deep-focus-drift.mp3
+    ├── 022-foggy-alley-dream-pop.mp3
+    ├── 023-three-am-call-rnb.mp3
+    ├── 024-paper-boat-indie-folk.mp3
+    ├── 025-window-planter-acoustic-pop.mp3
+    ├── 026-long-way-home-ballad.mp3
+    ├── 027-daylight-groove-funk.mp3
+    ├── 028-dusty-rain-trip-hop.mp3
+    ├── 029-hotel-lounge-waltz.mp3
+    ├── 030-wide-horizon-cinematic.mp3
+    └── 031-kalimba-morning-world.mp3
 ```
 
 ## 파일 이름 규칙
