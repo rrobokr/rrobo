@@ -5,16 +5,16 @@
 
 ## 라이브러리 현황
 
-**001~096번, 총 100곡 완성** (2026-12-16 ~ 2026-12-17)
+**001~100번, 총 100곡 완성** (2026-12-16 ~ 2026-12-17)
 
 | 항목 | 내용 |
 |:---:|---|
-| 트랙 | 100곡 (연주곡 84곡 · 보컬곡 16곡) |
+| 트랙 | 100곡 (연주곡 80곡 · 보컬곡 20곡) |
 | 총 재생 시간 | 4시간 42분 41초 (16,961초) |
 | 트랙 폴더 용량 | 약 389MB |
-| 장르 라벨 | 87종 |
+| 장르 라벨 | 91종 |
 
-장르는 재즈·블루스, 클래식·실내악, 앰비언트·일렉트로닉, 로파이·칠아웃, 월드·라틴, 록·팝, 시네마틱까지 고루 담았고, 한국어·영어 보컬곡 16곡을 포함합니다.
+장르는 재즈·블루스, 클래식·실내악, 앰비언트·일렉트로닉, 로파이·칠아웃, 월드·라틴, 록·팝, 시네마틱까지 고루 담았고, 한국어·영어 보컬곡 20곡을 포함합니다.
 
 ## 곡 목록
 
@@ -116,10 +116,10 @@
 | 094 | 정원의 아침 | Wind Quintet / 플루트·오보에·클라리넷·호른·바순, 맑은 아침 | 2분 41초 (161초) | [094-garden-morning-woodwind-quintet.mp3](tracks/094-garden-morning-woodwind-quintet.mp3) | 2026-12-17 |
 | 095 | 파도 타는 오후 | Surf Rock / 트왱기 기타·리버브, 파도 타는 오후 | 2분 21초 (141초) | [095-wave-rider-surf-rock.mp3](tracks/095-wave-rider-surf-rock.mp3) | 2026-12-17 |
 | 096 | 골목의 클레즈머 | Klezmer / 클라리넷·아코디언·심벌로, 유대 마을의 축제 | 2분 46초 (166초) | [096-alley-klezmer-clarinet.mp3](tracks/096-alley-klezmer-clarinet.mp3) | 2026-12-17 |
-| 097 | 새벽 다섯 시의 창 | Folk Ballad / 한국어 여성 보컬, 기타·피아노, 겨울 새벽 | 3분 0초 (180초) | [097-five-am-snow-window.mp3](tracks/097-five-am-snow-window.mp3) | 2026-12-17 |
-| 098 | 복도 끝 불빛 | Indie Rock / 한국어 남성 보컬, 드라이브 기타·라이브 드럼 | 3분 2초 (182초) | [098-corridor-light-indie-rock.mp3](tracks/098-corridor-light-indie-rock.mp3) | 2026-12-17 |
-| 099 | Closing Time | Jazz Vocal / 영어 여성 보컬, 업라이트 베이스·브러시 드럼 | 3분 0초 (180초) | [099-closing-time-jazz-vocal.mp3](tracks/099-closing-time-jazz-vocal.mp3) | 2026-12-17 |
-| 100 | 우리의 겨울 | Pop Duet / 한국어 남녀 보컬 듀엣, 기타·스트링, 포근한 겨울밤 | 3분 0초 (180초) | [100-our-winter-pop-duet.mp3](tracks/100-our-winter-pop-duet.mp3) | 2026-12-17 |
+| 097 | 새벽 다섯 시의 창 | Folk Ballad / 한국어 여성 보컬, 기타·피아노, 겨울 새벽 | 3분 00초 (180초) | [097-five-am-snow-window.mp3](tracks/097-five-am-snow-window.mp3) | 2026-12-17 |
+| 098 | 복도 끝 불빛 | Indie Rock / 한국어 남성 보컬, 드라이브 기타·라이브 드럼 | 3분 02초 (182초) | [098-corridor-light-indie-rock.mp3](tracks/098-corridor-light-indie-rock.mp3) | 2026-12-17 |
+| 099 | Closing Time | Jazz Vocal / 영어 여성 보컬, 업라이트 베이스·브러시 드럼 | 3분 00초 (180초) | [099-closing-time-jazz-vocal.mp3](tracks/099-closing-time-jazz-vocal.mp3) | 2026-12-17 |
+| 100 | 우리의 겨울 | Pop Duet / 한국어 남녀 보컬 듀엣, 기타·스트링, 포근한 겨울밤 | 3분 00초 (180초) | [100-our-winter-pop-duet.mp3](tracks/100-our-winter-pop-duet.mp3) | 2026-12-17 |
 
 ## 폴더 구조
 
