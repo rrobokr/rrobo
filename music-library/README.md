@@ -58,6 +58,11 @@
 | 049 | Slow Motion Winter | R&B / 영어 남성 보컬, 느린 겨울밤의 여유 | 3분 00초 (180초) | [049-slow-motion-winter.mp3](tracks/049-slow-motion-winter.mp3) | 2026-12-17 |
 | 050 | Sunday Afternoon | Bossa Nova / 영어 여성 보컬, 비 오는 일요일 오후 | 3분 00초 (180초) | [050-sunday-afternoon-bossa.mp3](tracks/050-sunday-afternoon-bossa.mp3) | 2026-12-17 |
 | 051 | 활짝 열린 오후 | Afro-Cuban Son / 콩가·트레스·트럼펫, 오후의 경쾌한 리듬 | 2분 50초 (170초) | [051-afro-cuban-son.mp3](tracks/051-afro-cuban-son.mp3) | 2026-12-17 |
+| 052 | 민들레 길 | Bluegrass / 밴조·만돌린·피들, 봄 들길의 발걸음 | 2분 31초 (151초) | [052-dandelion-bluegrass.mp3](tracks/052-dandelion-bluegrass.mp3) | 2026-12-17 |
+| 053 | 대성당의 빛 | Pipe Organ & Strings / 파이프 오르간·현악, 대성당의 울림 | 2분 50초 (170초) | [053-cathedral-light.mp3](tracks/053-cathedral-light.mp3) | 2026-12-17 |
+| 054 | 먼지 낀 오솔길 | Americana Western / 리버브 클린 기타·트레몰로, 석양의 길 | 2분 46초 (166초) | [054-dusty-trail-western.mp3](tracks/054-dusty-trail-western.mp3) | 2026-12-17 |
+| 055 | 궤도를 도는 빛 | Berlin School / 모듈러 신스 아르페지오, 우주의 궤도 | 2분 53초 (173초) | [055-orbiting-light.mp3](tracks/055-orbiting-light.mp3) | 2026-12-17 |
+| 056 | 금요일 밤의 스윙 | Big Band Swing / 브라스 섹션·색소폰 솔로, 금요일 밤 | 2분 38초 (158초) | [056-friday-night-swing.mp3](tracks/056-friday-night-swing.mp3) | 2026-12-17 |
 
 ## 폴더 구조
 
@@ -115,7 +120,12 @@ music-library/
     ├── 048-winter-walk-duet.mp3
     ├── 049-slow-motion-winter.mp3
     ├── 050-sunday-afternoon-bossa.mp3
-    └── 051-afro-cuban-son.mp3
+    ├── 051-afro-cuban-son.mp3
+    ├── 052-dandelion-bluegrass.mp3
+    ├── 053-cathedral-light.mp3
+    ├── 054-dusty-trail-western.mp3
+    ├── 055-orbiting-light.mp3
+    └── 056-friday-night-swing.mp3
 ```
 
 ## 파일 이름 규칙
