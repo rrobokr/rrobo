@@ -73,6 +73,11 @@
 | 064 | 눈의 성으로 | Fantasy Orchestral / 하프·호른·팀파니, 웅장한 여정 | 2분 59초 (179초) | [064-fantasy-orchestra-theme.mp3](tracks/064-fantasy-orchestra-theme.mp3) | 2026-12-17 |
 | 065 | 빈 주차장 | Minimal Techno / 122 BPM 스타카토 신스·필터 스윕, 새벽의 반복 | 2분 53초 (173초) | [065-minimal-techno-loop.mp3](tracks/065-minimal-techno-loop.mp3) | 2026-12-17 |
 | 066 | 사바나의 발자국 | Ethnic Percussion & Wood Flute / 젬베·우드플룻·칼림바 | 2분 59초 (179초) | [066-ethnic-percussion-flute.mp3](tracks/066-ethnic-percussion-flute.mp3) | 2026-12-17 |
+| 067 | 시골 도로의 오후 | Country Acoustic / 페달 스틸·워킹 베이스, 소박한 오후 | 2분 57초 (177초) | [067-country-acoustic-afternoon.mp3](tracks/067-country-acoustic-afternoon.mp3) | 2026-12-17 |
+| 068 | 늦은 밤의 그루브 | Neo Soul / 로즈 피아노·레이지 드럼, 따뜻한 그루브 | 2분 58초 (178초) | [068-neo-soul-groove.mp3](tracks/068-neo-soul-groove.mp3) | 2026-12-17 |
+| 069 | 깊은 정적 | Crystal Singing Bowl Meditation / 크리스탈 볼·윈드차임, 호흡 명상 | 2분 53초 (173초) | [069-crystal-singing-bowl.mp3](tracks/069-crystal-singing-bowl.mp3) | 2026-12-17 |
+| 070 | 작은 카페의 왈츠 | Accordion Waltz / 3/4 뮤제트 아코디언·어쿠스틱 기타 | 3분 0초 (180초) | [070-accordion-waltz-cafe.mp3](tracks/070-accordion-waltz-cafe.mp3) | 2026-12-17 |
+| 071 | 밤의 질주 | Modern Rock Instrumental / 드라이브 기타 리프·라이브 드럼 | 3분 0초 (180초) | [071-modern-rock-drive.mp3](tracks/071-modern-rock-drive.mp3) | 2026-12-17 |
 
 ## 폴더 구조
 
@@ -145,7 +150,12 @@ music-library/
     ├── 063-tropical-house-sunlight.mp3
     ├── 064-fantasy-orchestra-theme.mp3
     ├── 065-minimal-techno-loop.mp3
-    └── 066-ethnic-percussion-flute.mp3
+    ├── 066-ethnic-percussion-flute.mp3
+    ├── 067-country-acoustic-afternoon.mp3
+    ├── 068-neo-soul-groove.mp3
+    ├── 069-crystal-singing-bowl.mp3
+    ├── 070-accordion-waltz-cafe.mp3
+    └── 071-modern-rock-drive.mp3
 ```
 
 ## 파일 이름 규칙
