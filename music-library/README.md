@@ -48,6 +48,11 @@
 | 039 | 여름밤 신스팝 | Synthpop / 아날로그 신스 리드·드럼 머신, 여름밤의 설렘 | 2분 45초 (165초) | [039-summer-night-synthpop.mp3](tracks/039-summer-night-synthpop.mp3) | 2026-12-17 |
 | 040 | 새벽 다섯 시의 클럽 | House / 120 BPM 클럽 댄스, 동트는 새벽의 여운 | 2분 58초 (178초) | [040-deep-house-dawn.mp3](tracks/040-deep-house-dawn.mp3) | 2026-12-17 |
 | 041 | 픽셀 모험 | Chiptune / 8비트 사각파·게임풍 드럼, 모험의 시작 | 2분 20초 (140초) | [041-pixel-adventure.mp3](tracks/041-pixel-adventure.mp3) | 2026-12-17 |
+| 042 | 달빛 가야금 | Gugak Fusion / 가야금·대금·장구와 모던 신스 비트 | 2분 54초 (174초) | [042-moonlight-gayageum.mp3](tracks/042-moonlight-gayageum.mp3) | 2026-12-17 |
+| 043 | 눈 내리는 정원 | Japanese Acoustic / 펜타토닉 어쿠스틱 기타·고토, 겨울 정원 | 2분 40초 (160초) | [043-snow-garden-pentatonic.mp3](tracks/043-snow-garden-pentatonic.mp3) | 2026-12-17 |
+| 044 | 붉은 노을의 플라멩코 | Flamenco Guitar / 라스게아도·트레몰로, 카혼과 박수 | 3분 01초 (181초) | [044-red-sunset-flamenco.mp3](tracks/044-red-sunset-flamenco.mp3) | 2026-12-17 |
+| 045 | 겨울 재즈 캐롤 | Winter Jazz Carol / 피아노 트리오·벨·스트링 오리지널 겨울 연주곡 | 2분 49초 (169초) | [045-winter-jazz-carol.mp3](tracks/045-winter-jazz-carol.mp3) | 2026-12-17 |
+| 046 | 십이월의 너에게 | Ballad / 한국어 여성 보컬, 겨울밤의 그리움 | 3분 01초 (181초) | [046-to-you-in-december.mp3](tracks/046-to-you-in-december.mp3) | 2026-12-17 |
 
 ## 폴더 구조
 
@@ -95,7 +100,12 @@ music-library/
     ├── 038-open-field-postrock.mp3
     ├── 039-summer-night-synthpop.mp3
     ├── 040-deep-house-dawn.mp3
-    └── 041-pixel-adventure.mp3
+    ├── 041-pixel-adventure.mp3
+    ├── 042-moonlight-gayageum.mp3
+    ├── 043-snow-garden-pentatonic.mp3
+    ├── 044-red-sunset-flamenco.mp3
+    ├── 045-winter-jazz-carol.mp3
+    └── 046-to-you-in-december.mp3
 ```
 
 ## 파일 이름 규칙
