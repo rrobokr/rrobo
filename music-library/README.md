@@ -43,6 +43,11 @@
 | 034 | 바로크의 아침 | Baroque Chamber / 하프시코드·플룻·비올라 다 감바 실내악 | 2분 30초 (150초) | [034-baroque-morning.mp3](tracks/034-baroque-morning.mp3) | 2026-12-17 |
 | 035 | 빗소리 붐뱁 | Boom-Bap Jazz Hip-Hop / 빈티지 드럼·업라이트 베이스, 비 오는 오후 | 2분 49초 (169초) | [035-boombap-rain.mp3](tracks/035-boombap-rain.mp3) | 2026-12-17 |
 | 036 | 창밖의 비 | Ambient Soundscape / 유리창의 빗소리·천둥·신스 패드 | 2분 59초 (179초) | [036-rain-window-ambient.mp3](tracks/036-rain-window-ambient.mp3) | 2026-12-17 |
+| 037 | 늦은 오후의 스무스 재즈 | Smooth Jazz / 플루겔혼·클린 일렉트릭 기타, 느린 그루브 | 2분 58초 (178초) | [037-smooth-jazz-afternoon.mp3](tracks/037-smooth-jazz-afternoon.mp3) | 2026-12-17 |
+| 038 | 넓은 들판 | Post-Rock / 클린 기타 아르페지오, 넓게 터지는 크레셴도 | 2분 59초 (179초) | [038-open-field-postrock.mp3](tracks/038-open-field-postrock.mp3) | 2026-12-17 |
+| 039 | 여름밤 신스팝 | Synthpop / 아날로그 신스 리드·드럼 머신, 여름밤의 설렘 | 2분 45초 (165초) | [039-summer-night-synthpop.mp3](tracks/039-summer-night-synthpop.mp3) | 2026-12-17 |
+| 040 | 새벽 다섯 시의 클럽 | House / 120 BPM 클럽 댄스, 동트는 새벽의 여운 | 2분 58초 (178초) | [040-deep-house-dawn.mp3](tracks/040-deep-house-dawn.mp3) | 2026-12-17 |
+| 041 | 픽셀 모험 | Chiptune / 8비트 사각파·게임풍 드럼, 모험의 시작 | 2분 20초 (140초) | [041-pixel-adventure.mp3](tracks/041-pixel-adventure.mp3) | 2026-12-17 |
 
 ## 폴더 구조
 
@@ -85,7 +90,12 @@ music-library/
     ├── 033-nuevo-tango.mp3
     ├── 034-baroque-morning.mp3
     ├── 035-boombap-rain.mp3
-    └── 036-rain-window-ambient.mp3
+    ├── 036-rain-window-ambient.mp3
+    ├── 037-smooth-jazz-afternoon.mp3
+    ├── 038-open-field-postrock.mp3
+    ├── 039-summer-night-synthpop.mp3
+    ├── 040-deep-house-dawn.mp3
+    └── 041-pixel-adventure.mp3
 ```
 
 ## 파일 이름 규칙
