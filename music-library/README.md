@@ -67,8 +67,8 @@
 | 058 | 테이프 히스의 밤 | Deep Lo-Fi Study Beat / 테이프 히스·뮤트 트럼펫, 늦은 밤의 집중 루프 | 2분 57초 (177초) | [058-deep-lofi-study-beat.mp3](tracks/058-deep-lofi-study-beat.mp3) | 2026-12-17 |
 | 059 | 라운지의 저녁 시계 | Lounge Chillhouse / 일렉트릭 피아노·나일론 기타, 호텔 라운지의 저녁 | 2분 57초 (177초) | [059-lounge-chillhouse.mp3](tracks/059-lounge-chillhouse.mp3) | 2026-12-17 |
 | 060 | 골목 끝 노을 | Indie Acoustic / 핑거피킹 기타·브러시 드럼, 해질녘 산책 | 2분 55초 (175초) | [060-indie-acoustic-walk.mp3](tracks/060-indie-acoustic-walk.mp3) | 2026-12-17 |
-| 061 | 로즈 피아노의 오후 | Electric Jazz Quartet / 펜더 로즈·클린 기타 유니슨, 비밥 그루브 | 3분 1초 (181초) | [061-electric-jazz-quartet.mp3](tracks/061-electric-jazz-quartet.mp3) | 2026-12-17 |
-| 062 | 활공 | Liquid Drum & Bass / 174 BPM 브레이크비트·신스 패드, 밤하늘 활공 | 3분 1초 (181초) | [062-liquid-dnb-glide.mp3](tracks/062-liquid-dnb-glide.mp3) | 2026-12-17 |
+| 061 | 로즈 피아노의 오후 | Electric Jazz Quartet / 펜더 로즈·클린 기타 유니슨, 비밥 그루브 | 3분 01초 (181초) | [061-electric-jazz-quartet.mp3](tracks/061-electric-jazz-quartet.mp3) | 2026-12-17 |
+| 062 | 활공 | Liquid Drum & Bass / 174 BPM 브레이크비트·신스 패드, 밤하늘 활공 | 3분 01초 (181초) | [062-liquid-dnb-glide.mp3](tracks/062-liquid-dnb-glide.mp3) | 2026-12-17 |
 | 063 | 햇살의 마림바 | Tropical House / 마림바·플럭 신스, 해변 오후 | 2분 49초 (169초) | [063-tropical-house-sunlight.mp3](tracks/063-tropical-house-sunlight.mp3) | 2026-12-17 |
 | 064 | 눈의 성으로 | Fantasy Orchestral / 하프·호른·팀파니, 웅장한 여정 | 2분 59초 (179초) | [064-fantasy-orchestra-theme.mp3](tracks/064-fantasy-orchestra-theme.mp3) | 2026-12-17 |
 | 065 | 빈 주차장 | Minimal Techno / 122 BPM 스타카토 신스·필터 스윕, 새벽의 반복 | 2분 53초 (173초) | [065-minimal-techno-loop.mp3](tracks/065-minimal-techno-loop.mp3) | 2026-12-17 |
@@ -76,15 +76,15 @@
 | 067 | 시골 도로의 오후 | Country Acoustic / 페달 스틸·워킹 베이스, 소박한 오후 | 2분 57초 (177초) | [067-country-acoustic-afternoon.mp3](tracks/067-country-acoustic-afternoon.mp3) | 2026-12-17 |
 | 068 | 늦은 밤의 그루브 | Neo Soul / 로즈 피아노·레이지 드럼, 따뜻한 그루브 | 2분 58초 (178초) | [068-neo-soul-groove.mp3](tracks/068-neo-soul-groove.mp3) | 2026-12-17 |
 | 069 | 깊은 정적 | Crystal Singing Bowl Meditation / 크리스탈 볼·윈드차임, 호흡 명상 | 2분 53초 (173초) | [069-crystal-singing-bowl.mp3](tracks/069-crystal-singing-bowl.mp3) | 2026-12-17 |
-| 070 | 작은 카페의 왈츠 | Accordion Waltz / 3/4 뮤제트 아코디언·어쿠스틱 기타 | 3분 0초 (180초) | [070-accordion-waltz-cafe.mp3](tracks/070-accordion-waltz-cafe.mp3) | 2026-12-17 |
-| 071 | 밤의 질주 | Modern Rock Instrumental / 드라이브 기타 리프·라이브 드럼 | 3분 0초 (180초) | [071-modern-rock-drive.mp3](tracks/071-modern-rock-drive.mp3) | 2026-12-17 |
+| 070 | 작은 카페의 왈츠 | Accordion Waltz / 3/4 뮤제트 아코디언·어쿠스틱 기타 | 3분 00초 (180초) | [070-accordion-waltz-cafe.mp3](tracks/070-accordion-waltz-cafe.mp3) | 2026-12-17 |
+| 071 | 밤의 질주 | Modern Rock Instrumental / 드라이브 기타 리프·라이브 드럼 | 3분 00초 (180초) | [071-modern-rock-drive.mp3](tracks/071-modern-rock-drive.mp3) | 2026-12-17 |
 | 072 | 거리의 축제 | Afrobeat / 하이라이프 기타·브라스·토킹 드럼 | 2분 47초 (167초) | [072-afrobeat-street-festival.mp3](tracks/072-afrobeat-street-festival.mp3) | 2026-12-17 |
 | 073 | 계단 끝의 불빛 | Acoustic Ballad / 한국어 여성 보컬, 기타·피아노 | 2분 46초 (166초) | [073-back-to-the-old-house.mp3](tracks/073-back-to-the-old-house.mp3) | 2026-12-17 |
-| 074 | 새벽 두 시 반 | R&B / 한국어 남성 보컬, 로즈 피아노·느린 그루브 | 3분 2초 (182초) | [074-two-thirty-rnb.mp3](tracks/074-two-thirty-rnb.mp3) | 2026-12-17 |
-| 075 | Slow Orbit | Dream Pop / 영어 여성 보컬, 리버브 기타·신스 패드 | 3분 0초 (180초) | [075-slow-orbit-dream-pop.mp3](tracks/075-slow-orbit-dream-pop.mp3) | 2026-12-17 |
+| 074 | 새벽 두 시 반 | R&B / 한국어 남성 보컬, 로즈 피아노·느린 그루브 | 3분 02초 (182초) | [074-two-thirty-rnb.mp3](tracks/074-two-thirty-rnb.mp3) | 2026-12-17 |
+| 075 | Slow Orbit | Dream Pop / 영어 여성 보컬, 리버브 기타·신스 패드 | 3분 00초 (180초) | [075-slow-orbit-dream-pop.mp3](tracks/075-slow-orbit-dream-pop.mp3) | 2026-12-17 |
 | 076 | Wooden Bridge | Folk / 영어 남성 보컬·여성 화음, 어쿠스틱 | 2분 57초 (177초) | [076-wooden-bridge-folk.mp3](tracks/076-wooden-bridge-folk.mp3) | 2026-12-17 |
 | 077 | 창문에 비친 나 | Lo-Fi Pop / 한국어 여성 보컬, 테이프 히스·기타 | 2분 34초 (154초) | [077-window-reflection-lofi-pop.mp3](tracks/077-window-reflection-lofi-pop.mp3) | 2026-12-17 |
-| 078 | 안개의 벽 | Shoegaze / 겹친 리버브 기타·노이즈, 소리의 벽 | 3분 0초 (180초) | [078-shoegaze-wall-of-sound.mp3](tracks/078-shoegaze-wall-of-sound.mp3) | 2026-12-17 |
+| 078 | 안개의 벽 | Shoegaze / 겹친 리버브 기타·노이즈, 소리의 벽 | 3분 00초 (180초) | [078-shoegaze-wall-of-sound.mp3](tracks/078-shoegaze-wall-of-sound.mp3) | 2026-12-17 |
 | 079 | 동트기 전 | Uplifting Trance / 138 BPM 슈퍼소우 아르페지오 | 2분 59초 (179초) | [079-uplifting-trance-dawn.mp3](tracks/079-uplifting-trance-dawn.mp3) | 2026-12-17 |
 | 080 | 오래된 마당의 에튀드 | Classical Guitar / 나일론 기타 트레몰로·알아이레 | 2분 38초 (158초) | [080-classical-guitar-etude.mp3](tracks/080-classical-guitar-etude.mp3) | 2026-12-17 |
 | 081 | 작은 클럽의 셔플 | Hammond Organ Jazz Trio / 해먼드 오르간·재즈 기타·셔플 드럼 | 2분 59초 (179초) | [081-hammond-organ-trio.mp3](tracks/081-hammond-organ-trio.mp3) | 2026-12-17 |
