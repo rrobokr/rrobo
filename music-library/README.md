@@ -68,6 +68,11 @@
 | 059 | 라운지의 저녁 시계 | Lounge Chillhouse / 일렉트릭 피아노·나일론 기타, 호텔 라운지의 저녁 | 2분 57초 (177초) | [059-lounge-chillhouse.mp3](tracks/059-lounge-chillhouse.mp3) | 2026-12-17 |
 | 060 | 골목 끝 노을 | Indie Acoustic / 핑거피킹 기타·브러시 드럼, 해질녘 산책 | 2분 55초 (175초) | [060-indie-acoustic-walk.mp3](tracks/060-indie-acoustic-walk.mp3) | 2026-12-17 |
 | 061 | 로즈 피아노의 오후 | Electric Jazz Quartet / 펜더 로즈·클린 기타 유니슨, 비밥 그루브 | 3분 1초 (181초) | [061-electric-jazz-quartet.mp3](tracks/061-electric-jazz-quartet.mp3) | 2026-12-17 |
+| 062 | 활공 | Liquid Drum & Bass / 174 BPM 브레이크비트·신스 패드, 밤하늘 활공 | 3분 1초 (181초) | [062-liquid-dnb-glide.mp3](tracks/062-liquid-dnb-glide.mp3) | 2026-12-17 |
+| 063 | 햇살의 마림바 | Tropical House / 마림바·플럭 신스, 해변 오후 | 2분 49초 (169초) | [063-tropical-house-sunlight.mp3](tracks/063-tropical-house-sunlight.mp3) | 2026-12-17 |
+| 064 | 눈의 성으로 | Fantasy Orchestral / 하프·호른·팀파니, 웅장한 여정 | 2분 59초 (179초) | [064-fantasy-orchestra-theme.mp3](tracks/064-fantasy-orchestra-theme.mp3) | 2026-12-17 |
+| 065 | 빈 주차장 | Minimal Techno / 122 BPM 스타카토 신스·필터 스윕, 새벽의 반복 | 2분 53초 (173초) | [065-minimal-techno-loop.mp3](tracks/065-minimal-techno-loop.mp3) | 2026-12-17 |
+| 066 | 사바나의 발자국 | Ethnic Percussion & Wood Flute / 젬베·우드플룻·칼림바 | 2분 59초 (179초) | [066-ethnic-percussion-flute.mp3](tracks/066-ethnic-percussion-flute.mp3) | 2026-12-17 |
 
 ## 폴더 구조
 
@@ -135,7 +140,12 @@ music-library/
     ├── 058-deep-lofi-study-beat.mp3
     ├── 059-lounge-chillhouse.mp3
     ├── 060-indie-acoustic-walk.mp3
-    └── 061-electric-jazz-quartet.mp3
+    ├── 061-electric-jazz-quartet.mp3
+    ├── 062-liquid-dnb-glide.mp3
+    ├── 063-tropical-house-sunlight.mp3
+    ├── 064-fantasy-orchestra-theme.mp3
+    ├── 065-minimal-techno-loop.mp3
+    └── 066-ethnic-percussion-flute.mp3
 ```
 
 ## 파일 이름 규칙
