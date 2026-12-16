@@ -83,6 +83,11 @@
 | 074 | 새벽 두 시 반 | R&B / 한국어 남성 보컬, 로즈 피아노·느린 그루브 | 3분 2초 (182초) | [074-two-thirty-rnb.mp3](tracks/074-two-thirty-rnb.mp3) | 2026-12-17 |
 | 075 | Slow Orbit | Dream Pop / 영어 여성 보컬, 리버브 기타·신스 패드 | 3분 0초 (180초) | [075-slow-orbit-dream-pop.mp3](tracks/075-slow-orbit-dream-pop.mp3) | 2026-12-17 |
 | 076 | Wooden Bridge | Folk / 영어 남성 보컬·여성 화음, 어쿠스틱 | 2분 57초 (177초) | [076-wooden-bridge-folk.mp3](tracks/076-wooden-bridge-folk.mp3) | 2026-12-17 |
+| 077 | 창문에 비친 나 | Lo-Fi Pop / 한국어 여성 보컬, 테이프 히스·기타 | 2분 34초 (154초) | [077-window-reflection-lofi-pop.mp3](tracks/077-window-reflection-lofi-pop.mp3) | 2026-12-17 |
+| 078 | 안개의 벽 | Shoegaze / 겹친 리버브 기타·노이즈, 소리의 벽 | 3분 0초 (180초) | [078-shoegaze-wall-of-sound.mp3](tracks/078-shoegaze-wall-of-sound.mp3) | 2026-12-17 |
+| 079 | 동트기 전 | Uplifting Trance / 138 BPM 슈퍼소우 아르페지오 | 2분 59초 (179초) | [079-uplifting-trance-dawn.mp3](tracks/079-uplifting-trance-dawn.mp3) | 2026-12-17 |
+| 080 | 오래된 마당의 에튀드 | Classical Guitar / 나일론 기타 트레몰로·알아이레 | 2분 38초 (158초) | [080-classical-guitar-etude.mp3](tracks/080-classical-guitar-etude.mp3) | 2026-12-17 |
+| 081 | 작은 클럽의 셔플 | Hammond Organ Jazz Trio / 해먼드 오르간·재즈 기타·셔플 드럼 | 2분 59초 (179초) | [081-hammond-organ-trio.mp3](tracks/081-hammond-organ-trio.mp3) | 2026-12-17 |
 
 ## 폴더 구조
 
@@ -165,7 +170,12 @@ music-library/
     ├── 073-back-to-the-old-house.mp3
     ├── 074-two-thirty-rnb.mp3
     ├── 075-slow-orbit-dream-pop.mp3
-    └── 076-wooden-bridge-folk.mp3
+    ├── 076-wooden-bridge-folk.mp3
+    ├── 077-window-reflection-lofi-pop.mp3
+    ├── 078-shoegaze-wall-of-sound.mp3
+    ├── 079-uplifting-trance-dawn.mp3
+    ├── 080-classical-guitar-etude.mp3
+    └── 081-hammond-organ-trio.mp3
 ```
 
 ## 파일 이름 규칙
