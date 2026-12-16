@@ -53,6 +53,11 @@
 | 044 | 붉은 노을의 플라멩코 | Flamenco Guitar / 라스게아도·트레몰로, 카혼과 박수 | 3분 01초 (181초) | [044-red-sunset-flamenco.mp3](tracks/044-red-sunset-flamenco.mp3) | 2026-12-17 |
 | 045 | 겨울 재즈 캐롤 | Winter Jazz Carol / 피아노 트리오·벨·스트링 오리지널 겨울 연주곡 | 2분 49초 (169초) | [045-winter-jazz-carol.mp3](tracks/045-winter-jazz-carol.mp3) | 2026-12-17 |
 | 046 | 십이월의 너에게 | Ballad / 한국어 여성 보컬, 겨울밤의 그리움 | 3분 01초 (181초) | [046-to-you-in-december.mp3](tracks/046-to-you-in-december.mp3) | 2026-12-17 |
+| 047 | 밤의 드라이브 | City Pop / 한국어 여성 보컬, 늦은 밤 도시 드라이브 | 3분 02초 (182초) | [047-night-drive-city-pop.mp3](tracks/047-night-drive-city-pop.mp3) | 2026-12-17 |
+| 048 | 겨울 산책 | Acoustic Folk / 한국어 남녀 듀엣, 눈 내린 골목 산책 | 3분 00초 (180초) | [048-winter-walk-duet.mp3](tracks/048-winter-walk-duet.mp3) | 2026-12-17 |
+| 049 | Slow Motion Winter | R&B / 영어 남성 보컬, 느린 겨울밤의 여유 | 3분 00초 (180초) | [049-slow-motion-winter.mp3](tracks/049-slow-motion-winter.mp3) | 2026-12-17 |
+| 050 | Sunday Afternoon | Bossa Nova / 영어 여성 보컬, 비 오는 일요일 오후 | 3분 00초 (180초) | [050-sunday-afternoon-bossa.mp3](tracks/050-sunday-afternoon-bossa.mp3) | 2026-12-17 |
+| 051 | 활짝 열린 오후 | Afro-Cuban Son / 콩가·트레스·트럼펫, 오후의 경쾌한 리듬 | 2분 50초 (170초) | [051-afro-cuban-son.mp3](tracks/051-afro-cuban-son.mp3) | 2026-12-17 |
 
 ## 폴더 구조
 
@@ -105,7 +110,12 @@ music-library/
     ├── 043-snow-garden-pentatonic.mp3
     ├── 044-red-sunset-flamenco.mp3
     ├── 045-winter-jazz-carol.mp3
-    └── 046-to-you-in-december.mp3
+    ├── 046-to-you-in-december.mp3
+    ├── 047-night-drive-city-pop.mp3
+    ├── 048-winter-walk-duet.mp3
+    ├── 049-slow-motion-winter.mp3
+    ├── 050-sunday-afternoon-bossa.mp3
+    └── 051-afro-cuban-son.mp3
 ```
 
 ## 파일 이름 규칙
