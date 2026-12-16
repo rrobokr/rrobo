@@ -78,6 +78,11 @@
 | 069 | 깊은 정적 | Crystal Singing Bowl Meditation / 크리스탈 볼·윈드차임, 호흡 명상 | 2분 53초 (173초) | [069-crystal-singing-bowl.mp3](tracks/069-crystal-singing-bowl.mp3) | 2026-12-17 |
 | 070 | 작은 카페의 왈츠 | Accordion Waltz / 3/4 뮤제트 아코디언·어쿠스틱 기타 | 3분 0초 (180초) | [070-accordion-waltz-cafe.mp3](tracks/070-accordion-waltz-cafe.mp3) | 2026-12-17 |
 | 071 | 밤의 질주 | Modern Rock Instrumental / 드라이브 기타 리프·라이브 드럼 | 3분 0초 (180초) | [071-modern-rock-drive.mp3](tracks/071-modern-rock-drive.mp3) | 2026-12-17 |
+| 072 | 거리의 축제 | Afrobeat / 하이라이프 기타·브라스·토킹 드럼 | 2분 47초 (167초) | [072-afrobeat-street-festival.mp3](tracks/072-afrobeat-street-festival.mp3) | 2026-12-17 |
+| 073 | 계단 끝의 불빛 | Acoustic Ballad / 한국어 여성 보컬, 기타·피아노 | 2분 46초 (166초) | [073-back-to-the-old-house.mp3](tracks/073-back-to-the-old-house.mp3) | 2026-12-17 |
+| 074 | 새벽 두 시 반 | R&B / 한국어 남성 보컬, 로즈 피아노·느린 그루브 | 3분 2초 (182초) | [074-two-thirty-rnb.mp3](tracks/074-two-thirty-rnb.mp3) | 2026-12-17 |
+| 075 | Slow Orbit | Dream Pop / 영어 여성 보컬, 리버브 기타·신스 패드 | 3분 0초 (180초) | [075-slow-orbit-dream-pop.mp3](tracks/075-slow-orbit-dream-pop.mp3) | 2026-12-17 |
+| 076 | Wooden Bridge | Folk / 영어 남성 보컬·여성 화음, 어쿠스틱 | 2분 57초 (177초) | [076-wooden-bridge-folk.mp3](tracks/076-wooden-bridge-folk.mp3) | 2026-12-17 |
 
 ## 폴더 구조
 
@@ -155,7 +160,12 @@ music-library/
     ├── 068-neo-soul-groove.mp3
     ├── 069-crystal-singing-bowl.mp3
     ├── 070-accordion-waltz-cafe.mp3
-    └── 071-modern-rock-drive.mp3
+    ├── 071-modern-rock-drive.mp3
+    ├── 072-afrobeat-street-festival.mp3
+    ├── 073-back-to-the-old-house.mp3
+    ├── 074-two-thirty-rnb.mp3
+    ├── 075-slow-orbit-dream-pop.mp3
+    └── 076-wooden-bridge-folk.mp3
 ```
 
 ## 파일 이름 규칙
