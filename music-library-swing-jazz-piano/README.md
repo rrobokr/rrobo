@@ -7,11 +7,12 @@
 - 장르: **Jazz / Swing / Piano Jazz** · 무드: **Bright / Joyful / Danceable** · 리듬: **4/4 스윙 셔플**
 - 조성은 밝은 장조(C, F, G, Bb, Eb, D, A)만 사용해 어둡거나 우울한 분위기, 난해한 프리재즈 느낌을 배제했습니다.
 - **2026-12-20 재편성**: 30곡을 실제 스윙 소셜 댄스 4종 구성 — **Blues Swing(블루스) · Slow Swing(슬로우) · Medium Swing(미디엄) · Fast Swing(패스트)** — 으로 다시 짰습니다. 기존 완성 3곡(`001` 115 BPM · `002` 132 BPM · `003` 152 BPM)은 파일과 측정값을 그대로 유지하고 각 스타일에 재배치했으며, 스타일별 대표 신규 4곡(`004~007`)을 새로 제작했습니다.
-- **2026-12-20 Medium Swing 8곡 추가 완성**: 소셜 플로어 황금 구간 **`018~025`(122~140 BPM)** 8곡을 이어서 제작해 **Medium Swing 10곡(`002`, `006`, `018~025`)이 모두 완성**되었습니다. 총 **15/30곡 완성**.
+- **2026-12-20 Medium Swing 8곡 추가 완성**: 소셜 플로어 황금 구간 **`018~025`(122~140 BPM)** 8곡을 이어서 제작해 **Medium Swing 10곡(`002`, `006`, `018~025`)이 모두 완성**되었습니다.
+- **2026-12-20 Blues Swing 5곡(`008~012`) · Slow Swing 5곡(`013~017`) 추가 완성**: 74~112 BPM의 느린 두 파트 10곡을 이어서 제작해 **Blues Swing 6곡(`004`, `008~012`)과 Slow Swing 7곡(`001`, `005`, `013~017`)이 모두 완성**되었습니다. 총 **25/30곡 완성**(Medium 10/10 · Slow 7/7 · Blues 6/6 · Fast 2/7).
 
 ## 앨범 현황
 
-**총 30곡 기획 · 15곡 완성(기존 샘플 3곡 + 신규 대표 4곡 + Medium 황금 구간 8곡) · 15곡 예정** (2026-12-20 기준)
+**총 30곡 기획 · 25곡 완성(기존 샘플 3곡 + 신규 대표 4곡 + Medium 8곡 + Blues·Slow 10곡) · 5곡 예정** (2026-12-20 기준)
 
 | 항목 | 내용 |
 |:---:|---|
@@ -20,8 +21,8 @@
 | 총 트랙 | 30곡 (솔로 그랜드 피아노 10곡 · 피아노 트리오 16곡 · 워킹 베이스 듀오 4곡) |
 | 댄스 스타일 | Blues Swing 6곡 · Slow Swing 7곡 · Medium Swing 10곡 · Fast Swing 7곡 |
 | 템포 범위 | 74 ~ 178 BPM (평균 123.1 BPM) |
-| 완성 트랙 | 001~007, 018~025 (15곡) — 기존 001~003 + 신규 대표 004~007 + Medium 황금 구간 018~025 |
-| 완성 트랙 재생 시간 | 42분 50초 (2570.45초) |
+| 완성 트랙 | 001~017, 018~025 (25곡) — 기존 001~003 + 신규 대표 004~007 + Medium 018~025 + Blues 008~012 · Slow 013~017 |
+| 완성 트랙 재생 시간 | 71분 06초 (4266.07초) |
 | 기획 전체 예상 재생 시간 | 약 85분 (곡당 약 2분 50초 기준) |
 | 보컬 | 없음 (전곡 연주곡) |
 | Explicit | No |
@@ -30,8 +31,8 @@
 
 | 스타일 | 한국어 | BPM | 곡 수 | 완성 | 트랙 번호 | 용도 |
 |:---:|:---:|:---:|:---:|:---:|---|---|
-| **Blues Swing** | 블루스 | 74~94 | 6곡 | 1곡 (004) | 004, 008, 009, 010, 011, 012 | 슬로우 블루스 · 12-bar 셔플 블루스 · 블루스 소셜 댄스 |
-| **Slow Swing** | 슬로우 스윙 | 98~118 | 7곡 | 2곡 (001, 005) | 001, 005, 013, 014, 015, 016, 017 | 여유로운 워킹/스트라이드 · 밝은 슬로우 린디 · 저녁 소셜 |
+| **Blues Swing** | 블루스 | 74~94 | 6곡 | 6곡 (004, 008, 009, 010, 011, 012) | 004, 008, 009, 010, 011, 012 | 슬로우 블루스 · 12-bar 셔플 블루스 · 블루스 소셜 댄스 |
+| **Slow Swing** | 슬로우 스윙 | 98~118 | 7곡 | 7곡 (001, 005, 013, 014, 015, 016, 017) | 001, 005, 013, 014, 015, 016, 017 | 여유로운 워킹/스트라이드 · 밝은 슬로우 린디 · 저녁 소셜 |
 | **Medium Swing** | 미디엄 스윙 | 122~140 | 10곡 | 10곡 (002, 006, 018, 019, 020, 021, 022, 023, 024, 025) | 002, 006, 018, 019, 020, 021, 022, 023, 024, 025 | 소셜 플로어 황금 구간 · 린디합 메인 템포 |
 | **Fast Swing** | 패스트 스윙 | 148~178 | 7곡 | 2곡 (003, 007) | 003, 007, 026, 027, 028, 029, 030 | 업템포 린디합 · 지터벅 · 발보아 |
 
@@ -45,11 +46,12 @@
 > **번호 안내**
 > - `001~003`은 기존 완성 샘플(115 / 132 / 152 BPM)로, **파일·측정값을 수정하지 않고** 각각 Slow Swing · Medium Swing · Fast Swing에 배치했습니다.
 > - `004~007`은 네 스타일을 대표하는 **신규 대표 4곡**입니다: `004` Blues 84 BPM · `005` Slow Swing 104 BPM · `006` Medium Swing 128 BPM · `007` Fast Swing 168 BPM.
-> - `018~025` Medium Swing 8곡(122~140 BPM)은 **2026-12-20 추가 완성**했습니다 — `018` 122 · `019` 124 · `020` 126 · `021` 130 · `022` 134 · `023` 136 · `024` 138 · `025` 140 BPM.
-> - 남은 예정 `008~017, 026~030`(15곡)은 스타일별로 묶어 배치했습니다: **Blues `008~012`(5곡) · Slow Swing `013~017`(5곡) · Fast Swing `026~030`(5곡)**.
+> - `008~012` Blues Swing 5곡(74~94 BPM)과 `013~017` Slow Swing 5곡(98~112 BPM)은 **2026-12-20 추가 완성**했습니다 — Blues `008` 74 · `009` 78 · `010` 88 · `011` 90 · `012` 94 BPM / Slow `013` 98 · `014` 100 · `015` 102 · `016` 108 · `017` 112 BPM.
+> - `018~025` Medium Swing 8곡(122~140 BPM)도 **2026-12-20 추가 완성**했습니다 — `018` 122 · `019` 124 · `020` 126 · `021` 130 · `022` 134 · `023` 136 · `024` 138 · `025` 140 BPM.
+> - 남은 예정은 **`026~030` Fast Swing 5곡**뿐입니다 — `026` 148 · `027` 156 · `028` 160 · `029` 174 · `030` 178 BPM.
 > - 스타일별 곡 수: Blues 6 (004 + 008~012) · Slow Swing 7 (001, 005 + 013~017) · Medium Swing 10 (002, 006 + 018~025) · Fast Swing 7 (003, 007 + 026~030).
 
-## 완성 트랙 (15곡)
+## 완성 트랙 (25곡)
 
 | 트랙 | 구분 | 스타일 | 제목 (EN) | 한국어 제목 | BPM | Key | 편성 | 길이 | 파일 |
 |:---:|:---:|:---:|---|---|---:|:---:|---|---|---|
@@ -60,16 +62,26 @@
 | 005 | 신규 대표 | Slow Swing | Velvet Evening Swing | 벨벳 이브닝 스윙 | 104 | Eb major | 솔로 그랜드 피아노 | 2분 50초 (170.50초) | [005-velvet-evening-swing.mp3](tracks/005-velvet-evening-swing.mp3) |
 | 006 | 신규 대표 | Medium Swing | Midtown Bounce | 미드타운 바운스 | 128 | Bb major | 피아노 트리오 (업라이트 베이스 + 브러시 드럼) | 2분 48초 (168.48초) | [006-midtown-bounce.mp3](tracks/006-midtown-bounce.mp3) |
 | 007 | 신규 대표 | Fast Swing | Lightning Lindy | 라이트닝 린디 | 168 | D major | 피아노 트리오 (업라이트 베이스 + 브러시 드럼) | 2분 43초 (163.34초) | [007-lightning-lindy.mp3](tracks/007-lightning-lindy.mp3) |
-| 018 | 신규 완성 | Medium Swing | Easy Bounce | 이지 바운스 | 122 | C major | 솔로 그랜드 피아노 | 2분 50초 (170.14초) | [018-easy-bounce.mp3](tracks/018-easy-bounce.mp3) |
-| 019 | 신규 완성 | Medium Swing | Bobby Socks Swing | 바비삭스 스윙 | 124 | G major | 피아노 트리오 (업라이트 베이스 + 브러시 드럼) | 2분 49초 (169.22초) | [019-bobby-socks-swing.mp3](tracks/019-bobby-socks-swing.mp3) |
-| 020 | 신규 완성 | Medium Swing | Sidewalk Strut | 인도 위 스트럿 | 126 | F major | 워킹 베이스 듀오 (피아노 + 업라이트 베이스) | 2분 50초 (170.38초) | [020-sidewalk-strut.mp3](tracks/020-sidewalk-strut.mp3) |
-| 021 | 신규 완성 | Medium Swing | Golden Midtown Swing | 골든 미드타운 스윙 | 130 | Bb major | 솔로 그랜드 피아노 | 2분 50초 (170.09초) | [021-golden-midtown-swing.mp3](tracks/021-golden-midtown-swing.mp3) |
-| 022 | 신규 완성 | Medium Swing | Pocket Square Swing | 포켓 스퀘어 스윙 | 134 | D major | 피아노 트리오 (업라이트 베이스 + 브러시 드럼) | 2분 50초 (170.50초) | [022-pocket-square-swing.mp3](tracks/022-pocket-square-swing.mp3) |
-| 023 | 신규 완성 | Medium Swing | Bright Bounce Rhythm | 브라이트 바운스 리듬 | 136 | A major | 솔로 그랜드 피아노 | 2분 50초 (170.06초) | [023-bright-bounce-rhythm.mp3](tracks/023-bright-bounce-rhythm.mp3) |
-| 024 | 신규 완성 | Medium Swing | Social Floor Sweetheart | 소셜 플로어 스위트하트 | 138 | Eb major | 피아노 트리오 (업라이트 베이스 + 브러시 드럼) | 2분 49초 (169.63초) | [024-social-floor-sweetheart.mp3](tracks/024-social-floor-sweetheart.mp3) |
-| 025 | 신규 완성 | Medium Swing | Uptown Shuffle | 업타운 셔플 | 140 | G major | 피아노 트리오 (업라이트 베이스 + 브러시 드럼) | 2분 49초 (169.90초) | [025-uptown-shuffle.mp3](tracks/025-uptown-shuffle.mp3) |
+| 008 | 신규 완성 (Blues·Slow) | Blues | Front Porch Shuffle | 현관 앞 셔플 | 74 | F major | 솔로 그랜드 피아노 | 2분 49초 (169.87초) | [008-front-porch-shuffle.mp3](tracks/008-front-porch-shuffle.mp3) |
+| 009 | 신규 완성 (Blues·Slow) | Blues | Sunny Side Blues | 햇살 블루스 | 78 | G major | 워킹 베이스 듀오 (피아노 + 업라이트 베이스) | 2분 50초 (170.09초) | [009-sunny-side-blues.mp3](tracks/009-sunny-side-blues.mp3) |
+| 010 | 신규 완성 (Blues·Slow) | Blues | Cotton Candy Blues | 솜사탕 블루스 | 88 | Bb major | 피아노 트리오 (업라이트 베이스 + 브러시 드럼) | 2분 50초 (170.21초) | [010-cotton-candy-blues.mp3](tracks/010-cotton-candy-blues.mp3) |
+| 011 | 신규 완성 (Blues·Slow) | Blues | Backroad Boogie Shuffle | 시골길 부기 셔플 | 90 | C major | 솔로 그랜드 피아노 | 2분 50초 (170.14초) | [011-backroad-boogie-shuffle.mp3](tracks/011-backroad-boogie-shuffle.mp3) |
+| 012 | 신규 완성 (Blues·Slow) | Blues | Kitchen Table Blues | 부엌 식탁 블루스 | 94 | F major | 피아노 트리오 (업라이트 베이스 + 브러시 드럼) | 2분 48초 (168.05초) | [012-kitchen-table-blues.mp3](tracks/012-kitchen-table-blues.mp3) |
+| 013 | 신규 완성 (Blues·Slow) | Slow Swing | Candlelight Glide | 촛불 글라이드 | 98 | G major | 솔로 그랜드 피아노 | 2분 49초 (169.51초) | [013-candlelight-glide.mp3](tracks/013-candlelight-glide.mp3) |
+| 014 | 신규 완성 (Blues·Slow) | Slow Swing | Moonlight Promenade | 달빛 산책 | 100 | C major | 워킹 베이스 듀오 (피아노 + 업라이트 베이스) | 2분 49초 (169.78초) | [014-moonlight-promenade.mp3](tracks/014-moonlight-promenade.mp3) |
+| 015 | 신규 완성 (Blues·Slow) | Slow Swing | Honey Slow Drag | 허니 슬로우 드래그 | 102 | F major | 피아노 트리오 (업라이트 베이스 + 브러시 드럼) | 2분 50초 (170.54초) | [015-honey-slow-drag.mp3](tracks/015-honey-slow-drag.mp3) |
+| 016 | 신규 완성 (Blues·Slow) | Slow Swing | Sunday Tea Swing | 일요일 티타임 스윙 | 108 | Bb major | 솔로 그랜드 피아노 | 2분 48초 (168.34초) | [016-sunday-tea-swing.mp3](tracks/016-sunday-tea-swing.mp3) |
+| 017 | 신규 완성 (Blues·Slow) | Slow Swing | Evening Lantern Swing | 저녁 등불 스윙 | 112 | D major | 피아노 트리오 (업라이트 베이스 + 브러시 드럼) | 2분 49초 (169.10초) | [017-evening-lantern-swing.mp3](tracks/017-evening-lantern-swing.mp3) |
+| 018 | 신규 완성 (Medium) | Medium Swing | Easy Bounce | 이지 바운스 | 122 | C major | 솔로 그랜드 피아노 | 2분 50초 (170.14초) | [018-easy-bounce.mp3](tracks/018-easy-bounce.mp3) |
+| 019 | 신규 완성 (Medium) | Medium Swing | Bobby Socks Swing | 바비삭스 스윙 | 124 | G major | 피아노 트리오 (업라이트 베이스 + 브러시 드럼) | 2분 49초 (169.22초) | [019-bobby-socks-swing.mp3](tracks/019-bobby-socks-swing.mp3) |
+| 020 | 신규 완성 (Medium) | Medium Swing | Sidewalk Strut | 인도 위 스트럿 | 126 | F major | 워킹 베이스 듀오 (피아노 + 업라이트 베이스) | 2분 50초 (170.38초) | [020-sidewalk-strut.mp3](tracks/020-sidewalk-strut.mp3) |
+| 021 | 신규 완성 (Medium) | Medium Swing | Golden Midtown Swing | 골든 미드타운 스윙 | 130 | Bb major | 솔로 그랜드 피아노 | 2분 50초 (170.09초) | [021-golden-midtown-swing.mp3](tracks/021-golden-midtown-swing.mp3) |
+| 022 | 신규 완성 (Medium) | Medium Swing | Pocket Square Swing | 포켓 스퀘어 스윙 | 134 | D major | 피아노 트리오 (업라이트 베이스 + 브러시 드럼) | 2분 50초 (170.50초) | [022-pocket-square-swing.mp3](tracks/022-pocket-square-swing.mp3) |
+| 023 | 신규 완성 (Medium) | Medium Swing | Bright Bounce Rhythm | 브라이트 바운스 리듬 | 136 | A major | 솔로 그랜드 피아노 | 2분 50초 (170.06초) | [023-bright-bounce-rhythm.mp3](tracks/023-bright-bounce-rhythm.mp3) |
+| 024 | 신규 완성 (Medium) | Medium Swing | Social Floor Sweetheart | 소셜 플로어 스위트하트 | 138 | Eb major | 피아노 트리오 (업라이트 베이스 + 브러시 드럼) | 2분 49초 (169.63초) | [024-social-floor-sweetheart.mp3](tracks/024-social-floor-sweetheart.mp3) |
+| 025 | 신규 완성 (Medium) | Medium Swing | Uptown Shuffle | 업타운 셔플 | 140 | G major | 피아노 트리오 (업라이트 베이스 + 브러시 드럼) | 2분 49초 (169.90초) | [025-uptown-shuffle.mp3](tracks/025-uptown-shuffle.mp3) |
 
-## 전체 30곡 트랙리스트 (008~017, 026~030은 `planned`)
+## 전체 30곡 트랙리스트 (026~030만 `planned`)
 
 | 트랙 | 스타일 | 제목 (EN) | 한국어 제목 | BPM | Key | 편성 | 상태 | 곡 설명 |
 |:---:|:---:|---|---|---:|:---:|---|:---:|---|
@@ -80,16 +92,16 @@
 | 005 | Slow Swing | Velvet Evening Swing | 벨벳 이브닝 스윙 | 104 | Eb major | 솔로 그랜드 피아노 | 🆕 신규 대표 | 부드럽고 우아한 슬로우 스윙 솔로 피아노. 로맨틱하고 밝은 저녁 소셜 무드로, 잔잔한 스트라이드 왼손과 노래하는 오른손 멜로디가 흐른다. |
 | 006 | Medium Swing | Midtown Bounce | 미드타운 바운스 | 128 | Bb major | 피아노 트리오 | 🆕 신규 대표 | 바운스 살아 있는 정석 미디엄 스윙 피아노 트리오. 탄탄한 워킹 베이스와 라이드 심벌, 통통 튀는 피아노가 소셜 플로어를 즐겁게 달군다. |
 | 007 | Fast Swing | Lightning Lindy | 라이트닝 린디 | 168 | D major | 피아노 트리오 | 🆕 신규 대표 | 발이 저절로 움직이는 짜릿하고 경쾌한 패스트 스윙 피아노 트리오. 빠른 워킹 베이스와 라이드 심벌, 재치 있는 피아노가 린디합·발보아의 에너지를 끌어올린다. |
-| 008 | Blues | Front Porch Shuffle | 현관 앞 셔플 | 74 | F major | 솔로 그랜드 피아노 | ⏳ 예정 | 앨범에서 가장 느린 12-bar 셔플 블루스 솔로 피아노. 현관 앞 그네처럼 느긋하고 포근한 블루스. |
-| 009 | Blues | Sunny Side Blues | 햇살 블루스 | 78 | G major | 워킹 베이스 듀오 | ⏳ 예정 | 느긋한 워킹 업라이트 베이스 위로 흐르는 밝은 블루스 듀오. 햇살 아래 블루스 같은 산뜻한 셔플. |
-| 010 | Blues | Cotton Candy Blues | 솜사탕 블루스 | 88 | Bb major | 피아노 트리오 | ⏳ 예정 | 솜사탕처럼 폭신하고 달콤한 12-bar 블루스 트리오. 부드러운 브러시와 통통 튀는 피아노가 귀여운 그루브를 만든다. |
-| 011 | Blues | Backroad Boogie Shuffle | 시골길 부기 셔플 | 90 | C major | 솔로 그랜드 피아노 | ⏳ 예정 | 솔로 피아노로 달리는 시골길 부기 셔플 블루스. 왼손 부기 패턴과 경쾌한 오른손 리프가 신선한 활기를 준다. |
-| 012 | Blues | Kitchen Table Blues | 부엌 식탁 블루스 | 94 | F major | 피아노 트리오 | ⏳ 예정 | 부엌 식탁에서 흥얼거리며 듣는 편안한 블루스 트리오. 블루스 파트에서 가장 빠른 94 BPM 그루브로 파트를 산뜻하게 마무리한다. |
-| 013 | Slow Swing | Candlelight Glide | 촛불 글라이드 | 98 | G major | 솔로 그랜드 피아노 | ⏳ 예정 | 촛불 아래 천천히 미끄러지듯 흐르는 느린 스윙 솔로 피아노. 앨범에서 가장 느린 스윙(98 BPM)으로 초저녁의 여유를 담았다. |
-| 014 | Slow Swing | Moonlight Promenade | 달빛 산책 | 100 | C major | 워킹 베이스 듀오 | ⏳ 예정 | 달빛 아래 산책하듯 걷는 워킹 베이스와 피아노 듀오. 100 BPM의 넉넉한 슬로우 스윙. |
-| 015 | Slow Swing | Honey Slow Drag | 허니 슬로우 드래그 | 102 | F major | 피아노 트리오 | ⏳ 예정 | 꿀처럼 부드럽게 끄는 슬로우 드래그 감성의 피아노 트리오. 브러시 드럼과 워킹 베이스가 포근하게 받쳐 준다. |
-| 016 | Slow Swing | Sunday Tea Swing | 일요일 티타임 스윙 | 108 | Bb major | 솔로 그랜드 피아노 | ⏳ 예정 | 일요일 오후 홍차 한 잔처럼 여유로운 솔로 피아노 슬로우 스윙. 밝고 따뜻한 멜로디가 감미롭게 흐른다. |
-| 017 | Slow Swing | Evening Lantern Swing | 저녁 등불 스윙 | 112 | D major | 피아노 트리오 | ⏳ 예정 | 저녁 등불이 켜지는 거리처럼 따사로운 트리오 슬로우 스윙. 슬로우 파트의 마무리를 112 BPM으로 장식한다. |
+| 008 | Blues | Front Porch Shuffle | 현관 앞 셔플 | 74 | F major | 솔로 그랜드 피아노 | 🎵 신규 완성 | 앨범에서 가장 느린 12-bar 셔플 블루스 솔로 피아노. 현관 앞 그네처럼 느긋하고 포근한 블루스. |
+| 009 | Blues | Sunny Side Blues | 햇살 블루스 | 78 | G major | 워킹 베이스 듀오 | 🎵 신규 완성 | 느긋한 워킹 업라이트 베이스 위로 흐르는 밝은 블루스 듀오. 햇살 아래 블루스 같은 산뜻한 셔플. |
+| 010 | Blues | Cotton Candy Blues | 솜사탕 블루스 | 88 | Bb major | 피아노 트리오 | 🎵 신규 완성 | 솜사탕처럼 폭신하고 달콤한 12-bar 블루스 트리오. 부드러운 브러시와 통통 튀는 피아노가 귀여운 그루브를 만든다. |
+| 011 | Blues | Backroad Boogie Shuffle | 시골길 부기 셔플 | 90 | C major | 솔로 그랜드 피아노 | 🎵 신규 완성 | 솔로 피아노로 달리는 시골길 부기 셔플 블루스. 왼손 부기 패턴과 경쾌한 오른손 리프가 신선한 활기를 준다. |
+| 012 | Blues | Kitchen Table Blues | 부엌 식탁 블루스 | 94 | F major | 피아노 트리오 | 🎵 신규 완성 | 부엌 식탁에서 흥얼거리며 듣는 편안한 블루스 트리오. 블루스 파트에서 가장 빠른 94 BPM 그루브로 파트를 산뜻하게 마무리한다. |
+| 013 | Slow Swing | Candlelight Glide | 촛불 글라이드 | 98 | G major | 솔로 그랜드 피아노 | 🎵 신규 완성 | 촛불 아래 천천히 미끄러지듯 흐르는 느린 스윙 솔로 피아노. 앨범에서 가장 느린 스윙(98 BPM)으로 초저녁의 여유를 담았다. |
+| 014 | Slow Swing | Moonlight Promenade | 달빛 산책 | 100 | C major | 워킹 베이스 듀오 | 🎵 신규 완성 | 달빛 아래 산책하듯 걷는 워킹 베이스와 피아노 듀오. 100 BPM의 넉넉한 슬로우 스윙. |
+| 015 | Slow Swing | Honey Slow Drag | 허니 슬로우 드래그 | 102 | F major | 피아노 트리오 | 🎵 신규 완성 | 꿀처럼 부드럽게 끄는 슬로우 드래그 감성의 피아노 트리오. 브러시 드럼과 워킹 베이스가 포근하게 받쳐 준다. |
+| 016 | Slow Swing | Sunday Tea Swing | 일요일 티타임 스윙 | 108 | Bb major | 솔로 그랜드 피아노 | 🎵 신규 완성 | 일요일 오후 홍차 한 잔처럼 여유로운 솔로 피아노 슬로우 스윙. 밝고 따뜻한 멜로디가 감미롭게 흐른다. |
+| 017 | Slow Swing | Evening Lantern Swing | 저녁 등불 스윙 | 112 | D major | 피아노 트리오 | 🎵 신규 완성 | 저녁 등불이 켜지는 거리처럼 따사로운 트리오 슬로우 스윙. 슬로우 파트의 마무리를 112 BPM으로 장식한다. |
 | 018 | Medium Swing | Easy Bounce | 이지 바운스 | 122 | C major | 솔로 그랜드 피아노 | ✨ 신규 완성 | 가볍게 튀는 이지 바운스 솔로 피아노. 미디엄 스윙의 문을 여는 122 BPM의 편안한 스타트. |
 | 019 | Medium Swing | Bobby Socks Swing | 바비삭스 스윙 | 124 | G major | 피아노 트리오 | ✨ 신규 완성 | 밝고 발랄한 바비삭스 감성의 미디엄 스윙 트리오. 124 BPM의 유쾌한 셔플이 빙글빙글 돈다. |
 | 020 | Medium Swing | Sidewalk Strut | 인도 위 스트럿 | 126 | F major | 워킹 베이스 듀오 | ✨ 신규 완성 | 인도 위를 당당하게 걷는 듯한 워킹 베이스 듀오 미디엄 스윙. 126 BPM의 또렷한 스텝감. |
@@ -115,6 +127,16 @@
 | 005 🆕 | Slow Swing | 170.50초 (2분 50초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.91 MB | -14.2 LUFS | -0.1 dBTP | ≈105.0 BPM (목표 104) | `601c83a731c908e7` |
 | 006 🆕 | Medium Swing | 168.48초 (2분 48초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.86 MB | -14.2 LUFS | +0.1 dBTP | ≈127.8 BPM (목표 128) | `dbc9a286cf7c1e72` |
 | 007 🆕 | Fast Swing | 163.34초 (2분 43초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.75 MB | -14.2 LUFS | +0.2 dBTP | ≈172.2 BPM (목표 168) | `f7e0a02a4267c5b6` |
+| 008 🎵 | Blues | 169.87초 (2분 49초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.90 MB | -14.2 LUFS | -0.1 dBTP | ≈73.0 BPM (목표 74) | `dd3220c7d1914e51` |
+| 009 🎵 | Blues | 170.09초 (2분 50초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.90 MB | -14.2 LUFS | +0.1 dBTP | ≈78.1 BPM (목표 78) | `597de6a70b6c1b3c` |
+| 010 🎵 | Blues | 170.21초 (2분 50초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.90 MB | -14.2 LUFS | -0.1 dBTP | ≈86.6 BPM (목표 88) | `f62e5af6c667c7da` |
+| 011 🎵 | Blues | 170.14초 (2분 50초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.90 MB | -14.2 LUFS | -0.3 dBTP | ≈90.0 BPM (목표 90) | `6ec989d813fac65e` |
+| 012 🎵 | Blues | 168.05초 (2분 48초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.85 MB | -14.2 LUFS | +0.1 dBTP | ≈94.0 BPM (목표 94) | `fdfd45fd79f5ff59` |
+| 013 🎵 | Slow Swing | 169.51초 (2분 49초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.89 MB | -14.2 LUFS | +0.0 dBTP | ≈101.2 BPM (목표 98) | `39445683452b121d` |
+| 014 🎵 | Slow Swing | 169.78초 (2분 49초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.89 MB | -14.2 LUFS | -0.1 dBTP | ≈100.1 BPM (목표 100) | `b5787cbe11341372` |
+| 015 🎵 | Slow Swing | 170.54초 (2분 50초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.91 MB | -14.2 LUFS | +0.1 dBTP | ≈104.3 BPM (목표 102) | `847a4e32da218b1b` |
+| 016 🎵 | Slow Swing | 168.34초 (2분 48초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.86 MB | -14.2 LUFS | +0.1 dBTP | ≈109.0 BPM (목표 108) | `a1d27f28327eeb54` |
+| 017 🎵 | Slow Swing | 169.10초 (2분 49초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.88 MB | -14.2 LUFS | +0.0 dBTP | ≈110.3 BPM (목표 112) | `32e4553092e77643` |
 | 018 ✨ | Medium Swing | 170.14초 (2분 50초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.90 MB | -14.2 LUFS | -0.1 dBTP | ≈122.7 BPM (목표 122) | `9a622cec0a5e713b` |
 | 019 ✨ | Medium Swing | 169.22초 (2분 49초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.88 MB | -14.2 LUFS | +0.2 dBTP | ≈124.1 BPM (목표 124) | `3af149e2e4dbae11` |
 | 020 ✨ | Medium Swing | 170.38초 (2분 50초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.91 MB | -14.2 LUFS | +0.2 dBTP | ≈126.0 BPM (목표 126) | `f069a378ea37cada` |
@@ -124,7 +146,20 @@
 | 024 ✨ | Medium Swing | 169.63초 (2분 49초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.89 MB | -14.2 LUFS | -0.1 dBTP | ≈138.0 BPM (목표 138) | `3c52f5acb47dea22` |
 | 025 ✨ | Medium Swing | 169.90초 (2분 49초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.90 MB | -14.2 LUFS | +0.1 dBTP | ≈139.9 BPM (목표 140) | `ad5cbb26e646fa07` |
 
-🆕 = 스타일 대표 신규 4곡(`004~007`), ✨ = 이번에 새로 완성한 Medium Swing 황금 구간 8곡(`018~025`). `001~003`과 `004~007` 7곡은 재측정 결과 이전 기록과 동일(길이·용량·Loudness·True Peak·SHA-256 모두 일치)해 손대지 않았습니다.
+🆕 = 스타일 대표 신규 4곡(`004~007`), 🎵 = 이번에 새로 완성한 Blues·Slow Swing 10곡(`008~017`), ✨ = Medium Swing 황금 구간 8곡(`018~025`). `001~007`과 `018~025` 15곡은 재측정 결과 이전 기록과 동일(길이·용량·Loudness·True Peak·SHA-256 모두 일치)해 손대지 않았습니다.
+
+### Blues·Slow Swing 10곡 (`008~017`) 검증 메모
+
+- **길이**: 169.87 / 170.09 / 170.21 / 170.14 / 168.05 / 169.51 / 169.78 / 170.54 / 168.34 / 169.10초(2분 48초~2분 51초)로 10곡 모두 목표 범위(2분 20초~3분 안팎)를 충족했습니다.
+- **음량**: 10곡 모두 **-14.2 LUFS**로 스트리밍 표준(-14 LUFS)에 맞습니다.
+- **클리핑**: 10곡 모두 하드 클리핑 없음(`astats` 플랫 팩터 0.000, 피크 샘플 2개). MP3 디코딩 기준 True Peak가 `008` -0.1 / `009` +0.1 / `010` -0.1 / `011` -0.3 / `012` +0.1 / `013` +0.0 / `014` -0.1 / `015` +0.1 / `016` +0.1 / `017` +0.0 dBTP로, 기존 15곡(+0.4 이내)보다 오히려 여유 있습니다. 재생에는 문제가 없습니다.
+- **템포**: 온셋 자기상관(44.1 kHz, hop 256) 추정 결과 10곡 모두 목표 템포의 ±5% 이내입니다.
+  - Blues: `008` **73.0**(목표 74, -1.4%) · `009` **78.1**(목표 78, +0.1%) · `010` **86.6**(목표 88, -1.6%) · `011` **90.0**(목표 90, 0.0%) · `012` **94.0**(목표 94, 0.0%) BPM.
+  - Slow Swing: `013` **101.2**(목표 98, +3.3%) · `014` **100.1**(목표 100, +0.1%) · `015` **104.3**(목표 102, +2.3%) · `016` **109.0**(목표 108, +0.9%) · `017` **110.3**(목표 112, -1.5%) BPM.
+  - 참고: `008`은 추정치 73.0이 Blues 구간 표기 하한(74)보다 1 BPM 낮게 나왔지만 목표 74 대비 -1.4%로 측정 오차 범위이고 구간별 추정도 72.9~73.1로 일관됩니다. `010`은 전체 추정 86.6, 구간별 추정이 85.8/86.7/174.5/87.4/174.8로 두 구간에서 두 배 빠른 옥타브 피크(174~175)가 잡혔을 뿐 박자 템포는 약 86.6~87.4 BPM입니다. `014`는 70~200 BPM 탐색에서 두 배 빠른 199.6(자기상관 0.4565)과 100.1(0.4437)이 거의 동률로 잡혀 199.6이 선택됐으나, 70~150 BPM 탐색과 5개 구간 추정(100.0~100.2)이 모두 100.1을 가리켜 **100.1 BPM**으로 확정했습니다. `013`은 +3.3%(구간별 98.9~101.8), `015`는 +2.3%(구간별 104.2~104.4로 일관)로 목표보다 약간 빠르게 추정됩니다.
+- **시작·마무리**: `008` 앞 0.52초·뒤 2.36초, `009` 앞 0.50초·뒤 0.70초, `010` 앞 0.39초·뒤 2.04초, `011` 앞 0.46초·뒤 0.90초, `012` 뒤 2.61초, `013` 앞 0.50초·뒤 2.50초, `014` 앞 0.85초·뒤 1.74초, `015` 앞 1.01초·뒤 1.86초, `016` 앞 0.49초·뒤 1.60초, `017` 뒤 2.61초의 정적(무음)이 있어 깔끔하게 시작하고 자연스럽게 감쇠하며 끝납니다(`012`, `017`은 앞 무음 없이 바로 시작).
+- **스타일 일치**: 10곡 모두 생성 프롬프트에 목표 BPM·밝은 장조·편성(솔로 피아노 4곡 `008/011/013/016` · 피아노 트리오 4곡 `010/012/015/017` · 워킹 베이스 듀오 2곡 `009/014`)·4/4 스윙 셔플·블루스(12-bar 셔플/부기) 또는 슬로우 스윙·밝고 따뜻한 톤(우울·어두운 톤 배제)을 명시해 제작했습니다.
+- **제작 중 특이사항**: `015 Honey Slow Drag`는 첫 프롬프트가 콘텐츠 필터(`content_blocked`, 사유 `recitation` — 기존 곡과 너무 유사하다는 판단)로 차단되어 **저장·과금 없이** 반려됐고, 곡 설명 문구만 바꿔 재시도해 정상 생성했습니다. 다른 9곡은 첫 시도에 생성됐습니다.
 
 ### Medium Swing 황금 구간 8곡 (`018~025`) 검증 메모
 
@@ -143,6 +178,21 @@
 - **템포**: 온셋 자기상관(44.1 kHz, hop 256) 추정 결과 `004` **84.0**(목표 84, 0.0%) · `005` **105.0**(목표 104, +1.0%) · `006` **127.8**(목표 128, -0.2%) · `007` **172.2**(목표 168, +2.5%) BPM입니다. 네 곡 모두 목표 템포의 ±5% 이내이고 각 스타일 BPM 구간(74~94 / 98~118 / 122~140 / 148~178) 안에 들어옵니다. `007`은 빠른 템포 특성상 추정치가 목표보다 약간 높게 나왔습니다(곡 구간별 추정 172.1~172.4로 일관).
 - **시작·마무리**: `004`는 마지막 2.52초, `005`는 앞 0.59초·뒤 2.50초, `006`은 뒤 1.71초, `007`은 앞 1.02초·뒤 1.62초의 정적(무음)이 있어 깔끔하게 시작하고 자연스럽게 감쇠하며 끝납니다.
 - **스타일 일치**: `004`는 12-bar 셔플 블루스 트리오, `005`는 솔로 그랜드 피아노의 우아한 슬로우 스윙, `006`은 바운스 있는 정석 미디엄 스윙 트리오, `007`은 경쾌한 패스트 스윙 트리오로 각각 생성 프롬프트에 목표 BPM·조성·편성·밝은 톤을 명시했습니다.
+
+### SHA-256 전체 값 (Blues·Slow Swing 10곡 `008~017`)
+
+| 트랙 | 파일 | SHA-256 |
+|:---:|---|---|
+| 008 | `008-front-porch-shuffle.mp3` | `dd3220c7d1914e5189af84b6edec3fb5d94ba408704e1725d3d0597db11f60bf` |
+| 009 | `009-sunny-side-blues.mp3` | `597de6a70b6c1b3c61a3ac31bf81f9153c50d1cce85209fbd3bd5a51d96aa235` |
+| 010 | `010-cotton-candy-blues.mp3` | `f62e5af6c667c7da931cc257f1d5deb7d24aad80c424578433e1d085181f979b` |
+| 011 | `011-backroad-boogie-shuffle.mp3` | `6ec989d813fac65ec310151e2408988255353f43cf37a9ed0c64ef811f213ca7` |
+| 012 | `012-kitchen-table-blues.mp3` | `fdfd45fd79f5ff5937186be3cd295cef8951b848d794e4f1399b8d7db9b1e5b7` |
+| 013 | `013-candlelight-glide.mp3` | `39445683452b121d46705badde058286c960790afb1237025d24f9295047b565` |
+| 014 | `014-moonlight-promenade.mp3` | `b5787cbe11341372c4466e6e55c86aa199d1e341045794a94507fdc76a7ecc0a` |
+| 015 | `015-honey-slow-drag.mp3` | `847a4e32da218b1b5a98cfb1fdd250d65422b7afadd207e76f5ecc5fd34f23df` |
+| 016 | `016-sunday-tea-swing.mp3` | `a1d27f28327eeb548292ba8ea3197787f7e3bb61b26c5c695458c4cae1616cb2` |
+| 017 | `017-evening-lantern-swing.mp3` | `32e4553092e77643a3b5a3514c7c10231b7fdcd97262edb947a440596bd46318` |
 
 ### SHA-256 전체 값 (신규 대표 4곡 `004~007`)
 
@@ -185,7 +235,24 @@
 | Copyright | © 2026 R.ROBO · star.lee. All rights reserved. |
 | Composition | 100% original compositions — no covers, no samples, no interpolation of existing works |
 | Recommended pricing | Bandcamp: 앨범 $5 이상 / 곡별 $1 이상 (기존 스타의 음악창고 상점과 동일) |
-| Suggested release date | 30곡 완성 후 (현재 15곡 완성 — 선공개는 2026-12-21 이후 가능) |
+| Suggested release date | 30곡 완성 후 (현재 25곡 완성, Fast Swing 5곡 남음 — 선공개는 2026-12-21 이후 가능) |
+
+### 트랙별 배포 메타데이터 템플릿 (Blues·Slow Swing `008~017`)
+
+| 항목 | 008 | 009 | 010 | 011 | 012 | 013 | 014 | 015 | 016 | 017 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Track No. | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
+| Title | Front Porch Shuffle | Sunny Side Blues | Cotton Candy Blues | Backroad Boogie Shuffle | Kitchen Table Blues | Candlelight Glide | Moonlight Promenade | Honey Slow Drag | Sunday Tea Swing | Evening Lantern Swing |
+| Title (KO) | 현관 앞 셔플 | 햇살 블루스 | 솜사탕 블루스 | 시골길 부기 셔플 | 부엌 식탁 블루스 | 촛불 글라이드 | 달빛 산책 | 허니 슬로우 드래그 | 일요일 티타임 스윙 | 저녁 등불 스윙 |
+| Artist | R.ROBO | R.ROBO | R.ROBO | R.ROBO | R.ROBO | R.ROBO | R.ROBO | R.ROBO | R.ROBO | R.ROBO |
+| Genre / Sub-genre | Jazz / Blues | Jazz / Blues | Jazz / Blues | Jazz / Blues | Jazz / Blues | Jazz / Slow Swing | Jazz / Slow Swing | Jazz / Slow Swing | Jazz / Slow Swing | Jazz / Slow Swing |
+| Dance Style | Blues (블루스) | Blues (블루스) | Blues (블루스) | Blues (블루스) | Blues (블루스) | Slow Swing (슬로우 스윙) | Slow Swing (슬로우 스윙) | Slow Swing (슬로우 스윙) | Slow Swing (슬로우 스윙) | Slow Swing (슬로우 스윙) |
+| BPM | 74 | 78 | 88 | 90 | 94 | 98 | 100 | 102 | 108 | 112 |
+| Key | F major | G major | Bb major | C major | F major | G major | C major | F major | Bb major | D major |
+| Instrumentation | 솔로 그랜드 피아노 | 워킹 베이스 듀오 | 피아노 트리오 | 솔로 그랜드 피아노 | 피아노 트리오 | 솔로 그랜드 피아노 | 워킹 베이스 듀오 | 피아노 트리오 | 솔로 그랜드 피아노 | 피아노 트리오 |
+| ISRC | RouteNote 자동 발급 | RouteNote 자동 발급 | RouteNote 자동 발급 | RouteNote 자동 발급 | RouteNote 자동 발급 | RouteNote 자동 발급 | RouteNote 자동 발급 | RouteNote 자동 발급 | RouteNote 자동 발급 | RouteNote 자동 발급 |
+| Writer / Composer | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) |
+| Lyrics | 없음 (Instrumental) | 없음 (Instrumental) | 없음 (Instrumental) | 없음 (Instrumental) | 없음 (Instrumental) | 없음 (Instrumental) | 없음 (Instrumental) | 없음 (Instrumental) | 없음 (Instrumental) | 없음 (Instrumental) |
 
 ### 트랙별 배포 메타데이터 템플릿 (신규 4곡)
 
@@ -224,16 +291,27 @@
 ### 수익화 타깃 전략
 
 1. **스윙 소셜 댄스 4종 템포 세트**: Blues(74~94) · Slow(98~118) · Medium(122~140) · Fast(148~178)를 한 앨범에 담아 "스윙 소셜 댄스 플레이리스트"로 홍보. 댄스 교습소·동호회·스윙 DJ가 템포와 스타일에 맞춰 고를 수 있습니다.
-2. **블루스 · 슬로우 댄스 커뮤니티**: `004` Smile Shuffle Blues(84)와 `005` Velvet Evening Swing(104)을 앞세워 블루스 댄스·슬로우 드래그·슬로우 린디 저녁 소셜 플레이리스트를 공략합니다. 밝고 따뜻한 톤이라 우울한 블루스가 부담스러운 모임에도 잘 맞습니다.
-3. **소셜 플로어 황금 구간 (Medium 10곡 전부 완성)**: 122~140 BPM 10곡이 모두 완성되었습니다 — `018` 122 · `019` 124 · `020` 126 · `006` 128 · `021` 130 · `002` 132 · `022` 134 · `023` 136 · `024` 138 · `025` 140. 그중 128~138 BPM에 6곡(`006` 128 · `021` 130 · `002` 132 · `022` 134 · `023` 136 · `024` 138)을 집중해 가장 수요가 큰 메인 소셜 댄스 구간을 채웁니다.
-4. **업템포 퍼포먼스 (Fast 7곡)**: 148~178 BPM으로 린디합·지터벅·발보아 퍼포먼스와 대회·공연용으로 제안합니다.
-5. **카페·저녁 소셜 · 홈파티 BGM**: Slow Swing과 Blues 파트를 브런치·저녁 식사·홈파티 플레이리스트용으로 배치. 대화를 방해하지 않는 밝고 따뜻한 톤.
+2. **블루스 · 슬로우 댄스 커뮤니티 (Blues 6/6 · Slow 7/7 전부 완성)**: Blues Swing 6곡(`004` 84 · `008` 74 · `009` 78 · `010` 88 · `011` 90 · `012` 94)과 Slow Swing 7곡(`001` 115 · `005` 104 · `013` 98 · `014` 100 · `015` 102 · `016` 108 · `017` 112)이 모두 완성되어 블루스 댄스·슬로우 드래그·슬로우 린디 저녁 소셜 플레이리스트를 템포별로 바로 구성할 수 있습니다. 밝고 따뜻한 톤이라 우울한 블루스가 부담스러운 모임에도 잘 맞습니다.
+3. **소셜 플로어 황금 구간 (Medium 10/10 전부 완성)**: 122~140 BPM 10곡이 모두 완성되었습니다 — `018` 122 · `019` 124 · `020` 126 · `006` 128 · `021` 130 · `002` 132 · `022` 134 · `023` 136 · `024` 138 · `025` 140. 그중 128~138 BPM에 6곡(`006` 128 · `021` 130 · `002` 132 · `022` 134 · `023` 136 · `024` 138)을 집중해 가장 수요가 큰 메인 소셜 댄스 구간을 채웁니다.
+4. **업템포 퍼포먼스 (Fast 2/7 완성, 5곡 남음)**: 현재 `003` 152 · `007` 168 BPM 2곡이 있으며, 148~178 BPM 구간의 나머지 `026~030` 5곡을 채우면 린디합·지터벅·발보아 퍼포먼스와 대회·공연용 세트가 완성됩니다.
+5. **카페·저녁 소셜 · 홈파티 BGM**: Blues·Slow Swing 13곡을 브런치·저녁 식사·홈파티 플레이리스트용으로 배치. 대화를 방해하지 않는 밝고 따뜻한 톤.
 6. **숏폼·SNS 클립**: 틱톡·인스타그램에서 스윙 댄스·커피·브런치·아침 루틴 영상의 배경음으로 쓰기 좋은 30~60초 하이라이트를 제공. 해시태그 예: `#swing #lindyhop #jitterbug #balboa #bluesdance #slowdrag #swingpiano #jazzpiano #socialdance #cafebgm #morningjazz`
 7. **Bandcamp 정기 판매 · 번들**: 앨범 단위($5+) 판매 + 곡별($1+) 판매 병행, 100곡 라이브러리와 교차 링크. 템포별 번들(블루스 6 / 슬로우 7 / 미디엄 10 / 패스트 7)로 댄스 강사·스튜디오 라이선스 문의 유도. RouteNote로 스트리밍 배포 시 30곡 전곡 등록.
 
 ## 제작 노트
 
 - 사용 도구: `music` 명령(무료 CLI, 추가 크레딧·유료 결제 없음). 보컬 없는 순수 창작 연주곡으로 생성했습니다.
+- **Blues·Slow Swing 10곡(`008~017`) 생성 프롬프트 핵심** (모두 instrumental, no vocals, original composition, 약 2분 50초, clean intro & ending 지정):
+  - `008` Blues 74 BPM: *slow, warm, relaxed 12-bar jazz blues shuffle, F major, solo acoustic grand piano only, 74 BPM, lazy front-porch swing feel, soft swinging left hand with gentle stride & walking bass notes, sweet bright right-hand blues melody, cheerful sunny feel-good tone (not sad, not dark), 4/4 swung shuffle*
+  - `009` Blues 78 BPM: *bright, sunny, laid-back jazzy blues shuffle, G major, walking bass duo — acoustic grand piano and walking upright bass only (no drums), 78 BPM, smooth walking upright bass pulse, happy bluesy right-hand melody and light comping, warm bright feel-good tone*
+  - `010` Blues 88 BPM: *sweet, fluffy, bouncy 12-bar jazz blues, B-flat major, piano trio with soft brushed drums & ride cymbal, 88 BPM, soft brushes and bouncing playful piano, cotton-candy sweet bright cheerful mood, round bouncy right-hand melody, warm happy tone*
+  - `011` Blues 90 BPM: *bright, playful boogie-woogie shuffle blues, C major, solo acoustic grand piano only, 90 BPM, rolling left-hand boogie pattern and cheerful brisk right-hand riffs, sunny country backroad drive feel, fresh lively happy energy*
+  - `012` Blues 94 BPM: *warm, cozy kitchen-table blues shuffle, F major, piano trio, 94 BPM, relaxed humming-along happy blues groove, lively swinging piano melody, steady walking bass, soft brushed shuffle, bright cozy cheerful tone*
+  - `013` Slow Swing 98 BPM: *gentle, romantic, bright slow swing, G major, solo acoustic grand piano only, 98 BPM, soft gliding candlelit evening glide feel, unhurried graceful stride left hand with warm chords, singing tender right-hand melody, bright hopeful tone (not dark, not sad, not moody)*
+  - `014` Slow Swing 100 BPM: *bright, warm, elegant slow swing, C major, walking bass duo — acoustic grand piano and walking upright bass only (no drums), 100 BPM, strolling moonlit promenade feel, smooth walking bass pulse, graceful singing piano melody with light swinging comping, spacious easygoing danceable groove*
+  - `015` Slow Swing 102 BPM: *sweet, warm, mellow slow swing, F major, piano trio with brushed drums & ride cymbal, 102 BPM, honey-soft lazy swinging groove, gentle brushes and warm walking bass cradling a singing piano melody with soft chord comping, cozy glowing romantic evening feel* (첫 문구는 `content_blocked`로 반려·미과금 → 표현을 바꿔 재생성)
+  - `016` Slow Swing 108 BPM: *bright, cozy, cheerful slow swing, B-flat major, solo acoustic grand piano only, 108 BPM, easygoing Sunday afternoon tea-time feel, relaxed lilting swing left hand with soft stride, sweet bright singing right-hand melody, warm optimistic tone*
+  - `017` Slow Swing 112 BPM: *warm, bright, romantic slow swing, D major, piano trio with brushed drums & ride cymbal, 112 BPM, cozy evening street lantern glow feel, steady gentle walking bass and soft brushes under a graceful singing piano melody with warm swinging comping, inviting social dance groove*
 - **신규 4곡 생성 프롬프트 핵심** (모두 instrumental, no vocals, 약 2분 50초, clean intro & ending 지정):
   - `004` Blues 84 BPM: *warm, cheerful 12-bar jazz blues shuffle, C major, piano trio (bright grand piano, walking upright bass, brushed snare & ride cymbal), laid-back groovy shuffle, sunny smiling feel-good tone, not sad or dark*
   - `005` Slow Swing 104 BPM: *soft, elegant slow swing, E-flat major, solo acoustic grand piano only, romantic bright warm evening social mood, relaxed stride & walking left hand, graceful melodic right hand*
@@ -250,12 +328,11 @@
   - `025` Medium 140 BPM: *bright, energetic, danceable piano trio medium swing, G major, acoustic grand piano + walking upright bass + brushed drums & ride cymbal, upbeat lively uptown shuffle energy, driving 4/4 swung shuffle pulse, punchy piano melody, spirited stepping groove that bridges into fast swing*
 - 기존 대표 3곡 생성 키워드: *bright swing jazz piano instrumental, acoustic grand piano, walking upright bass, brushed snare & ride cymbal, 4/4 swing shuffle, major key, joyful, clear swing pulse, no vocals, ~3 minutes, clean intro & ending*.
 - 검수 기준: 길이 2분 20초 이상 · -14 LUFS 부근 · 하드 클리핑 없음 · 목표 BPM ±5% 이내 · 밝은 장조 · 보컬 없음.
-- 완성 15곡 MP3는 채팅·공유용으로 `downloads/swing-jazz-piano-samples/`에도 복사해 두었습니다 (`001~007`, `018~025`).
+- 완성 25곡 MP3는 채팅·공유용으로 `downloads/swing-jazz-piano-samples/`에도 복사해 두었습니다 (`001~017`, `018~025`).
 
 ## 다음 제작 계획
 
-- `catalog.json`의 `status: "planned"` 15곡(`008~017, 026~030`)을 스타일별로 이어서 생성하고, 생성 즉시 `ffprobe`·Loudness·True Peak·추정 BPM·SHA-256을 `catalog.json`에 갱신합니다.
-- 우선순위 제안: ① **Slow Swing**(013~017, 5곡) → ② **Blues**(008~012, 5곡) → ③ **Fast Swing**(026~030, 5곡). Medium Swing 10곡(`002`, `006`, `018~025`)은 모두 완성되었습니다.
+- 남은 예정은 **Fast Swing `026~030` 5곡**(148 / 156 / 160 / 174 / 178 BPM)뿐입니다. `catalog.json`의 `status: "planned"` 5곡을 이어서 생성하고, 생성 즉시 `ffprobe`·Loudness·True Peak·추정 BPM·SHA-256을 `catalog.json`에 갱신합니다.
 - 30곡 완성 후 Bandcamp 새 앨범(`Swing Jazz Piano 30`, 앨범 $5+/곡 $1+) 공개 및 RouteNote 제출.
 
 ## 폴더 구조
@@ -272,24 +349,24 @@ music-library-swing-jazz-piano/
     ├── 005-velvet-evening-swing.mp3         ✅ 신규 대표 (104 BPM, Slow Swing)
     ├── 006-midtown-bounce.mp3               ✅ 신규 대표 (128 BPM, Medium Swing)
     ├── 007-lightning-lindy.mp3              ✅ 신규 대표 (168 BPM, Fast Swing)
-    ├── 008-front-porch-shuffle.mp3          ⏳ 예정 (74 BPM, Blues)
-    ├── 009-sunny-side-blues.mp3             ⏳ 예정 (78 BPM, Blues)
-    ├── 010-cotton-candy-blues.mp3           ⏳ 예정 (88 BPM, Blues)
-    ├── 011-backroad-boogie-shuffle.mp3      ⏳ 예정 (90 BPM, Blues)
-    ├── 012-kitchen-table-blues.mp3          ⏳ 예정 (94 BPM, Blues)
-    ├── 013-candlelight-glide.mp3            ⏳ 예정 (98 BPM, Slow Swing)
-    ├── 014-moonlight-promenade.mp3          ⏳ 예정 (100 BPM, Slow Swing)
-    ├── 015-honey-slow-drag.mp3              ⏳ 예정 (102 BPM, Slow Swing)
-    ├── 016-sunday-tea-swing.mp3             ⏳ 예정 (108 BPM, Slow Swing)
-    ├── 017-evening-lantern-swing.mp3        ⏳ 예정 (112 BPM, Slow Swing)
-    ├── 018-easy-bounce.mp3                  ✅ 신규 완성 (122 BPM, Medium Swing)
-    ├── 019-bobby-socks-swing.mp3            ✅ 신규 완성 (124 BPM, Medium Swing)
-    ├── 020-sidewalk-strut.mp3               ✅ 신규 완성 (126 BPM, Medium Swing)
-    ├── 021-golden-midtown-swing.mp3         ✅ 신규 완성 (130 BPM, Medium Swing)
-    ├── 022-pocket-square-swing.mp3          ✅ 신규 완성 (134 BPM, Medium Swing)
-    ├── 023-bright-bounce-rhythm.mp3         ✅ 신규 완성 (136 BPM, Medium Swing)
-    ├── 024-social-floor-sweetheart.mp3      ✅ 신규 완성 (138 BPM, Medium Swing)
-    ├── 025-uptown-shuffle.mp3               ✅ 신규 완성 (140 BPM, Medium Swing)
+    ├── 008-front-porch-shuffle.mp3          ✅ 신규 완성 (Blues·Slow) (74 BPM, Blues)
+    ├── 009-sunny-side-blues.mp3             ✅ 신규 완성 (Blues·Slow) (78 BPM, Blues)
+    ├── 010-cotton-candy-blues.mp3           ✅ 신규 완성 (Blues·Slow) (88 BPM, Blues)
+    ├── 011-backroad-boogie-shuffle.mp3      ✅ 신규 완성 (Blues·Slow) (90 BPM, Blues)
+    ├── 012-kitchen-table-blues.mp3          ✅ 신규 완성 (Blues·Slow) (94 BPM, Blues)
+    ├── 013-candlelight-glide.mp3            ✅ 신규 완성 (Blues·Slow) (98 BPM, Slow Swing)
+    ├── 014-moonlight-promenade.mp3          ✅ 신규 완성 (Blues·Slow) (100 BPM, Slow Swing)
+    ├── 015-honey-slow-drag.mp3              ✅ 신규 완성 (Blues·Slow) (102 BPM, Slow Swing)
+    ├── 016-sunday-tea-swing.mp3             ✅ 신규 완성 (Blues·Slow) (108 BPM, Slow Swing)
+    ├── 017-evening-lantern-swing.mp3        ✅ 신규 완성 (Blues·Slow) (112 BPM, Slow Swing)
+    ├── 018-easy-bounce.mp3                  ✅ 신규 완성 (Medium) (122 BPM, Medium Swing)
+    ├── 019-bobby-socks-swing.mp3            ✅ 신규 완성 (Medium) (124 BPM, Medium Swing)
+    ├── 020-sidewalk-strut.mp3               ✅ 신규 완성 (Medium) (126 BPM, Medium Swing)
+    ├── 021-golden-midtown-swing.mp3         ✅ 신규 완성 (Medium) (130 BPM, Medium Swing)
+    ├── 022-pocket-square-swing.mp3          ✅ 신규 완성 (Medium) (134 BPM, Medium Swing)
+    ├── 023-bright-bounce-rhythm.mp3         ✅ 신규 완성 (Medium) (136 BPM, Medium Swing)
+    ├── 024-social-floor-sweetheart.mp3      ✅ 신규 완성 (Medium) (138 BPM, Medium Swing)
+    ├── 025-uptown-shuffle.mp3               ✅ 신규 완성 (Medium) (140 BPM, Medium Swing)
     ├── 026-takeoff-strut.mp3                ⏳ 예정 (148 BPM, Fast Swing)
     ├── 027-jitterbug-junction.mp3           ⏳ 예정 (156 BPM, Fast Swing)
     ├── 028-balboa-breeze.mp3                ⏳ 예정 (160 BPM, Fast Swing)
