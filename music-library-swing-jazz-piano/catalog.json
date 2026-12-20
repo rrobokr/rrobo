@@ -48,10 +48,10 @@
       "avg": 123.1
     },
     "total_tracks": 30,
-    "completed_tracks": 25,
-    "planned_tracks": 5,
-    "completed_duration_sec": 4266.072,
-    "completed_duration_display": "71분 06초 (4266.07초)",
+    "completed_tracks": 30,
+    "planned_tracks": 0,
+    "completed_duration_sec": 5112.192,
+    "completed_duration_display": "85분 12초 (5112.19초)",
     "estimated_full_album_minutes": 85,
     "instrumentation_counts": {
       "solo": 10,
@@ -81,7 +81,7 @@
       "Short-form dance video clips"
     ],
     "restructure_note": "2026-12-20: 30곡을 실제 스윙 소셜 댄스 4종 구성(Blues Swing 6 · Slow Swing 7 · Medium Swing 10 · Fast Swing 7)으로 재편성. 기존 001~003(115/132/152 BPM)은 파일·측정값 그대로 유지하고 각 스타일에 재배치. 004~007은 4개 스타일 대표 신규 곡.",
-    "progress_note": "2026-12-20: Blues Swing 008~012(5곡) · Slow Swing 013~017(5곡) 10곡 추가 완성(총 25/30곡). Blues Swing 6/6 · Slow Swing 7/7 · Medium Swing 10/10 전부 완성, Fast Swing 2/7. 남은 예정 5곡: Fast Swing 026~030.",
+    "progress_note": "2026-12-20: Fast Swing 026~030 5곡 추가 완성 — 30/30곡 전부 완성(Blues Swing 6/6 · Slow Swing 7/7 · Medium Swing 10/10 · Fast Swing 7/7). 예정 곡 없음. 앨범 30곡 완주.",
     "created_at": "2026-12-20"
   },
   "styles": [
@@ -207,7 +207,12 @@
       ],
       "completed_numbers": [
         "003",
-        "007"
+        "007",
+        "026",
+        "027",
+        "028",
+        "029",
+        "030"
       ],
       "use": "업템포 린디합 · 지터벅 · 발보아",
       "description": "신나는 업템포 린디합·지터벅·발보아용 패스트 스윙."
@@ -239,7 +244,12 @@
     "022-pocket-square-swing.mp3",
     "023-bright-bounce-rhythm.mp3",
     "024-social-floor-sweetheart.mp3",
-    "025-uptown-shuffle.mp3"
+    "025-uptown-shuffle.mp3",
+    "026-takeoff-strut.mp3",
+    "027-jitterbug-junction.mp3",
+    "028-balboa-breeze.mp3",
+    "029-whirlwind-lindy.mp3",
+    "030-flash-finale.mp3"
   ],
   "representatives": [
     "004",
@@ -1274,10 +1284,23 @@
       "relative_path": "music-library-swing-jazz-piano/tracks/026-takeoff-strut.mp3",
       "is_sample": false,
       "is_representative": false,
-      "status": "planned",
-      "duration_sec": null,
-      "sha256": null,
-      "generated_at": null
+      "status": "complete",
+      "duration_sec": 170.376,
+      "duration_display": "2분 50초 (170초)",
+      "codec": "mp3",
+      "sample_rate": 48000,
+      "channels": 2,
+      "bit_rate": 192366,
+      "file_size_bytes": 4096832,
+      "loudness_lufs": -14.2,
+      "loudness_range_lu": 2.9,
+      "true_peak_dbtp": 0.1,
+      "measured_bpm_estimate": 146.2,
+      "bpm_match_percent": -1.2,
+      "bpm_verified": true,
+      "sha256": "f8542d049ba68d246eab530d7dd45fb84e5693b702176e6e6f5ca0bd84572cd4",
+      "generated_at": "2026-12-20",
+      "generator": "music (free CLI, media-generation)"
     },
     {
       "number": "027",
@@ -1301,10 +1324,23 @@
       "relative_path": "music-library-swing-jazz-piano/tracks/027-jitterbug-junction.mp3",
       "is_sample": false,
       "is_representative": false,
-      "status": "planned",
-      "duration_sec": null,
-      "sha256": null,
-      "generated_at": null
+      "status": "complete",
+      "duration_sec": 169.584,
+      "duration_display": "2분 49초 (169초)",
+      "codec": "mp3",
+      "sample_rate": 48000,
+      "channels": 2,
+      "bit_rate": 192368,
+      "file_size_bytes": 4077824,
+      "loudness_lufs": -14.2,
+      "loudness_range_lu": 3.2,
+      "true_peak_dbtp": 0.2,
+      "measured_bpm_estimate": 154.8,
+      "bpm_match_percent": -0.8,
+      "bpm_verified": true,
+      "sha256": "6d559da175a326a1a0a8478a117e20c2efebb96480cac1dc923e07a5ad6ee0f3",
+      "generated_at": "2026-12-20",
+      "generator": "music (free CLI, media-generation)"
     },
     {
       "number": "028",
@@ -1328,10 +1364,23 @@
       "relative_path": "music-library-swing-jazz-piano/tracks/028-balboa-breeze.mp3",
       "is_sample": false,
       "is_representative": false,
-      "status": "planned",
-      "duration_sec": null,
-      "sha256": null,
-      "generated_at": null
+      "status": "complete",
+      "duration_sec": 168.528,
+      "duration_display": "2분 48초 (168초)",
+      "codec": "mp3",
+      "sample_rate": 48000,
+      "channels": 2,
+      "bit_rate": 192370,
+      "file_size_bytes": 4052480,
+      "loudness_lufs": -14.2,
+      "loudness_range_lu": 4.3,
+      "true_peak_dbtp": -0.0,
+      "measured_bpm_estimate": 160.1,
+      "bpm_match_percent": 0.1,
+      "bpm_verified": true,
+      "sha256": "99cf904dd26e0e7c5abf81de5367e2bf20c44a0638c2082f4731ef5e32b3f273",
+      "generated_at": "2026-12-20",
+      "generator": "music (free CLI, media-generation)"
     },
     {
       "number": "029",
@@ -1355,10 +1404,23 @@
       "relative_path": "music-library-swing-jazz-piano/tracks/029-whirlwind-lindy.mp3",
       "is_sample": false,
       "is_representative": false,
-      "status": "planned",
-      "duration_sec": null,
-      "sha256": null,
-      "generated_at": null
+      "status": "complete",
+      "duration_sec": 170.568,
+      "duration_display": "2분 50초 (170초)",
+      "codec": "mp3",
+      "sample_rate": 48000,
+      "channels": 2,
+      "bit_rate": 192366,
+      "file_size_bytes": 4101440,
+      "loudness_lufs": -14.2,
+      "loudness_range_lu": 2.9,
+      "true_peak_dbtp": 0.3,
+      "measured_bpm_estimate": 169.9,
+      "bpm_match_percent": -2.4,
+      "bpm_verified": true,
+      "sha256": "1641b3d490a6517c439b9dc9b8a3f7b025ba415c101ef3c76c4cb0a5309e8c4a",
+      "generated_at": "2026-12-20",
+      "generator": "music (free CLI, media-generation)"
     },
     {
       "number": "030",
@@ -1382,10 +1444,23 @@
       "relative_path": "music-library-swing-jazz-piano/tracks/030-flash-finale.mp3",
       "is_sample": false,
       "is_representative": false,
-      "status": "planned",
-      "duration_sec": null,
-      "sha256": null,
-      "generated_at": null
+      "status": "complete",
+      "duration_sec": 167.064,
+      "duration_display": "2분 47초 (167초)",
+      "codec": "mp3",
+      "sample_rate": 48000,
+      "channels": 2,
+      "bit_rate": 192373,
+      "file_size_bytes": 4017344,
+      "loudness_lufs": -14.2,
+      "loudness_range_lu": 1.5,
+      "true_peak_dbtp": 0.4,
+      "measured_bpm_estimate": 172.1,
+      "bpm_match_percent": -3.3,
+      "bpm_verified": true,
+      "sha256": "e9c977f261e04ab895399f807b5fecff26ea98d78d25561446d0d17822b89feb",
+      "generated_at": "2026-12-20",
+      "generator": "music (free CLI, media-generation)"
     }
   ]
 }

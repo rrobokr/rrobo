@@ -9,10 +9,11 @@
 - **2026-12-20 재편성**: 30곡을 실제 스윙 소셜 댄스 4종 구성 — **Blues Swing(블루스) · Slow Swing(슬로우) · Medium Swing(미디엄) · Fast Swing(패스트)** — 으로 다시 짰습니다. 기존 완성 3곡(`001` 115 BPM · `002` 132 BPM · `003` 152 BPM)은 파일과 측정값을 그대로 유지하고 각 스타일에 재배치했으며, 스타일별 대표 신규 4곡(`004~007`)을 새로 제작했습니다.
 - **2026-12-20 Medium Swing 8곡 추가 완성**: 소셜 플로어 황금 구간 **`018~025`(122~140 BPM)** 8곡을 이어서 제작해 **Medium Swing 10곡(`002`, `006`, `018~025`)이 모두 완성**되었습니다.
 - **2026-12-20 Blues Swing 5곡(`008~012`) · Slow Swing 5곡(`013~017`) 추가 완성**: 74~112 BPM의 느린 두 파트 10곡을 이어서 제작해 **Blues Swing 6곡(`004`, `008~012`)과 Slow Swing 7곡(`001`, `005`, `013~017`)이 모두 완성**되었습니다. 총 **25/30곡 완성**(Medium 10/10 · Slow 7/7 · Blues 6/6 · Fast 2/7).
+- **2026-12-20 Fast Swing 5곡(`026~030`) 추가 완성 — 30/30곡 완주**: 148~178 BPM의 업템포 5곡(`026` 148 · `027` 156 · `028` 160 · `029` 174 · `030` 178 BPM)을 이어서 제작해 **Fast Swing 7곡(`003`, `007`, `026~030`)까지 모두 완성**되었습니다. 이로써 **30곡 전부 완성(Blues Swing 6/6 · Slow Swing 7/7 · Medium Swing 10/10 · Fast Swing 7/7), 예정 곡 0곡**으로 앨범을 완주했습니다.
 
 ## 앨범 현황
 
-**총 30곡 기획 · 25곡 완성(기존 샘플 3곡 + 신규 대표 4곡 + Medium 8곡 + Blues·Slow 10곡) · 5곡 예정** (2026-12-20 기준)
+**총 30곡 기획 · 30곡 전부 완성(기존 샘플 3곡 + 신규 대표 4곡 + Medium 8곡 + Blues·Slow 10곡 + Fast 5곡) · 0곡 예정** (2026-12-20 기준)
 
 | 항목 | 내용 |
 |:---:|---|
@@ -21,8 +22,8 @@
 | 총 트랙 | 30곡 (솔로 그랜드 피아노 10곡 · 피아노 트리오 16곡 · 워킹 베이스 듀오 4곡) |
 | 댄스 스타일 | Blues Swing 6곡 · Slow Swing 7곡 · Medium Swing 10곡 · Fast Swing 7곡 |
 | 템포 범위 | 74 ~ 178 BPM (평균 123.1 BPM) |
-| 완성 트랙 | 001~017, 018~025 (25곡) — 기존 001~003 + 신규 대표 004~007 + Medium 018~025 + Blues 008~012 · Slow 013~017 |
-| 완성 트랙 재생 시간 | 71분 06초 (4266.07초) |
+| 완성 트랙 | 001~030 (30곡 전부) — 기존 001~003 + 신규 대표 004~007 + Blues 008~012 · Slow 013~017 + Medium 018~025 + Fast 026~030 |
+| 완성 트랙 재생 시간 | 85분 12초 (5112.19초) |
 | 기획 전체 예상 재생 시간 | 약 85분 (곡당 약 2분 50초 기준) |
 | 보컬 | 없음 (전곡 연주곡) |
 | Explicit | No |
@@ -34,7 +35,7 @@
 | **Blues Swing** | 블루스 | 74~94 | 6곡 | 6곡 (004, 008, 009, 010, 011, 012) | 004, 008, 009, 010, 011, 012 | 슬로우 블루스 · 12-bar 셔플 블루스 · 블루스 소셜 댄스 |
 | **Slow Swing** | 슬로우 스윙 | 98~118 | 7곡 | 7곡 (001, 005, 013, 014, 015, 016, 017) | 001, 005, 013, 014, 015, 016, 017 | 여유로운 워킹/스트라이드 · 밝은 슬로우 린디 · 저녁 소셜 |
 | **Medium Swing** | 미디엄 스윙 | 122~140 | 10곡 | 10곡 (002, 006, 018, 019, 020, 021, 022, 023, 024, 025) | 002, 006, 018, 019, 020, 021, 022, 023, 024, 025 | 소셜 플로어 황금 구간 · 린디합 메인 템포 |
-| **Fast Swing** | 패스트 스윙 | 148~178 | 7곡 | 2곡 (003, 007) | 003, 007, 026, 027, 028, 029, 030 | 업템포 린디합 · 지터벅 · 발보아 |
+| **Fast Swing** | 패스트 스윙 | 148~178 | 7곡 | 7곡 (003, 007, 026, 027, 028, 029, 030) | 003, 007, 026, 027, 028, 029, 030 | 업템포 린디합 · 지터벅 · 발보아 |
 
 | 스타일 | 한 줄 설명 |
 |---|---|
@@ -48,10 +49,10 @@
 > - `004~007`은 네 스타일을 대표하는 **신규 대표 4곡**입니다: `004` Blues 84 BPM · `005` Slow Swing 104 BPM · `006` Medium Swing 128 BPM · `007` Fast Swing 168 BPM.
 > - `008~012` Blues Swing 5곡(74~94 BPM)과 `013~017` Slow Swing 5곡(98~112 BPM)은 **2026-12-20 추가 완성**했습니다 — Blues `008` 74 · `009` 78 · `010` 88 · `011` 90 · `012` 94 BPM / Slow `013` 98 · `014` 100 · `015` 102 · `016` 108 · `017` 112 BPM.
 > - `018~025` Medium Swing 8곡(122~140 BPM)도 **2026-12-20 추가 완성**했습니다 — `018` 122 · `019` 124 · `020` 126 · `021` 130 · `022` 134 · `023` 136 · `024` 138 · `025` 140 BPM.
-> - 남은 예정은 **`026~030` Fast Swing 5곡**뿐입니다 — `026` 148 · `027` 156 · `028` 160 · `029` 174 · `030` 178 BPM.
+> - `026~030` Fast Swing 5곡(148~178 BPM)도 **2026-12-20 추가 완성**했습니다 — `026` 148 · `027` 156 · `028` 160 · `029` 174 · `030` 178 BPM. **남은 예정 없음 (30/30 완주).**
 > - 스타일별 곡 수: Blues 6 (004 + 008~012) · Slow Swing 7 (001, 005 + 013~017) · Medium Swing 10 (002, 006 + 018~025) · Fast Swing 7 (003, 007 + 026~030).
 
-## 완성 트랙 (25곡)
+## 완성 트랙 (30곡)
 
 | 트랙 | 구분 | 스타일 | 제목 (EN) | 한국어 제목 | BPM | Key | 편성 | 길이 | 파일 |
 |:---:|:---:|:---:|---|---|---:|:---:|---|---|---|
@@ -80,8 +81,13 @@
 | 023 | 신규 완성 (Medium) | Medium Swing | Bright Bounce Rhythm | 브라이트 바운스 리듬 | 136 | A major | 솔로 그랜드 피아노 | 2분 50초 (170.06초) | [023-bright-bounce-rhythm.mp3](tracks/023-bright-bounce-rhythm.mp3) |
 | 024 | 신규 완성 (Medium) | Medium Swing | Social Floor Sweetheart | 소셜 플로어 스위트하트 | 138 | Eb major | 피아노 트리오 (업라이트 베이스 + 브러시 드럼) | 2분 49초 (169.63초) | [024-social-floor-sweetheart.mp3](tracks/024-social-floor-sweetheart.mp3) |
 | 025 | 신규 완성 (Medium) | Medium Swing | Uptown Shuffle | 업타운 셔플 | 140 | G major | 피아노 트리오 (업라이트 베이스 + 브러시 드럼) | 2분 49초 (169.90초) | [025-uptown-shuffle.mp3](tracks/025-uptown-shuffle.mp3) |
+| 026 | 신규 완성 (Fast) | Fast Swing | Takeoff Strut | 이륙 스트럿 | 148 | C major | 솔로 그랜드 피아노 | 2분 50초 (170.38초) | [026-takeoff-strut.mp3](tracks/026-takeoff-strut.mp3) |
+| 027 | 신규 완성 (Fast) | Fast Swing | Jitterbug Junction | 지터벅 정션 | 156 | F major | 피아노 트리오 (업라이트 베이스 + 브러시 드럼) | 2분 49초 (169.58초) | [027-jitterbug-junction.mp3](tracks/027-jitterbug-junction.mp3) |
+| 028 | 신규 완성 (Fast) | Fast Swing | Balboa Breeze | 발보아 브리즈 | 160 | Bb major | 워킹 베이스 듀오 (피아노 + 업라이트 베이스) | 2분 48초 (168.53초) | [028-balboa-breeze.mp3](tracks/028-balboa-breeze.mp3) |
+| 029 | 신규 완성 (Fast) | Fast Swing | Whirlwind Lindy | 회오리 린디 | 174 | G major | 피아노 트리오 (업라이트 베이스 + 브러시 드럼) | 2분 50초 (170.57초) | [029-whirlwind-lindy.mp3](tracks/029-whirlwind-lindy.mp3) |
+| 030 | 신규 완성 (Fast) | Fast Swing | Flash Finale | 플래시 피날레 | 178 | A major | 피아노 트리오 (업라이트 베이스 + 브러시 드럼) | 2분 47초 (167.06초) | [030-flash-finale.mp3](tracks/030-flash-finale.mp3) |
 
-## 전체 30곡 트랙리스트 (026~030만 `planned`)
+## 전체 30곡 트랙리스트 (30곡 전부 완성)
 
 | 트랙 | 스타일 | 제목 (EN) | 한국어 제목 | BPM | Key | 편성 | 상태 | 곡 설명 |
 |:---:|:---:|---|---|---:|:---:|---|:---:|---|
@@ -110,11 +116,11 @@
 | 023 | Medium Swing | Bright Bounce Rhythm | 브라이트 바운스 리듬 | 136 | A major | 솔로 그랜드 피아노 | ✨ 신규 완성 | 햇살처럼 밝게 튀는 리듬의 솔로 피아노 스윙. 136 BPM의 경쾌한 바운스로 발끝을 들썩이게 한다. |
 | 024 | Medium Swing | Social Floor Sweetheart | 소셜 플로어 스위트하트 | 138 | Eb major | 피아노 트리오 | ✨ 신규 완성 | 소셜 플로어의 스위트하트 같은 사랑스러운 트리오 스윙. 황금 구간의 정점 138 BPM에서 모두를 미소 짓게 한다. |
 | 025 | Medium Swing | Uptown Shuffle | 업타운 셔플 | 140 | G major | 피아노 트리오 | ✨ 신규 완성 | 업타운의 활기를 담은 140 BPM 트리오 미디엄 스윙. 패스트 스윙으로 넘어가는 에너지의 셔플. |
-| 026 | Fast Swing | Takeoff Strut | 이륙 스트럿 | 148 | C major | 솔로 그랜드 피아노 | ⏳ 예정 | 활주로에서 날아오르는 듯한 경쾌한 솔로 피아노 패스트 스윙. 패스트 파트의 문을 여는 148 BPM. |
-| 027 | Fast Swing | Jitterbug Junction | 지터벅 정션 | 156 | F major | 피아노 트리오 | ⏳ 예정 | 지터벅의 들뜬 교차로 같은 신나는 트리오 스윙. 156 BPM의 촘촘한 스윙 펄스가 발을 바쁘게 만든다. |
-| 028 | Fast Swing | Balboa Breeze | 발보아 브리즈 | 160 | Bb major | 워킹 베이스 듀오 | ⏳ 예정 | 발보아처럼 산뜻하게 부는 바람 같은 워킹 베이스 듀오 패스트 스윙. 160 BPM의 가볍고 매끄러운 흐름. |
-| 029 | Fast Swing | Whirlwind Lindy | 회오리 린디 | 174 | G major | 피아노 트리오 | ⏳ 예정 | 회오리처럼 빙글빙글 도는 린디합용 트리오 패스트 스윙. 174 BPM의 짜릿한 업템포. |
-| 030 | Fast Swing | Flash Finale | 플래시 피날레 | 178 | A major | 피아노 트리오 | ⏳ 예정 | 앨범 최고 속도 178 BPM. 대미를 장식하는 반짝이는 에너지의 트리오 피날레. |
+| 026 | Fast Swing | Takeoff Strut | 이륙 스트럿 | 148 | C major | 솔로 그랜드 피아노 | ⚡ 신규 완성 | 활주로에서 날아오르는 듯한 경쾌한 솔로 피아노 패스트 스윙. 패스트 파트의 문을 여는 148 BPM. |
+| 027 | Fast Swing | Jitterbug Junction | 지터벅 정션 | 156 | F major | 피아노 트리오 | ⚡ 신규 완성 | 지터벅의 들뜬 교차로 같은 신나는 트리오 스윙. 156 BPM의 촘촘한 스윙 펄스가 발을 바쁘게 만든다. |
+| 028 | Fast Swing | Balboa Breeze | 발보아 브리즈 | 160 | Bb major | 워킹 베이스 듀오 | ⚡ 신규 완성 | 발보아처럼 산뜻하게 부는 바람 같은 워킹 베이스 듀오 패스트 스윙. 160 BPM의 가볍고 매끄러운 흐름. |
+| 029 | Fast Swing | Whirlwind Lindy | 회오리 린디 | 174 | G major | 피아노 트리오 | ⚡ 신규 완성 | 회오리처럼 빙글빙글 도는 린디합용 트리오 패스트 스윙. 174 BPM의 짜릿한 업템포. |
+| 030 | Fast Swing | Flash Finale | 플래시 피날레 | 178 | A major | 피아노 트리오 | ⚡ 신규 완성 | 앨범 최고 속도 178 BPM. 대미를 장식하는 반짝이는 에너지의 트리오 피날레. |
 
 ## 품질 검증 (ffprobe / ffmpeg, 2026-12-20)
 
@@ -145,8 +151,13 @@
 | 023 ✨ | Medium Swing | 170.06초 (2분 50초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.90 MB | -14.2 LUFS | -0.2 dBTP | ≈139.9 BPM (목표 136) | `fef7e761f962dcd8` |
 | 024 ✨ | Medium Swing | 169.63초 (2분 49초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.89 MB | -14.2 LUFS | -0.1 dBTP | ≈138.0 BPM (목표 138) | `3c52f5acb47dea22` |
 | 025 ✨ | Medium Swing | 169.90초 (2분 49초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.90 MB | -14.2 LUFS | +0.1 dBTP | ≈139.9 BPM (목표 140) | `ad5cbb26e646fa07` |
+| 026 ⚡ | Fast Swing | 170.38초 (2분 50초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.91 MB | -14.2 LUFS | +0.1 dBTP | ≈146.2 BPM (목표 148) | `f8542d049ba68d24` |
+| 027 ⚡ | Fast Swing | 169.58초 (2분 49초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.89 MB | -14.2 LUFS | +0.2 dBTP | ≈154.8 BPM (목표 156) | `6d559da175a326a1` |
+| 028 ⚡ | Fast Swing | 168.53초 (2분 48초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.86 MB | -14.2 LUFS | -0.0 dBTP | ≈160.1 BPM (목표 160) | `99cf904dd26e0e7c` |
+| 029 ⚡ | Fast Swing | 170.57초 (2분 50초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.91 MB | -14.2 LUFS | +0.3 dBTP | ≈169.9 BPM (목표 174) | `1641b3d490a6517c` |
+| 030 ⚡ | Fast Swing | 167.06초 (2분 47초) | MP3 | 48,000 Hz · Stereo | 192 kbps | 3.83 MB | -14.2 LUFS | +0.4 dBTP | ≈172.1 BPM (목표 178) | `e9c977f261e04ab8` |
 
-🆕 = 스타일 대표 신규 4곡(`004~007`), 🎵 = 이번에 새로 완성한 Blues·Slow Swing 10곡(`008~017`), ✨ = Medium Swing 황금 구간 8곡(`018~025`). `001~007`과 `018~025` 15곡은 재측정 결과 이전 기록과 동일(길이·용량·Loudness·True Peak·SHA-256 모두 일치)해 손대지 않았습니다.
+🆕 = 스타일 대표 신규 4곡(`004~007`), 🎵 = Blues·Slow Swing 10곡(`008~017`), ✨ = Medium Swing 황금 구간 8곡(`018~025`), ⚡ = 이번에 새로 완성한 Fast Swing 5곡(`026~030`). 기존 완성 25곡(`001~025`)은 재측정 결과 이전 기록과 동일(길이·용량·Loudness·True Peak·SHA-256 모두 일치)해 손대지 않았습니다.
 
 ### Blues·Slow Swing 10곡 (`008~017`) 검증 메모
 
@@ -169,6 +180,16 @@
 - **템포**: 온셋 자기상관(44.1 kHz, hop 256) 추정 결과 `018` **122.7**(목표 122, +0.6%) · `019` **124.1**(목표 124, +0.1%) · `020` **126.0**(목표 126, 0.0%) · `021` **129.7**(목표 130, -0.2%) · `022` **134.1**(목표 134, +0.1%) · `023` **139.9**(목표 136, +2.9%) · `024` **138.0**(목표 138, 0.0%) · `025` **139.9**(목표 140, -0.1%) BPM입니다. 8곡 모두 목표 템포의 ±5% 이내이고 Medium Swing 구간(122~140 BPM) 안에 들어옵니다. `023`은 추정치 139.9로 목표보다 +2.9% 높게(구간별 추정도 139.9/139.8로 일관, 일부 구간은 하프타임 69.8로 검출) 나왔으며 Medium 구간 상한(140) 바로 아래에 있습니다. `025`도 139.9로 상한 근처입니다.
 - **시작·마무리**: `018` 앞 0.66초·뒤 0.79초, `019` 앞 0.38초·뒤 2.48초, `020` 뒤 1.50초, `021` 앞 0.35초·뒤 1.61초, `022` 앞 0.65초·뒤 2.63초, `023` 앞 1.37초·뒤 1.44초, `024` 앞 0.54초·뒤 1.65초, `025` 앞 0.31초·뒤 1.58초의 정적(무음)이 있어 깔끔하게 시작하고 자연스럽게 감쇠하며 끝납니다.
 - **스타일 일치**: 8곡 모두 생성 프롬프트에 목표 BPM·밝은 장조·편성(솔로 피아노 3곡 `018/021/023` · 피아노 트리오 4곡 `019/022/024/025` · 워킹 베이스 듀오 1곡 `020`)·4/4 스윙 셔플·밝고 경쾌한 톤을 명시해 제작했습니다.
+
+### Fast Swing 5곡 (`026~030`) 검증 메모
+
+- **길이**: 170.38 / 169.58 / 168.53 / 170.57 / 167.06초(2분 47초~2분 50초)로 5곡 모두 목표 범위(2분 20초~3분 안팎)를 충족했습니다.
+- **음량**: 5곡 모두 **-14.2 LUFS**로 스트리밍 표준(-14 LUFS)에 맞습니다.
+- **클리핑**: 5곡 모두 하드 클리핑 없음(`astats` 플랫 팩터 0.000, 피크 샘플 2개). MP3 디코딩 기준 True Peak가 `026` +0.1 / `027` +0.2 / `028` -0.0 / `029` +0.3 / `030` +0.4 dBTP로, 기존 25곡(+0.4 이내)과 같은 미세 인터샘플 피크 수준입니다. 재생에는 문제가 없습니다.
+- **템포**: 온셋 자기상관(44.1 kHz, hop 256) 추정 결과 `026` **146.2**(목표 148, -1.2%) · `027` **154.8**(목표 156, -0.8%) · `028` **160.1**(목표 160, +0.1%) · `029` **169.9**(목표 174, -2.4%) · `030` **172.1**(목표 178, -3.3%) BPM입니다. 5곡 모두 목표 템포의 ±5% 이내입니다. 빠른 템포에서는 자기상관이 절반 템포(72~85 BPM)에서 더 큰 피크를 보여, 두 배 템포 후보(자기상관 0.30~0.65)가 지지되는지 함께 확인해 옥타브를 확정했고(FFT 템포그램 교차 확인: `026` ≈144 · `027` 155 · `028` 160 · `029` 170 · `030` 172 BPM), 구간별 추정도 일관됩니다.
+- **특기 사항**: `026`은 추정치 146.2가 Fast Swing 구간 표기 하한(148)보다 1.8 BPM 낮지만 목표 148 대비 -1.2%로 측정 오차 범위입니다. `030`은 첫 생성분이 165 BPM(목표 178 대비 -7.3%)으로 나와 품질 기준(±5%)을 벗어나, **178 BPM을 더 명확히 지정해 한 번 재생성**했고 172.1 BPM(-3.3%, ±5% 이내)으로 통과했습니다. 다른 4곡은 첫 생성분에서 통과했습니다.
+- **시작·마무리**: `026` 앞 0.32초·뒤 1.45초, `027` 앞 0.48초·뒤 2.36초, `028` 뒤 2.66초, `029` 앞 0.66초·뒤 2.12초, `030` 앞 0.52초·뒤 1.38초의 정적(무음)이 있어 깔끔하게 시작하고 자연스럽게 감쇠하며 끝납니다(`028`은 앞 무음 없이 바로 시작).
+- **스타일 일치**: 5곡 모두 생성 프롬프트에 목표 BPM·밝은 장조·편성(솔로 피아노 1곡 `026` · 피아노 트리오 3곡 `027/029/030` · 워킹 베이스 듀오 1곡 `028`)·4/4 스윙 셔플·밝고 짜릿하고 경쾌한 업템포 톤(어둡고 우울한 톤 배제)을 명시해 제작했습니다.
 
 ### 신규 4곡 (`004~007`) 검증 메모
 
@@ -216,6 +237,16 @@
 | 024 | `024-social-floor-sweetheart.mp3` | `3c52f5acb47dea2205791168ef8a1eb60b0a01638ad333cf2ac5837fb468798d` |
 | 025 | `025-uptown-shuffle.mp3` | `ad5cbb26e646fa0780e6542678bac6f5888650d1a225e4dd4220af57511af7a8` |
 
+### SHA-256 전체 값 (Fast Swing 5곡 `026~030`)
+
+| 트랙 | 파일 | SHA-256 |
+|:---:|---|---|
+| 026 | `026-takeoff-strut.mp3` | `f8542d049ba68d246eab530d7dd45fb84e5693b702176e6e6f5ca0bd84572cd4` |
+| 027 | `027-jitterbug-junction.mp3` | `6d559da175a326a1a0a8478a117e20c2efebb96480cac1dc923e07a5ad6ee0f3` |
+| 028 | `028-balboa-breeze.mp3` | `99cf904dd26e0e7c5abf81de5367e2bf20c44a0638c2082f4731ef5e32b3f273` |
+| 029 | `029-whirlwind-lindy.mp3` | `1641b3d490a6517c439b9dc9b8a3f7b025ba415c101ef3c76c4cb0a5309e8c4a` |
+| 030 | `030-flash-finale.mp3` | `e9c977f261e04ab895399f807b5fecff26ea98d78d25561446d0d17822b89feb` |
+
 ## 배포용 메타데이터 (Bandcamp · RouteNote)
 
 | 필드 | 값 |
@@ -235,7 +266,7 @@
 | Copyright | © 2026 R.ROBO · star.lee. All rights reserved. |
 | Composition | 100% original compositions — no covers, no samples, no interpolation of existing works |
 | Recommended pricing | Bandcamp: 앨범 $5 이상 / 곡별 $1 이상 (기존 스타의 음악창고 상점과 동일) |
-| Suggested release date | 30곡 완성 후 (현재 25곡 완성, Fast Swing 5곡 남음 — 선공개는 2026-12-21 이후 가능) |
+| Suggested release date | 30곡 전부 완성(2026-12-20) — 즉시 공개·제출 가능 |
 
 ### 트랙별 배포 메타데이터 템플릿 (Blues·Slow Swing `008~017`)
 
@@ -288,12 +319,29 @@
 | Writer / Composer | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) |
 | Lyrics | 없음 (Instrumental) | 없음 (Instrumental) | 없음 (Instrumental) | 없음 (Instrumental) | 없음 (Instrumental) | 없음 (Instrumental) | 없음 (Instrumental) | 없음 (Instrumental) |
 
+### 트랙별 배포 메타데이터 템플릿 (Fast Swing `026~030`)
+
+| 항목 | 026 | 027 | 028 | 029 | 030 |
+|---|---|---|---|---|---|
+| Track No. | 26 | 27 | 28 | 29 | 30 |
+| Title | Takeoff Strut | Jitterbug Junction | Balboa Breeze | Whirlwind Lindy | Flash Finale |
+| Title (KO) | 이륙 스트럿 | 지터벅 정션 | 발보아 브리즈 | 회오리 린디 | 플래시 피날레 |
+| Artist | R.ROBO | R.ROBO | R.ROBO | R.ROBO | R.ROBO |
+| Genre / Sub-genre | Jazz / Fast Swing | Jazz / Fast Swing | Jazz / Fast Swing | Jazz / Fast Swing | Jazz / Fast Swing |
+| Dance Style | Fast Swing (패스트 스윙) | Fast Swing (패스트 스윙) | Fast Swing (패스트 스윙) | Fast Swing (패스트 스윙) | Fast Swing (패스트 스윙) |
+| BPM | 148 | 156 | 160 | 174 | 178 |
+| Key | C major | F major | Bb major | G major | A major |
+| Instrumentation | 솔로 그랜드 피아노 | 피아노 트리오 | 워킹 베이스 듀오 | 피아노 트리오 | 피아노 트리오 |
+| ISRC | RouteNote 자동 발급 | RouteNote 자동 발급 | RouteNote 자동 발급 | RouteNote 자동 발급 | RouteNote 자동 발급 |
+| Writer / Composer | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) | R.ROBO (AI-generated original) |
+| Lyrics | 없음 (Instrumental) | 없음 (Instrumental) | 없음 (Instrumental) | 없음 (Instrumental) | 없음 (Instrumental) |
+
 ### 수익화 타깃 전략
 
 1. **스윙 소셜 댄스 4종 템포 세트**: Blues(74~94) · Slow(98~118) · Medium(122~140) · Fast(148~178)를 한 앨범에 담아 "스윙 소셜 댄스 플레이리스트"로 홍보. 댄스 교습소·동호회·스윙 DJ가 템포와 스타일에 맞춰 고를 수 있습니다.
 2. **블루스 · 슬로우 댄스 커뮤니티 (Blues 6/6 · Slow 7/7 전부 완성)**: Blues Swing 6곡(`004` 84 · `008` 74 · `009` 78 · `010` 88 · `011` 90 · `012` 94)과 Slow Swing 7곡(`001` 115 · `005` 104 · `013` 98 · `014` 100 · `015` 102 · `016` 108 · `017` 112)이 모두 완성되어 블루스 댄스·슬로우 드래그·슬로우 린디 저녁 소셜 플레이리스트를 템포별로 바로 구성할 수 있습니다. 밝고 따뜻한 톤이라 우울한 블루스가 부담스러운 모임에도 잘 맞습니다.
 3. **소셜 플로어 황금 구간 (Medium 10/10 전부 완성)**: 122~140 BPM 10곡이 모두 완성되었습니다 — `018` 122 · `019` 124 · `020` 126 · `006` 128 · `021` 130 · `002` 132 · `022` 134 · `023` 136 · `024` 138 · `025` 140. 그중 128~138 BPM에 6곡(`006` 128 · `021` 130 · `002` 132 · `022` 134 · `023` 136 · `024` 138)을 집중해 가장 수요가 큰 메인 소셜 댄스 구간을 채웁니다.
-4. **업템포 퍼포먼스 (Fast 2/7 완성, 5곡 남음)**: 현재 `003` 152 · `007` 168 BPM 2곡이 있으며, 148~178 BPM 구간의 나머지 `026~030` 5곡을 채우면 린디합·지터벅·발보아 퍼포먼스와 대회·공연용 세트가 완성됩니다.
+4. **업템포 퍼포먼스 (Fast 7/7 전부 완성)**: 148~178 BPM 7곡이 모두 완성되었습니다 — `026` 148 · `003` 152 · `027` 156 · `028` 160 · `007` 168 · `029` 174 · `030` 178. 린디합·지터벅·발보아 퍼포먼스와 대회·공연용 세트를 템포별로 구성할 수 있습니다.
 5. **카페·저녁 소셜 · 홈파티 BGM**: Blues·Slow Swing 13곡을 브런치·저녁 식사·홈파티 플레이리스트용으로 배치. 대화를 방해하지 않는 밝고 따뜻한 톤.
 6. **숏폼·SNS 클립**: 틱톡·인스타그램에서 스윙 댄스·커피·브런치·아침 루틴 영상의 배경음으로 쓰기 좋은 30~60초 하이라이트를 제공. 해시태그 예: `#swing #lindyhop #jitterbug #balboa #bluesdance #slowdrag #swingpiano #jazzpiano #socialdance #cafebgm #morningjazz`
 7. **Bandcamp 정기 판매 · 번들**: 앨범 단위($5+) 판매 + 곡별($1+) 판매 병행, 100곡 라이브러리와 교차 링크. 템포별 번들(블루스 6 / 슬로우 7 / 미디엄 10 / 패스트 7)로 댄스 강사·스튜디오 라이선스 문의 유도. RouteNote로 스트리밍 배포 시 30곡 전곡 등록.
@@ -326,14 +374,20 @@
   - `023` Medium 136 BPM: *bright, bouncy, happy solo acoustic grand piano medium swing, A major, sunny sparkling bouncy 4/4 swung shuffle rhythm, playful springy right-hand melody, lively stride left hand, cheerful energetic toe-tapping social dance groove*
   - `024` Medium 138 BPM: *bright, romantic, danceable piano trio medium swing, E-flat major, acoustic grand piano + walking upright bass + brushed drums & ride cymbal, sweet charming lovely medium swing with warm romantic golden-hour feel, singing playful melody, buoyant 4/4 swung shuffle pulse*
   - `025` Medium 140 BPM: *bright, energetic, danceable piano trio medium swing, G major, acoustic grand piano + walking upright bass + brushed drums & ride cymbal, upbeat lively uptown shuffle energy, driving 4/4 swung shuffle pulse, punchy piano melody, spirited stepping groove that bridges into fast swing*
+- **Fast Swing 5곡(`026~030`) 생성 프롬프트 핵심** (모두 instrumental, no vocals, original composition, 약 2분 50초, clean intro & ending 지정):
+  - `026` Fast 148 BPM: *bright, energetic, playful solo acoustic grand piano fast swing, C major, solo acoustic grand piano only, sparkling nimble right-hand melody, striding swinging left hand, crisp 4/4 swung shuffle pulse, breezy takeoff strut feeling like lifting off a runway, exhilarating upbeat Lindy Hop fast swing groove, joyful feel-good tone (not dark, not sad)*
+  - `027` Fast 156 BPM: *bright, exciting, danceable piano trio fast swing, F major, acoustic grand piano + walking upright bass + brushed drums and ride cymbal, busy tightly swinging 4/4 shuffle pulse, lively jitterbug dance energy, sparkling playful piano melody with punchy comping, driving bass, crisp ride cymbal and brushes, nonstop happy exhilarating feel-good tone*
+  - `028` Fast 160 BPM: *bright, smooth, energetic walking bass duo fast swing, B-flat major, acoustic grand piano and walking upright bass only (no drums), light breezy smooth flowing 4/4 swung shuffle pulse like a fresh Balboa breeze, nimble graceful right-hand piano melody with light swinging comping, buoyant fast walking upright bass, airy effortless glide, joyful upbeat feel-good tone*
+  - `029` Fast 174 BPM: *bright, exhilarating, energetic piano trio fast swing, G major, acoustic grand piano + walking upright bass + brushed drums and ride cymbal, thrilling whirlwind up-tempo 4/4 swung shuffle, spinning Lindy Hop dance energy, fast driving walking bass, crisp ride cymbal and brushed snare, sparkling nimble piano lines and lively comping, joyful thrilling feel-good tone*
+  - `030` Fast 178 BPM: *very fast, bright, exhilarating, exciting piano trio fast swing at 178 BPM, A major, acoustic grand piano + walking upright bass + brushed drums and ride cymbal, top-speed 178 BPM 4/4 swung shuffle, album-finale fireworks energy, driving fast walking bass, crisp ride cymbal and brushed snare, dazzling nimble piano melody with punchy comping, triumphant exciting showstopper finish, happy bright feel-good tone* (첫 생성 165 BPM → 178 BPM을 더 명확히 지정해 재생성, 172.1 BPM)
 - 기존 대표 3곡 생성 키워드: *bright swing jazz piano instrumental, acoustic grand piano, walking upright bass, brushed snare & ride cymbal, 4/4 swing shuffle, major key, joyful, clear swing pulse, no vocals, ~3 minutes, clean intro & ending*.
 - 검수 기준: 길이 2분 20초 이상 · -14 LUFS 부근 · 하드 클리핑 없음 · 목표 BPM ±5% 이내 · 밝은 장조 · 보컬 없음.
-- 완성 25곡 MP3는 채팅·공유용으로 `downloads/swing-jazz-piano-samples/`에도 복사해 두었습니다 (`001~017`, `018~025`).
+- 완성 30곡 MP3는 채팅·공유용으로 `downloads/swing-jazz-piano-samples/`에도 복사해 두었습니다 (`001~030`).
 
-## 다음 제작 계획
+## 앨범 완성 및 다음 단계
 
-- 남은 예정은 **Fast Swing `026~030` 5곡**(148 / 156 / 160 / 174 / 178 BPM)뿐입니다. `catalog.json`의 `status: "planned"` 5곡을 이어서 생성하고, 생성 즉시 `ffprobe`·Loudness·True Peak·추정 BPM·SHA-256을 `catalog.json`에 갱신합니다.
-- 30곡 완성 후 Bandcamp 새 앨범(`Swing Jazz Piano 30`, 앨범 $5+/곡 $1+) 공개 및 RouteNote 제출.
+- **30/30곡 완주 완료 (2026-12-20)**: 4개 댄스 스타일 전 구간(Blues 6/6 · Slow 7/7 · Medium 10/10 · Fast 7/7)이 모두 채워졌고, `catalog.json`의 예정(`planned`) 곡은 0곡입니다. 총 재생 시간 85분 12초.
+- 다음 단계(별도 작업): Bandcamp 새 앨범(`Swing Jazz Piano 30`, 앨범 $5+/곡 $1+) 공개 및 RouteNote 제출.
 
 ## 폴더 구조
 
@@ -367,11 +421,11 @@ music-library-swing-jazz-piano/
     ├── 023-bright-bounce-rhythm.mp3         ✅ 신규 완성 (Medium) (136 BPM, Medium Swing)
     ├── 024-social-floor-sweetheart.mp3      ✅ 신규 완성 (Medium) (138 BPM, Medium Swing)
     ├── 025-uptown-shuffle.mp3               ✅ 신규 완성 (Medium) (140 BPM, Medium Swing)
-    ├── 026-takeoff-strut.mp3                ⏳ 예정 (148 BPM, Fast Swing)
-    ├── 027-jitterbug-junction.mp3           ⏳ 예정 (156 BPM, Fast Swing)
-    ├── 028-balboa-breeze.mp3                ⏳ 예정 (160 BPM, Fast Swing)
-    ├── 029-whirlwind-lindy.mp3              ⏳ 예정 (174 BPM, Fast Swing)
-    └── 030-flash-finale.mp3                 ⏳ 예정 (178 BPM, Fast Swing)
+    ├── 026-takeoff-strut.mp3                ✅ 신규 완성 (Fast) (148 BPM, Fast Swing)
+    ├── 027-jitterbug-junction.mp3           ✅ 신규 완성 (Fast) (156 BPM, Fast Swing)
+    ├── 028-balboa-breeze.mp3                ✅ 신규 완성 (Fast) (160 BPM, Fast Swing)
+    ├── 029-whirlwind-lindy.mp3              ✅ 신규 완성 (Fast) (174 BPM, Fast Swing)
+    └── 030-flash-finale.mp3                 ✅ 신규 완성 (Fast) (178 BPM, Fast Swing)
 ```
 
 ## 파일 이름 규칙
