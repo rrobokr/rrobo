@@ -15,15 +15,15 @@
 - 장르: New Age Piano / Classical Piano / Instrumental Piano · 서브장르: Modern Classical, Neo-Classical, Nocturne, Adagio
 - 모든 곡은 무료 **`music` CLI**(media-generation)로 생성했습니다 — 유료 결제·추가 크레딧 없음.
 
-## 앨범 현황 (2026-12-22, 1차 배치 완료)
+## 앨범 현황 (2026-12-22, 2차 배치 1차분 5곡 추가 완료)
 
 | 항목 | 내용 |
 |:---:|---|
 | 앨범명 | Bright Piano 30 — Bright & Hopeful Grand Piano |
 | 총 트랙 | 30곡 (밝고 경쾌한 3분대 24곡 + 은은한 클래식 9~10분대 6곡) |
-| 완성 트랙 | **6곡** — 001~004 (3분대 4곡) · 025~026 (10분대 은은한 클래식 2곡) |
-| 예정 트랙 | **24곡** — 005~024 (3분대 20곡) · 027~030 (10분대 4곡) |
-| 완성 트랙 재생 시간 | 31분 52초 (1912.2초) |
+| 완성 트랙 | **11곡** — 001~004(1차) + 005~009(2차) 3분대 9곡 · 025~026 10분대 은은한 클래식 2곡 |
+| 예정 트랙 | **19곡** — 010~024 (3분대 15곡) · 027~030 (10분대 4곡) |
+| 완성 트랙 재생 시간 | 47분 31초 (2851.0초) |
 | 완성 시 전체 예상 재생 시간 | 약 132분 |
 | 보컬 | 없음 (전곡 연주곡) |
 | Explicit | No |
@@ -33,7 +33,7 @@
 
 | 분류 | 설명 | 곡 수 | 완성 | 트랙 번호 | 길이 | 템포 |
 |:---:|---|---:|:---:|---|---|---|
-| **Bright & Upbeat Grand Piano** (밝고 경쾌한 그랜드 피아노) | 맑고 투명한 그랜드 피아노. 경쾌·신남·밝음 + 꿈과 희망이 떠오르는 벅찬 멜로디와 상승 진행. 7th/9th/11th 화성, 전조, 대선율, 아르페지오, 다이내믹. 단순 반복 배경음 금지 — 인트로→A→B→브리지→전조 클라이맥스→여운 아웃트로. | 24곡 | 4곡 (001~004) | 001~024 | 2:50~3:20 | 96~162 BPM |
+| **Bright & Upbeat Grand Piano** (밝고 경쾌한 그랜드 피아노) | 맑고 투명한 그랜드 피아노. 경쾌·신남·밝음 + 꿈과 희망이 떠오르는 벅찬 멜로디와 상승 진행. 7th/9th/11th 화성, 전조, 대선율, 아르페지오, 다이내믹. 단순 반복 배경음 금지 — 인트로→A→B→브리지→전조 클라이맥스→여운 아웃트로. | 24곡 | 9곡 (001~009) | 001~024 | 2:50~3:20 | 96~162 BPM |
 | **Serene Classical Long Form** (은은한 클래식 긴 곡) | 차분하고 서정적이며 여운이 깊은 은은한 클래식 피아노(녹턴·아다지오·모음곡). 1회 생성 상한(약 5분) 때문에 같은 조성·피아노 음색의 3악장을 만들어 4초 크로스페이드로 유기적으로 연결. | 6곡 | 2곡 (025~026) | 025~030 | 9:30~10:00 | 52~66 BPM |
 
 ### 하위 무드 (3분대 24곡)
@@ -51,7 +51,7 @@
 | 에튀드 / 폴카 | 021, 022 | 손가락이 춤추는 경쾌한 리듬 |
 | 벅찬 상승 진행 | 011 | 희망 상승 멜로디 |
 
-## 1차 배치 완성 트랙 (6곡) — 실측
+## 완성 트랙 (11곡) — 실측 (1차 001~004·025~026, 2차 005~009)
 
 | 트랙 | 분류 | 제목 (EN) | 한국어 제목 | Key · 템포 | 길이 | 용량 | Loudness | True Peak | LRA | 파일 |
 |:---:|:---:|---|---|---|---:|---:|---:|---:|---:|---|
@@ -59,6 +59,11 @@
 | 002 | 3분대 | Dream Carousel Waltz | 꿈의 회전목마 왈츠 | G major · 162 BPM | 3분 08초 (188.4초) (3:08.4) | 4.31 MB | -14.17 LUFS | -1.64 dBTP | 8.8 LU | [![Dream Carousel Waltz](tracks/002-dream-carousel-waltz.mp3)](tracks/002-dream-carousel-waltz.mp3) |
 | 003 | 3분대 | Sunday Breeze Jazz Pop | 일요일 재즈 팝 | F major · 122 BPM | 3분 10초 (190.2초) (3:10.2) | 4.35 MB | -14.2 LUFS | -1.61 dBTP | 4.9 LU | [![Sunday Breeze Jazz Pop](tracks/003-sunday-breeze-jazz-pop.mp3)](tracks/003-sunday-breeze-jazz-pop.mp3) |
 | 004 | 3분대 | Skyward Horizon | 하늘을 향해 | D major → E major · 132 BPM | 3분 08초 (187.9초) (3:07.9) | 4.30 MB | -14.15 LUFS | -1.5 dBTP | 5.2 LU | [![Skyward Horizon](tracks/004-skyward-horizon.mp3)](tracks/004-skyward-horizon.mp3) |
+| 005 | 3분대 | Sunny Bossa Smile | 햇살 보사노바 | A major · 112 BPM | 3분 07초 (186.8초) (3:06.8) | 4.28 MB | -14.4 LUFS | -1.39 dBTP | 2.9 LU | [![Sunny Bossa Smile](tracks/005-sunny-bossa-smile.mp3)](tracks/005-sunny-bossa-smile.mp3) |
+| 006 | 3분대 | Happy Feet Shuffle | 행복한 셔플 | Bb major · 118 BPM | 3분 09초 (188.8초) (3:08.8) | 4.32 MB | -14.29 LUFS | -1.58 dBTP | 6.3 LU | [![Happy Feet Shuffle](tracks/006-happy-feet-shuffle.mp3)](tracks/006-happy-feet-shuffle.mp3) |
+| 007 | 3분대 | Morning Parade | 아침 행진곡 | Eb major · 120 BPM | 3분 07초 (186.8초) (3:06.8) | 4.28 MB | -14.08 LUFS | -1.52 dBTP | 9.3 LU | [![Morning Parade](tracks/007-morning-parade.mp3)](tracks/007-morning-parade.mp3) |
+| 008 | 3분대 | Crystal Rain Arpeggio | 크리스탈 아르페지오 | E major · 96 BPM | 3분 08초 (187.6초) (3:07.6) | 4.30 MB | -14.09 LUFS | -1.66 dBTP | 8.2 LU | [![Crystal Rain Arpeggio](tracks/008-crystal-rain-arpeggio.mp3)](tracks/008-crystal-rain-arpeggio.mp3) |
+| 009 | 3분대 | Paper Plane Flight | 종이비행기 | G major · 110 BPM | 3분 09초 (188.8초) (3:08.8) | 4.32 MB | -14.13 LUFS | -1.57 dBTP | 8.2 LU | [![Paper Plane Flight](tracks/009-paper-plane-flight.mp3)](tracks/009-paper-plane-flight.mp3) |
 | 025 | 긴 곡 | Dawn Nocturne in Blue | 새벽의 녹턴 | Db major · 58~66 BPM | 9분 42초 (582.5초) (9:42.5) | 13.33 MB | -15.41 LUFS | -1.5 dBTP | 10.6 LU | [![Dawn Nocturne in Blue](tracks/025-dawn-nocturne-in-blue.mp3)](tracks/025-dawn-nocturne-in-blue.mp3) |
 | 026 | 긴 곡 | Adagio of Spring | 봄날의 아다지오 | G major · 56~62 BPM | 9분 38초 (577.8초) (9:37.8) | 13.23 MB | -15.29 LUFS | -1.6 dBTP | 10.0 LU | [![Adagio of Spring](tracks/026-adagio-of-spring.mp3)](tracks/026-adagio-of-spring.mp3) |
 
@@ -96,11 +101,11 @@
 | 002 | ✅ 완성 | 3분대 | Dream Carousel Waltz | 꿈의 회전목마 왈츠 | 경쾌한 꿈의 왈츠 | G major | 162 | 3분 08초 (188.4초) |
 | 003 | ✅ 완성 | 3분대 | Sunday Breeze Jazz Pop | 일요일 재즈 팝 | 신나는 재즈 팝 스케치 | F major | 122 | 3분 10초 (190.2초) |
 | 004 | ✅ 완성 | 3분대 | Skyward Horizon | 하늘을 향해 | 벅찬 OST풍 희망 찬가 | D major → E major | 132 | 3분 08초 (187.9초) |
-| 005 | ⬜ 예정 (2차) | 3분대 | Sunny Bossa Smile | 햇살 보사노바 | 경쾌한 보사노바 | A major | 112 | 2:50~3:20 (약 3분대) |
-| 006 | ⬜ 예정 (2차) | 3분대 | Happy Feet Shuffle | 행복한 셔플 | 신나는 셔플 | Bb major | 118 | 2:50~3:20 (약 3분대) |
-| 007 | ⬜ 예정 (2차) | 3분대 | Morning Parade | 아침 행진곡 | 행진풍 경쾌함 | Eb major | 120 | 2:50~3:20 (약 3분대) |
-| 008 | ⬜ 예정 (2차) | 3분대 | Crystal Rain Arpeggio | 크리스탈 아르페지오 | 맑은 아르페지오 모던 클래식 | E major | 96 | 2:50~3:20 (약 3분대) |
-| 009 | ⬜ 예정 (2차) | 3분대 | Paper Plane Flight | 종이비행기 | 경쾌한 모던 클래식 | G major | 110 | 2:50~3:20 (약 3분대) |
+| 005 | ✅ 완성 | 3분대 | Sunny Bossa Smile | 햇살 보사노바 | 경쾌한 보사노바 | A major | 112 | 3분 07초 (186.8초) |
+| 006 | ✅ 완성 | 3분대 | Happy Feet Shuffle | 행복한 셔플 | 신나는 셔플 | Bb major | 118 | 3분 09초 (188.8초) |
+| 007 | ✅ 완성 | 3분대 | Morning Parade | 아침 행진곡 | 행진풍 경쾌함 | Eb major | 120 | 3분 07초 (186.8초) |
+| 008 | ✅ 완성 | 3분대 | Crystal Rain Arpeggio | 크리스탈 아르페지오 | 맑은 아르페지오 모던 클래식 | E major | 96 | 3분 08초 (187.6초) |
+| 009 | ✅ 완성 | 3분대 | Paper Plane Flight | 종이비행기 | 경쾌한 모던 클래식 | G major | 110 | 3분 09초 (188.8초) |
 | 010 | ⬜ 예정 (2차) | 3분대 | Lemonade Sonatina | 레모네이드 소나티나 | 모던 클래식 소나티나 | C major | 126 | 2:50~3:20 (약 3분대) |
 | 011 | ⬜ 예정 (2차) | 3분대 | Hopeful Heartbeat | 희망의 심장박동 | 벅찬 상승 진행 | F major | 124 | 2:50~3:20 (약 3분대) |
 | 012 | ⬜ 예정 (2차) | 3분대 | Rainbow Stairway | 무지개 계단 | 아르페지오 상승 | A major | 118 | 2:50~3:20 (약 3분대) |
@@ -123,7 +128,7 @@
 | 029 | ⬜ 예정 (4차) | 긴 곡 | Autumn Letter Adagio | 가을 편지 아다지오 | 가을 서정 아다지오 | Bb major | 54~62 | 9:30~10:00 (약 9~10분대, 3악장 모음곡) |
 | 030 | ⬜ 예정 (4차) | 긴 곡 | Starlight Lullaby Suite | 별빛 자장가 모음곡 | 별빛 자장가 모음곡 | C major | 52~60 | 9:30~10:00 (약 9~10분대, 3악장 모음곡) |
 
-## 품질 검증 (1차 배치 6곡)
+## 품질 검증 (완성 11곡)
 
 | 트랙 | 샘플레이트 | 채널 | 비트레이트 | Loudness (LUFS) | True Peak (dBTP) | LRA | 하드 클리핑 | 긴 무음(≥1초) | 기준 충족 |
 |:---:|---:|---:|---:|---:|---:|---:|---:|---:|:---:|
@@ -131,6 +136,11 @@
 | 002 | 48000 Hz | 2 (Stereo) | 192 kbps | -14.17 | -1.64 | 8.8 LU | 0 | 없음 | ✅ |
 | 003 | 48000 Hz | 2 (Stereo) | 192 kbps | -14.2 | -1.61 | 4.9 LU | 0 | 없음 | ✅ |
 | 004 | 48000 Hz | 2 (Stereo) | 192 kbps | -14.15 | -1.5 | 5.2 LU | 0 | 없음 | ✅ |
+| 005 | 48000 Hz | 2 (Stereo) | 192 kbps | -14.4 | -1.39 | 2.9 LU | 0 | 없음 | ✅ |
+| 006 | 48000 Hz | 2 (Stereo) | 192 kbps | -14.29 | -1.58 | 6.3 LU | 0 | 없음 | ✅ |
+| 007 | 48000 Hz | 2 (Stereo) | 192 kbps | -14.08 | -1.52 | 9.3 LU | 0 | 없음 | ✅ |
+| 008 | 48000 Hz | 2 (Stereo) | 192 kbps | -14.09 | -1.66 | 8.2 LU | 0 | 없음 | ✅ |
+| 009 | 48000 Hz | 2 (Stereo) | 192 kbps | -14.13 | -1.57 | 8.2 LU | 0 | 없음 | ✅ |
 | 025 | 48000 Hz | 2 (Stereo) | 192 kbps | -15.41 | -1.5 | 10.6 LU | 0 | 없음 | ✅ |
 | 026 | 48000 Hz | 2 (Stereo) | 192 kbps | -15.29 | -1.6 | 10.0 LU | 0 | 없음 | ✅ |
 
@@ -142,7 +152,7 @@
 - 의도치 않은 1초 이상 무음 구간 없음(`silencedetect=n=-45dB:d=1.0` 결과 없음)
 - 긴 곡 악장 연결부: 크로스페이드 앞뒤 0.5초 RMS 급락·급등 없음 (최저 -36 dB대, -40 dB 아래 구간 없음)
 
-### SHA-256 (1차 배치 6곡)
+### SHA-256 (완성 11곡)
 
 | 트랙 | 파일 | SHA-256 |
 |:---:|---|---|
@@ -150,6 +160,11 @@
 | 002 | `002-dream-carousel-waltz.mp3` | `a46dfd3d0a4510f06eb74d96e39a1dfe10756d99992f1646e0406788b5c5bc0d` |
 | 003 | `003-sunday-breeze-jazz-pop.mp3` | `7b56bc6d477440348f6bf084454611a7a3fbfb6c377a8c04704c2e6c4a847814` |
 | 004 | `004-skyward-horizon.mp3` | `d027db4a126b29e9f6a69fe4eb7231b84a0224fa77619f154581ef43b62101fa` |
+| 005 | `005-sunny-bossa-smile.mp3` | `3eef6e09bc5e7d5bc8c749cc875aeb7297bfa650e51f1bd81135bc3400edb246` |
+| 006 | `006-happy-feet-shuffle.mp3` | `27801614beb36f916198c84cfa6024a44e377da12ab2548883ee8c63b5a402fb` |
+| 007 | `007-morning-parade.mp3` | `7041c3c1d5f4e132d9159ac3b2f2676f0a3b57ea2b7b96bdd3c1d77b8fd9504c` |
+| 008 | `008-crystal-rain-arpeggio.mp3` | `d2320c0c4ca5669d3cccf351977e5a943f11f3d89c9d16937de9fe8854e9027a` |
+| 009 | `009-paper-plane-flight.mp3` | `b66cbea2958d8d89c25b922e83b9dce97823e1f9cebb311d78aa3eadc2123fb4` |
 | 025 | `025-dawn-nocturne-in-blue.mp3` | `350f39db3dec237e222593b2155f7f28611e64adf3d832145dc08ab08a5d7e90` |
 | 026 | `026-adagio-of-spring.mp3` | `d13ac7548ab8428dc79927354d3d398677a6ed4916f8c8421b6c1e1dd77057f2` |
 
@@ -158,8 +173,10 @@
 - 사용 명령: 무료 `music` CLI (`music "<프롬프트>" --out <경로>.mp3`), `skills/media-generation` 스킬 기준
 - **1회 생성 최대 길이 상한: 약 5분(약 300초)** — 스킬 문서: *"A length named in the prompt is followed, up to about five minutes."* 실제로 3분대 곡은 요청(3분 10초)대로 190~191초로 생성되었습니다.
 - 3분대 곡 4곡: 각 1회 생성(001·002·003·004 모두 첫 시도 성공, 190~191초) → 앞뒤 무음 정리 → two-pass `loudnorm` (I=-13.9, TP=-1.5, LRA=10) → MP3 192 kbps
+- 2차 배치 3분대 곡 5곡(005~009): 각 1회 생성(005~009 모두 첫 시도 성공, 189~190초) → 앞뒤 무음(< -45 dB) 정리(0.1초 프리롤/0.5초 포스트롤) → two-pass `loudnorm` (I=-13.9, TP=-1.5, LRA=10) → MP3 192 kbps
 - 10분대 곡 2곡: 각 3악장(총 6회 생성, 각 198~200초) → 무음 정리 → 4초 크로스페이드 2회 → two-pass `loudnorm` (I=-15.2, TP=-1.5, LRA=14) → MP3 192 kbps
 - `content_blocked`(recitation, 미과금) 처리: 025a 2회, 025c 1회 차단 → 문장을 바꿔 재생성해 성공. 총 생성 호출 14회(성공 10, 차단 3, 실패 1은 셸 `time` 명령 오류로 생성 전 중단). 유료 결제·추가 크레딧 미사용.
+- 2차 배치 호출: 005~009 성공(1회씩 5곡) 후 무료 사용량(`energy_exhausted`, 미과금)이 소진되어 010~014는 생성 전 중단 → 다음 리셋(04:00 KST) 이후로 보류. 유료 결제·추가 크레딧 없음.
 
 ## 폴더 구조
 
@@ -172,20 +189,26 @@ music-library-bright-piano-30/
     ├── 002-dream-carousel-waltz.mp3
     ├── 003-sunday-breeze-jazz-pop.mp3
     ├── 004-skyward-horizon.mp3
+    ├── 005-sunny-bossa-smile.mp3
+    ├── 006-happy-feet-shuffle.mp3
+    ├── 007-morning-parade.mp3
+    ├── 008-crystal-rain-arpeggio.mp3
+    ├── 009-paper-plane-flight.mp3
     ├── 025-dawn-nocturne-in-blue.mp3
     ├── 026-adagio-of-spring.mp3
-    ├── ... (005 예정)
-    ├── ... (006 예정)
-    ├── ... (007 예정)
-    ├── ... (008 예정)
+    ├── ... (010 예정)
+    ├── ... (011 예정)
+    ├── ... (012 예정)
+    ├── ... (013 예정)
 ```
 
 ## 남은 제작 계획
 
-- **2차 배치 (3분대 20곡 남음)**: 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024
+- **2차 배치 잔여 (3분대 15곡)**: 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024
+- 2026-12-22 2차 배치에서 005~009 5곡을 먼저 완성했습니다. 같은 날 무료 사용량(에너지)이 소진되어 010~014는 다음 리셋(04:00 KST) 이후로 보류했습니다.
 - **3차 배치 (10분대 4곡 남음)**: 027, 028, 029, 030
 - 각 남은 곡의 제목·조성·템포·하위 무드·설명·악장 구성은 `catalog.json`의 `tracks`에 미리 설계되어 있습니다.
-- 샘플 복사본: `downloads/bright-piano-30-samples/` (1차 배치 6곡, 레포 파일과 동일)
+- 샘플 복사본: `downloads/bright-piano-30-samples/` (완성 11곡, 레포 파일과 동일)
 
 ## 참고
 
