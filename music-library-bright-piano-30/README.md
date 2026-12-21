@@ -1,0 +1,193 @@
+# 🎹 Bright Piano 30 — 맑고 경쾌한 그랜드 피아노 30곡
+
+이원재님의 지시로 새로 기획한 **밝고 경쾌한 그랜드 피아노 30곡 앨범**입니다. 3분대의 맑고 신나며 꿈과 희망이 떠오르는 어쿠스틱 그랜드 피아노 곡 24곡과, 9~10분대의 차분하고 서정적인 은은한 클래식 피아노 6곡으로 구성됩니다.
+기존 `music-library/`(100곡)와 `music-library-swing-jazz-piano/`(30곡)는 전혀 수정하지 않았고, 완전히 분리된 새 폴더 `music-library-bright-piano-30/`입니다.
+
+> **이원재님 원문 지시**
+> - "음악을 만드는 걸 하는게 좋겠어"
+> - "piano 연주곡으로 음악적 깊이가 있고 경쾌한곡"
+> - "Piano 곡은 맑고 경쾌하고 신나고 밝고 꿈과희망을 연주하고 퀄리티도 넢고"
+> - "길이는 3분 10분 긴 건 은은한 클래식"
+
+- 아티스트: **R.ROBO (star.lee)** · 저작권: © 2026 R.ROBO · star.lee
+- 전곡 **순수 창작 연주곡(Instrumental, 보컬 없음)** — 특정 아티스트·기존 곡의 멜로디·화성·제목을 참조하거나 모방하지 않았습니다.
+- 악기: **어쿠스틱 그랜드 피아노 솔로** (맑고 투명한 음색, 탁하거나 먹먹하지 않은 고음)
+- 장르: New Age Piano / Classical Piano / Instrumental Piano · 서브장르: Modern Classical, Neo-Classical, Nocturne, Adagio
+- 모든 곡은 무료 **`music` CLI**(media-generation)로 생성했습니다 — 유료 결제·추가 크레딧 없음.
+
+## 앨범 현황 (2026-12-22, 1차 배치 완료)
+
+| 항목 | 내용 |
+|:---:|---|
+| 앨범명 | Bright Piano 30 — Bright & Hopeful Grand Piano |
+| 총 트랙 | 30곡 (밝고 경쾌한 3분대 24곡 + 은은한 클래식 9~10분대 6곡) |
+| 완성 트랙 | **6곡** — 001~004 (3분대 4곡) · 025~026 (10분대 은은한 클래식 2곡) |
+| 예정 트랙 | **24곡** — 005~024 (3분대 20곡) · 027~030 (10분대 4곡) |
+| 완성 트랙 재생 시간 | 31분 52초 (1912.2초) |
+| 완성 시 전체 예상 재생 시간 | 약 132분 |
+| 보컬 | 없음 (전곡 연주곡) |
+| Explicit | No |
+| 생성 도구 | 무료 `music` CLI (1회 최대 생성 길이 약 5분) |
+
+## 분류 구성
+
+| 분류 | 설명 | 곡 수 | 완성 | 트랙 번호 | 길이 | 템포 |
+|:---:|---|---:|:---:|---|---|---|
+| **Bright & Upbeat Grand Piano** (밝고 경쾌한 그랜드 피아노) | 맑고 투명한 그랜드 피아노. 경쾌·신남·밝음 + 꿈과 희망이 떠오르는 벅찬 멜로디와 상승 진행. 7th/9th/11th 화성, 전조, 대선율, 아르페지오, 다이내믹. 단순 반복 배경음 금지 — 인트로→A→B→브리지→전조 클라이맥스→여운 아웃트로. | 24곡 | 4곡 (001~004) | 001~024 | 2:50~3:20 | 96~162 BPM |
+| **Serene Classical Long Form** (은은한 클래식 긴 곡) | 차분하고 서정적이며 여운이 깊은 은은한 클래식 피아노(녹턴·아다지오·모음곡). 1회 생성 상한(약 5분) 때문에 같은 조성·피아노 음색의 3악장을 만들어 4초 크로스페이드로 유기적으로 연결. | 6곡 | 2곡 (025~026) | 025~030 | 9:30~10:00 | 52~66 BPM |
+
+### 하위 무드 (3분대 24곡)
+
+| 하위 무드 | 트랙 | 비고 |
+|:---:|---|---|
+| 아침 햇살 업리프팅 | 001, 018 | 맑은 고음·상승 멜로디 |
+| 경쾌한 왈츠 | 002, 013 | 3/4 왈츠 |
+| 재즈 팝 | 003, 014 | 7th/9th 텐션, 싱커페이션 |
+| OST풍 희망 찬가 | 004, 020, 024 | 전조 클라이맥스·팡파르 |
+| 보사노바 | 005, 016 | 가벼운 싱커페이션 |
+| 셔플 | 006, 017 | 통통 튀는 셔플 |
+| 행진풍 경쾌함 | 007, 015 | 힘찬 행진 리듬 |
+| 모던 클래식 | 008, 009, 010, 012, 019, 023 | 아르페지오·소나티나·모음곡 |
+| 에튀드 / 폴카 | 021, 022 | 손가락이 춤추는 경쾌한 리듬 |
+| 벅찬 상승 진행 | 011 | 희망 상승 멜로디 |
+
+## 1차 배치 완성 트랙 (6곡) — 실측
+
+| 트랙 | 분류 | 제목 (EN) | 한국어 제목 | Key · 템포 | 길이 | 용량 | Loudness | True Peak | LRA | 파일 |
+|:---:|:---:|---|---|---|---:|---:|---:|---:|---:|---|
+| 001 | 3분대 | First Light Awakening | 첫 햇살의 각성 | C major · 104 BPM | 3분 05초 (185.4초) (3:05.4) | 4.25 MB | -14.21 LUFS | -1.43 dBTP | 6.4 LU | [![First Light Awakening](tracks/001-first-light-awakening.mp3)](tracks/001-first-light-awakening.mp3) |
+| 002 | 3분대 | Dream Carousel Waltz | 꿈의 회전목마 왈츠 | G major · 162 BPM | 3분 08초 (188.4초) (3:08.4) | 4.31 MB | -14.17 LUFS | -1.64 dBTP | 8.8 LU | [![Dream Carousel Waltz](tracks/002-dream-carousel-waltz.mp3)](tracks/002-dream-carousel-waltz.mp3) |
+| 003 | 3분대 | Sunday Breeze Jazz Pop | 일요일 재즈 팝 | F major · 122 BPM | 3분 10초 (190.2초) (3:10.2) | 4.35 MB | -14.2 LUFS | -1.61 dBTP | 4.9 LU | [![Sunday Breeze Jazz Pop](tracks/003-sunday-breeze-jazz-pop.mp3)](tracks/003-sunday-breeze-jazz-pop.mp3) |
+| 004 | 3분대 | Skyward Horizon | 하늘을 향해 | D major → E major · 132 BPM | 3분 08초 (187.9초) (3:07.9) | 4.30 MB | -14.15 LUFS | -1.5 dBTP | 5.2 LU | [![Skyward Horizon](tracks/004-skyward-horizon.mp3)](tracks/004-skyward-horizon.mp3) |
+| 025 | 긴 곡 | Dawn Nocturne in Blue | 새벽의 녹턴 | Db major · 58~66 BPM | 9분 42초 (582.5초) (9:42.5) | 13.33 MB | -15.41 LUFS | -1.5 dBTP | 10.6 LU | [![Dawn Nocturne in Blue](tracks/025-dawn-nocturne-in-blue.mp3)](tracks/025-dawn-nocturne-in-blue.mp3) |
+| 026 | 긴 곡 | Adagio of Spring | 봄날의 아다지오 | G major · 56~62 BPM | 9분 38초 (577.8초) (9:37.8) | 13.23 MB | -15.29 LUFS | -1.6 dBTP | 10.0 LU | [![Adagio of Spring](tracks/026-adagio-of-spring.mp3)](tracks/026-adagio-of-spring.mp3) |
+
+### 10분대 은은한 클래식 — 악장 구성 및 연결 방식
+
+`music` CLI는 1회 생성 길이가 **약 5분**까지입니다. 그래서 10분대 곡은 **같은 조성·같은 피아노 음색으로 3악장(각 3분 20초 내외)을 각각 생성**한 뒤, 앞뒤 무음(< -45 dB)을 정리하고 **4.0초 이퀄파워(트라이앵글) 크로스페이드 2회**로 이어 붙여 하나의 연속된 모음곡으로 만들었습니다. 연결부는 악장의 자연스러운 잔향이 다음 악장의 인트로로 겹쳐 들어가며, 0.5초 RMS가 -40 dB 아래로 뚝 떨어지지 않습니다.
+
+#### 025 Dawn Nocturne in Blue (새벽의 녹턴) — Db major, 58~66 BPM, 총 9분 42초 (582.5초)
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 길이 |
+|:---:|:---:|---:|---:|---:|
+| I. Stillness Before Dawn | 고요한 새벽 | 60 BPM | 200.30초 | 198.45초 |
+| II. First Light | 첫 빛 | 66 BPM | 198.74초 | 194.30초 |
+| III. Morning Peace | 아침의 평화 | 60 BPM | 200.45초 | 197.70초 |
+
+- 연결: 크로스페이드 4.0초 × 2회 (연결 지점 근사 시각 194.4초, 384.8초) · 최종 길이 582.45초 (9:42.5)
+- 정규화: 3악장 조립 WAV → two-pass `loudnorm` (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → 실측 **-15.41 LUFS / -1.5 dBTP / LRA 10.6 LU** (다이내믹 유지, 과압축 없음)
+
+#### 026 Adagio of Spring (봄날의 아다지오) — G major, 56~62 BPM, 총 9분 38초 (577.8초)
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 길이 |
+|:---:|:---:|---:|---:|---:|
+| I. Awakening Earth | 깨어나는 대지 | 56 BPM | 199.82초 | 195.20초 |
+| II. Spring Rain | 봄비 | 62 BPM | 199.85초 | 195.40초 |
+| III. Blossom Day | 꽃피는 날 | 58 BPM | 199.82초 | 195.20초 |
+
+- 연결: 크로스페이드 4.0초 × 2회 (연결 지점 근사 시각 191.2초, 382.4초) · 최종 길이 577.80초 (9:37.8)
+- 정규화: 3악장 조립 WAV → two-pass `loudnorm` (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → 실측 **-15.29 LUFS / -1.6 dBTP / LRA 10.0 LU** (다이내믹 유지, 과압축 없음)
+
+## 전체 30곡 트랙리스트
+
+| 트랙 | 상태 | 분류 | 제목 (EN) | 한국어 제목 | 하위 무드 | Key | 템포 | 길이 |
+|:---:|:---:|:---:|---|---|---|:---:|---:|---|
+| 001 | ✅ 완성 | 3분대 | First Light Awakening | 첫 햇살의 각성 | 아침 햇살 업리프팅 | C major | 104 | 3분 05초 (185.4초) |
+| 002 | ✅ 완성 | 3분대 | Dream Carousel Waltz | 꿈의 회전목마 왈츠 | 경쾌한 꿈의 왈츠 | G major | 162 | 3분 08초 (188.4초) |
+| 003 | ✅ 완성 | 3분대 | Sunday Breeze Jazz Pop | 일요일 재즈 팝 | 신나는 재즈 팝 스케치 | F major | 122 | 3분 10초 (190.2초) |
+| 004 | ✅ 완성 | 3분대 | Skyward Horizon | 하늘을 향해 | 벅찬 OST풍 희망 찬가 | D major → E major | 132 | 3분 08초 (187.9초) |
+| 005 | ⬜ 예정 (2차) | 3분대 | Sunny Bossa Smile | 햇살 보사노바 | 경쾌한 보사노바 | A major | 112 | 2:50~3:20 (약 3분대) |
+| 006 | ⬜ 예정 (2차) | 3분대 | Happy Feet Shuffle | 행복한 셔플 | 신나는 셔플 | Bb major | 118 | 2:50~3:20 (약 3분대) |
+| 007 | ⬜ 예정 (2차) | 3분대 | Morning Parade | 아침 행진곡 | 행진풍 경쾌함 | Eb major | 120 | 2:50~3:20 (약 3분대) |
+| 008 | ⬜ 예정 (2차) | 3분대 | Crystal Rain Arpeggio | 크리스탈 아르페지오 | 맑은 아르페지오 모던 클래식 | E major | 96 | 2:50~3:20 (약 3분대) |
+| 009 | ⬜ 예정 (2차) | 3분대 | Paper Plane Flight | 종이비행기 | 경쾌한 모던 클래식 | G major | 110 | 2:50~3:20 (약 3분대) |
+| 010 | ⬜ 예정 (2차) | 3분대 | Lemonade Sonatina | 레모네이드 소나티나 | 모던 클래식 소나티나 | C major | 126 | 2:50~3:20 (약 3분대) |
+| 011 | ⬜ 예정 (2차) | 3분대 | Hopeful Heartbeat | 희망의 심장박동 | 벅찬 상승 진행 | F major | 124 | 2:50~3:20 (약 3분대) |
+| 012 | ⬜ 예정 (2차) | 3분대 | Rainbow Stairway | 무지개 계단 | 아르페지오 상승 | A major | 118 | 2:50~3:20 (약 3분대) |
+| 013 | ⬜ 예정 (2차) | 3분대 | Daisy Field Dance | 데이지 들판 춤 | 경쾌한 왈츠 | D major | 150 | 2:50~3:20 (약 3분대) |
+| 014 | ⬜ 예정 (2차) | 3분대 | City Lights Sparkle | 도시 불빛 반짝 | 세련된 재즈 팝 | Bb major | 128 | 2:50~3:20 (약 3분대) |
+| 015 | ⬜ 예정 (2차) | 3분대 | Tiny Triumph March | 작은 승리의 행진 | 행진곡 | C major | 116 | 2:50~3:20 (약 3분대) |
+| 016 | ⬜ 예정 (2차) | 3분대 | Cloud Nine Bossa | 구름 위 보사 | 보사노바 | F major | 104 | 2:50~3:20 (약 3분대) |
+| 017 | ⬜ 예정 (2차) | 3분대 | Skylark Shuffle | 하늘종달새 셔플 | 셔플 | Eb major | 112 | 2:50~3:20 (약 3분대) |
+| 018 | ⬜ 예정 (2차) | 3분대 | Sunset Glow Prelude | 노을빛 프렐류드 | 따뜻한 업리프팅 | D major | 100 | 2:50~3:20 (약 3분대) |
+| 019 | ⬜ 예정 (2차) | 3분대 | Joyful Clockwork | 즐거운 시계태엽 | 경쾌한 모던 클래식 | G major | 136 | 2:50~3:20 (약 3분대) |
+| 020 | ⬜ 예정 (2차) | 3분대 | Fresh Start Fanfare | 새로운 시작 팡파르 | OST풍 팡파르 | C major | 130 | 2:50~3:20 (약 3분대) |
+| 021 | ⬜ 예정 (2차) | 3분대 | Butterfly Etude | 나비 에튀드 | 경쾌한 에튀드 | A major | 138 | 2:50~3:20 (약 3분대) |
+| 022 | ⬜ 예정 (2차) | 3분대 | Picnic Polka | 소풍 폴카 | 경쾌한 폴카 | F major | 132 | 2:50~3:20 (약 3분대) |
+| 023 | ⬜ 예정 (2차) | 3분대 | Warm Horizon Suite | 따뜻한 지평선 | 모던 클래식 모음곡 | Eb major | 108 | 2:50~3:20 (약 3분대) |
+| 024 | ⬜ 예정 (2차) | 3분대 | Finale of Smiles | 미소의 피날레 | 벅찬 피날레 | G major → A major | 134 | 2:50~3:20 (약 3분대) |
+| 025 | ✅ 완성 | 긴 곡 | Dawn Nocturne in Blue | 새벽의 녹턴 | 은은한 새벽 녹턴 | Db major | 58~66 | 9분 42초 (582.5초) |
+| 026 | ✅ 완성 | 긴 곡 | Adagio of Spring | 봄날의 아다지오 | 봄날의 아다지오 모음곡 | G major | 56~62 | 9분 38초 (577.8초) |
+| 027 | ⬜ 예정 (3차) | 긴 곡 | Moonlit Reverie Suite | 달빛 환상 모음곡 | 은은한 달빛 모음곡 | Eb major | 54~64 | 9:30~10:00 (약 9~10분대, 3악장 모음곡) |
+| 028 | ⬜ 예정 (3차) | 긴 곡 | Quiet Lake Sonatina | 고요한 호수 소나티나 | 고요한 호수 소나티나 | F major | 56~66 | 9:30~10:00 (약 9~10분대, 3악장 모음곡) |
+| 029 | ⬜ 예정 (4차) | 긴 곡 | Autumn Letter Adagio | 가을 편지 아다지오 | 가을 서정 아다지오 | Bb major | 54~62 | 9:30~10:00 (약 9~10분대, 3악장 모음곡) |
+| 030 | ⬜ 예정 (4차) | 긴 곡 | Starlight Lullaby Suite | 별빛 자장가 모음곡 | 별빛 자장가 모음곡 | C major | 52~60 | 9:30~10:00 (약 9~10분대, 3악장 모음곡) |
+
+## 품질 검증 (1차 배치 6곡)
+
+| 트랙 | 샘플레이트 | 채널 | 비트레이트 | Loudness (LUFS) | True Peak (dBTP) | LRA | 하드 클리핑 | 긴 무음(≥1초) | 기준 충족 |
+|:---:|---:|---:|---:|---:|---:|---:|---:|---:|:---:|
+| 001 | 48000 Hz | 2 (Stereo) | 192 kbps | -14.21 | -1.43 | 6.4 LU | 0 | 없음 | ✅ |
+| 002 | 48000 Hz | 2 (Stereo) | 192 kbps | -14.17 | -1.64 | 8.8 LU | 0 | 없음 | ✅ |
+| 003 | 48000 Hz | 2 (Stereo) | 192 kbps | -14.2 | -1.61 | 4.9 LU | 0 | 없음 | ✅ |
+| 004 | 48000 Hz | 2 (Stereo) | 192 kbps | -14.15 | -1.5 | 5.2 LU | 0 | 없음 | ✅ |
+| 025 | 48000 Hz | 2 (Stereo) | 192 kbps | -15.41 | -1.5 | 10.6 LU | 0 | 없음 | ✅ |
+| 026 | 48000 Hz | 2 (Stereo) | 192 kbps | -15.29 | -1.6 | 10.0 LU | 0 | 없음 | ✅ |
+
+**검수 기준** (ffprobe / ffmpeg `loudnorm`·`astats`·`silencedetect` 실측)
+
+- 샘플레이트 **48 kHz**, 스테레오, 비트레이트 **192 kbps** (MP3, libmp3lame)
+- 라우드니스: 3분대 곡 **-14.2 LUFS ±0.8** / 10분대 은은한 클래식 **-16 ~ -14.2 LUFS** (다이내믹 유지)
+- True Peak **-1.0 dBTP 이하**, 하드 클리핑 0 샘플(`astats` 플랫 팩터 0.000)
+- 의도치 않은 1초 이상 무음 구간 없음(`silencedetect=n=-45dB:d=1.0` 결과 없음)
+- 긴 곡 악장 연결부: 크로스페이드 앞뒤 0.5초 RMS 급락·급등 없음 (최저 -36 dB대, -40 dB 아래 구간 없음)
+
+### SHA-256 (1차 배치 6곡)
+
+| 트랙 | 파일 | SHA-256 |
+|:---:|---|---|
+| 001 | `001-first-light-awakening.mp3` | `1aec25e2fd80fab330b4367de14e7f5ce09af0bc339de9189c09a97607355a82` |
+| 002 | `002-dream-carousel-waltz.mp3` | `a46dfd3d0a4510f06eb74d96e39a1dfe10756d99992f1646e0406788b5c5bc0d` |
+| 003 | `003-sunday-breeze-jazz-pop.mp3` | `7b56bc6d477440348f6bf084454611a7a3fbfb6c377a8c04704c2e6c4a847814` |
+| 004 | `004-skyward-horizon.mp3` | `d027db4a126b29e9f6a69fe4eb7231b84a0224fa77619f154581ef43b62101fa` |
+| 025 | `025-dawn-nocturne-in-blue.mp3` | `350f39db3dec237e222593b2155f7f28611e64adf3d832145dc08ab08a5d7e90` |
+| 026 | `026-adagio-of-spring.mp3` | `d13ac7548ab8428dc79927354d3d398677a6ed4916f8c8421b6c1e1dd77057f2` |
+
+## 생성 방식 · `music` CLI 정보
+
+- 사용 명령: 무료 `music` CLI (`music "<프롬프트>" --out <경로>.mp3`), `skills/media-generation` 스킬 기준
+- **1회 생성 최대 길이 상한: 약 5분(약 300초)** — 스킬 문서: *"A length named in the prompt is followed, up to about five minutes."* 실제로 3분대 곡은 요청(3분 10초)대로 190~191초로 생성되었습니다.
+- 3분대 곡 4곡: 각 1회 생성(001·002·003·004 모두 첫 시도 성공, 190~191초) → 앞뒤 무음 정리 → two-pass `loudnorm` (I=-13.9, TP=-1.5, LRA=10) → MP3 192 kbps
+- 10분대 곡 2곡: 각 3악장(총 6회 생성, 각 198~200초) → 무음 정리 → 4초 크로스페이드 2회 → two-pass `loudnorm` (I=-15.2, TP=-1.5, LRA=14) → MP3 192 kbps
+- `content_blocked`(recitation, 미과금) 처리: 025a 2회, 025c 1회 차단 → 문장을 바꿔 재생성해 성공. 총 생성 호출 14회(성공 10, 차단 3, 실패 1은 셸 `time` 명령 오류로 생성 전 중단). 유료 결제·추가 크레딧 미사용.
+
+## 폴더 구조
+
+```
+music-library-bright-piano-30/
+├── README.md
+├── catalog.json
+└── tracks/
+    ├── 001-first-light-awakening.mp3
+    ├── 002-dream-carousel-waltz.mp3
+    ├── 003-sunday-breeze-jazz-pop.mp3
+    ├── 004-skyward-horizon.mp3
+    ├── 025-dawn-nocturne-in-blue.mp3
+    ├── 026-adagio-of-spring.mp3
+    ├── ... (005 예정)
+    ├── ... (006 예정)
+    ├── ... (007 예정)
+    ├── ... (008 예정)
+```
+
+## 남은 제작 계획
+
+- **2차 배치 (3분대 20곡 남음)**: 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024
+- **3차 배치 (10분대 4곡 남음)**: 027, 028, 029, 030
+- 각 남은 곡의 제목·조성·템포·하위 무드·설명·악장 구성은 `catalog.json`의 `tracks`에 미리 설계되어 있습니다.
+- 샘플 복사본: `downloads/bright-piano-30-samples/` (1차 배치 6곡, 레포 파일과 동일)
+
+## 참고
+
+- 이 앨범은 GitHub `rrobokr/rrobo` 공개 저장소에만 푸시했습니다. Bandcamp/RouteNote/SNS 등 외부 게시는 이번 작업 범위에 포함하지 않아 실행하지 않았습니다.
+- 저작권: © 2026 R.ROBO · star.lee. 모든 곡은 이 앨범을 위해 새로 생성한 오리지널 연주곡이며 제3자 샘플·기존 곡 멜로디를 사용하지 않았습니다. AI 생성 음원임을 Bandcamp/RouteNote 공개 시 고지합니다.
