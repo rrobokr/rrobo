@@ -3,6 +3,9 @@
 린디합(Lindy Hop)·지터벅(Jitterbug)·발보아(Balboa)·블루스 소셜 댄스와 카페·홈파티 BGM을 위해 기획한 **밝은 스윙 재즈 피아노 연주곡 30곡** 앨범입니다.
 기존 `music-library/`(001~100번)와 완전히 분리된 새 폴더이며, 기존 100곡은 수정하지 않았습니다.
 
+![Swing Jazz Piano 30 앨범 표지](cover.png)
+
+- **앨범 표지**: `cover.png` / `cover.jpg` (3000×3000px, 모던 블루노트 기하학 A안 — Bandcamp·RouteNote 배포 규격)
 - 모든 곡은 **순수 창작 연주곡(Instrumental, 보컬 없음)** 입니다. 특정 아티스트, 유명 재즈 스탠더드의 곡명·멜로디·가사를 참조하거나 모방하지 않았습니다.
 - 장르: **Jazz / Swing / Piano Jazz** · 무드: **Bright / Joyful / Danceable** · 리듬: **4/4 스윙 셔플**
 - 조성은 밝은 장조(C, F, G, Bb, Eb, D, A)만 사용해 어둡거나 우울한 분위기, 난해한 프리재즈 느낌을 배제했습니다.
