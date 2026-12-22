@@ -1,0 +1,1829 @@
+{
+  "catalog_version": "1.0",
+  "updated_at": "2026-12-23",
+  "album": {
+    "title": "Dream & Hope BGM 30 — Cute Dreamy Video BGM",
+    "title_ko": "드림 & 호프 BGM 30 — 꿈과 희망을 담은 귀여운 영상용 BGM 30곡",
+    "artist": "R.ROBO",
+    "artist_alias": "star.lee",
+    "copyright": "© 2026 R.ROBO · star.lee",
+    "folder": "music-library-dream-hope-bgm-30",
+    "repository": "https://github.com/rrobokr/rrobo",
+    "genre": [
+      "Instrumental BGM",
+      "Acoustic Chamber Pop",
+      "New Age Piano"
+    ],
+    "subgenres": [
+      "Video BGM",
+      "Cute BGM",
+      "Dreamy",
+      "Lullaby",
+      "Neo-Classical Chamber",
+      "Cozy"
+    ],
+    "mood": [
+      "Dreamy",
+      "Hopeful",
+      "Cute",
+      "Warm",
+      "Gentle",
+      "Sparkling",
+      "Cozy"
+    ],
+    "instruments": [
+      "Concert Grand Piano (lead, warm & transparent) — all 30 tracks",
+      "Celesta / Music Box / Glockenspiel (cute sparkling accents)",
+      "Pizzicato Strings (gentle violins & violas)",
+      "Flute & Clarinet (soft, airy)",
+      "Concert Harp (delicate arpeggios)",
+      "Silky String Pad (warm backing)"
+    ],
+    "concept_note": "이원재님 지시 \"사용량이 남으면 다음 30곡은 꿈과 희망을 담은 잔잔한 연주곡으로 10분씩 동영상 제작영 bgm에 사용 할구 있게 귀엽게 사운드도 고 퀄리티\"에 따라 시작한 앨범. 전곡 약 9~10분대 3악장 모음곡, 영상 제작용 BGM(브이로그·감성 스토리텔링·튜토리얼·릴스·롱폼)으로 말소리·내레이션 아래 은은하게 깔리도록 강한 타격·날카로운 고음 없이 고른 다이내믹으로 제작. 귀여운 첼레스타·뮤직박스·글로켄슈필 반짝임 + 피치카토 현악 + 플루트·클라리넷 + 하프 + 실키한 현악 패드의 고퀄리티 어쿠스틱 챔버 편성.",
+    "categories": [
+      "dream-hope-bgm (30곡, 약 9~10분대 3악장 영상용 BGM)"
+    ],
+    "total_tracks": 30,
+    "completed_tracks": 3,
+    "planned_tracks": 27,
+    "completed_duration_sec": 1738.25,
+    "completed_duration_display": "28분 58초 (1738.3초)",
+    "estimated_full_album_minutes": 290,
+    "instrumental": true,
+    "explicit": false,
+    "ai_generated_disclosure": "All tracks are original AI-generated instrumental compositions (no vocals, no covers, no samples of existing works).",
+    "copyright_note": "© 2026 R.ROBO · star.lee. Original compositions; commercial use permitted for streaming/sales via Bandcamp and RouteNote.",
+    "license_note": "Original works created for this library. No third-party samples, melodies, or existing works referenced.",
+    "bandcamp": {
+      "store_url": "https://withstarlee.bandcamp.com",
+      "status": "not_published_yet"
+    },
+    "routenote": {
+      "status": "not_submitted_yet",
+      "note": "30곡 완성 후 제출 예정"
+    },
+    "target_use": [
+      "Vlog / lifestyle video BGM",
+      "Cozy storytelling & narration backing",
+      "Tutorial / how-to video BGM",
+      "Reels / shorts & long-form video BGM",
+      "Study & work focus",
+      "Cafe / brunch / shop BGM",
+      "Sleep & relaxation (lullaby)"
+    ],
+    "user_brief_quotes": [
+      "사용량이 남으면 다음 30곡은 꿈과 희망을 담은 잔잔한 연주곡으로 10분씩 동영상 제작영 bgm에 사용 할구 있게 귀엽게 사운드도 고 퀄리티"
+    ],
+    "progress_note": "2026-12-23 1차 배치: 001~003(꿈과 희망을 담은 귀여운 10분대 영상용 BGM 3곡 — 콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필·피치카토 현악·플루트/클라리넷·하프·실키한 현악 패드) 완성 — 3/30곡. 다음 배치: 004~010 예정."
+  },
+  "categories": [
+    {
+      "id": "dream-hope-bgm",
+      "name": "Dream & Hope Video BGM",
+      "name_ko": "꿈과 희망 영상용 BGM",
+      "track_count": 30,
+      "track_numbers": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009",
+        "010",
+        "011",
+        "012",
+        "013",
+        "014",
+        "015",
+        "016",
+        "017",
+        "018",
+        "019",
+        "020",
+        "021",
+        "022",
+        "023",
+        "024",
+        "025",
+        "026",
+        "027",
+        "028",
+        "029",
+        "030"
+      ],
+      "completed_numbers": [
+        "001",
+        "002",
+        "003"
+      ],
+      "target_length": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "bpm_range": [
+        60,
+        86
+      ],
+      "keys": [
+        "C major",
+        "G major",
+        "F major",
+        "D major",
+        "A major",
+        "E major",
+        "Bb major",
+        "Eb major"
+      ],
+      "character": "꿈과 희망을 담은 잔잔하고 귀여운 영상 제작용 BGM. 콘서트 그랜드 피아노(리드) + 첼레스타·뮤직박스·글로켄슈필의 귀여운 반짝임 + 부드러운 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 아르페지오 + 실키한 현악 패드. 넓은 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻한 어쿠스틱 울림. 말소리·내레이션 아래 은은하게 깔리도록 강한 타격·날카로운 고음 없이 고른 다이내믹(방송 레벨 -15.2 ±0.8 LUFS). 1회 생성 상한(약 5분) 때문에 같은 조성·같은 편성의 3악장을 만들어 4초 크로스페이드로 유기적으로 연결.",
+      "sub_moods": [
+        "포근한 아침",
+        "반짝이는 소원",
+        "귀여운 행진",
+        "발랄한 산들바람",
+        "달빛 오르골",
+        "포근한 몽상",
+        "별빛 자장가",
+        "잠자리 은하",
+        "톡톡 튀는 귀여움",
+        "솜사탕 왈츠",
+        "나른한 햇살",
+        "찻잔의 반짝임",
+        "반딧불 소풍",
+        "폭신폭신 들판",
+        "비 오는 창가",
+        "귀여운 깡충",
+        "하늘을 나는 연",
+        "달콤한 햇살",
+        "포근한 요새",
+        "상큼한 왈츠",
+        "숲속 자장가",
+        "째깍째깍 꿈",
+        "구름 항해",
+        "하늘 소풍",
+        "정원의 잠자리",
+        "깜찍한 미소",
+        "달콤한 아침",
+        "물 위의 소원",
+        "별빛 세레나데",
+        "꿈과 희망 피날레"
+      ]
+    }
+  ],
+  "quality_standards": {
+    "container": "MP3 (libmp3lame)",
+    "sample_rate": 48000,
+    "channels": 2,
+    "bit_rate_bps": 192000,
+    "loudness_target_lufs": -15.2,
+    "loudness_tolerance_lu": 0.8,
+    "loudness_range_lufs": [
+      -16.0,
+      -14.4
+    ],
+    "true_peak_max_dbtp": -1.0,
+    "hard_clipping_max": 0,
+    "max_unintended_silence_sec": 1.0,
+    "long_track_seam_check": "악장 연결부(크로스페이드) 앞뒤 5초 구간의 0.5초 RMS가 -40 dB 아래로 뚝 떨어지지 않을 것",
+    "normalization_method": "3 movements → trim(< -45 dB) → 4.0 s triangle crossfade ×2 → two-pass loudnorm (I=-15.2, TP=-1.5, LRA=14) → libmp3lame 192 kbps 48 kHz stereo; 실측 -15.47 ~ -15.43 LUFS",
+    "verified_first_batch": "001~003: 실측 LUFS -15.47 ~ -15.43, True Peak -1.68 ~ -1.54 dBTP, LRA 6.6 ~ 8.1 LU, Flat factor 0.000000, 하드 클리핑 0, ≥1s 무음 없음, 연결부 최저 0.5초 RMS -36.15 dB(≥ -40 dB)."
+  },
+  "generation_method": {
+    "cli": "music (free CLI, media-generation skill)",
+    "max_single_generation_sec": "약 300초(약 5분) — 실제 1회 생성 최대 길이 상한",
+    "note": "skill reference: 'A length named in the prompt is followed, up to about five minutes.' 10분대 곡은 3악장(각 197~200초)을 각각 생성해 4초 트라이앵글 크로스페이드로 연결.",
+    "paid_credit_used": false,
+    "blocked_attempts": "2026-12-23 01:28 1차 배치 호출: 9악장 중 8악장 첫 시도 성공(197~200초), 002a는 content_blocked(recitation, 미과금) 1회 → 표현을 바꿔 재생성 성공. 총 호출 10회(성공 9, 차단 1·미과금), energy_exhausted 없음, 유료 결제·추가 크레딧 없음."
+  },
+  "naming_rule": "{number}-{kebab-case-title-en}.mp3",
+  "generation_prompts": {
+    "001a": "순수 연주곡, 보컬 없음. 꿈과 희망을 담은 잔잔하고 귀여운 창작 영상용 BGM. 따뜻하고 맑은 콘서트 그랜드 피아노를 중심으로, 귀여운 첼레스타·뮤직박스·글로켄슈필의 반짝이는 장식, 부드러운 피치카토 현악, 공기처럼 부드러운 플루트와 클라리넷, 섬세한 콘서트 하프 아르페지오, 실키한 현악 패드가 어우러진 고퀄리티 어쿠스틱 챔버 편성. 1악장 '구름 베개'. 푹신한 구름 베개에 누워 포근한 아침을 맞이하는 설레는 시작. C major, 약 68 BPM, 4/4. 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 첼레스타와 뮤직박스가 아침 햇살처럼 톡톡 반짝이고, 7th와 9th 텐션의 포근한 울림, 감정을 절제한 차분한 전개, 끝은 잔향을 남기며 여리게 마무리. 맑고 투명한 콘서트 그랜드 피아노가 포근한 아르페지오와 노래하듯 흐르는 귀여운 멜로디를 이끌고, 첼레스타와 뮤직박스, 글로켄슈필이 아기자기하게 반짝이며, 부드러운 피치카토의 바이올린·비올라가 통통 튀는 리듬을 더하고, 플루트와 클라리넷이 나긋하게 대구를 주고받고, 섬세한 콘서트 하프 아르페지오와 실키한 현악 패드가 따뜻하게 배경을 채운다. 넓고 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻하고 포근한 어쿠스틱 울림. 말소리·내레이션·영상 아래에 은은하게 깔리도록 강한 타격이나 날카로운 고음 없이 부드럽고 잔잔하며, 중간에 갑자기 크게 튀지 않는 고른 다이내믹. 탁하거나 먹먹하거나 날카롭지 않은 맑고 포근한 소리. 꿈과 희망이 담긴 산뜻하고 사랑스러운 분위기. 길이 3분 20초 정도.",
+    "001b": "순수 연주곡, 보컬 없음. 꿈과 희망을 담은 잔잔하고 귀여운 창작 영상용 BGM. 따뜻하고 맑은 콘서트 그랜드 피아노를 중심으로, 귀여운 첼레스타·뮤직박스·글로켄슈필의 반짝이는 장식, 부드러운 피치카토 현악, 공기처럼 부드러운 플루트와 클라리넷, 섬세한 콘서트 하프 아르페지오, 실키한 현악 패드가 어우러진 고퀄리티 어쿠스틱 챔버 편성. 2악장 '솜구름 산책'. 1악장과 같은 조성과 편성·음색. C major, 약 74 BPM, 4/4. 솜구름 위를 산책하듯 통통 튀는 피치카토 현악 리듬 위로 유려하게 흐르는 피아노 아르페지오와 노래하는 멜로디, 플루트와 클라리넷의 사랑스러운 대구, 글로켄슈필의 반짝임, 하프 아르페지오, 점점 밝아지는 희망과 은은한 감정의 고조, 끝은 자연스럽게 잔향을 남기며 마무리. 맑고 투명한 콘서트 그랜드 피아노가 포근한 아르페지오와 노래하듯 흐르는 귀여운 멜로디를 이끌고, 첼레스타와 뮤직박스, 글로켄슈필이 아기자기하게 반짝이며, 부드러운 피치카토의 바이올린·비올라가 통통 튀는 리듬을 더하고, 플루트와 클라리넷이 나긋하게 대구를 주고받고, 섬세한 콘서트 하프 아르페지오와 실키한 현악 패드가 따뜻하게 배경을 채운다. 넓고 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻하고 포근한 어쿠스틱 울림. 말소리·내레이션·영상 아래에 은은하게 깔리도록 강한 타격이나 날카로운 고음 없이 부드럽고 잔잔하며, 중간에 갑자기 크게 튀지 않는 고른 다이내믹. 탁하거나 먹먹하거나 날카롭지 않은 맑고 포근한 소리. 꿈과 희망이 담긴 산뜻하고 사랑스러운 분위기. 길이 3분 20초 정도.",
+    "001c": "순수 연주곡, 보컬 없음. 꿈과 희망을 담은 잔잔하고 귀여운 창작 영상용 BGM. 따뜻하고 맑은 콘서트 그랜드 피아노를 중심으로, 귀여운 첼레스타·뮤직박스·글로켄슈필의 반짝이는 장식, 부드러운 피치카토 현악, 공기처럼 부드러운 플루트와 클라리넷, 섬세한 콘서트 하프 아르페지오, 실키한 현악 패드가 어우러진 고퀄리티 어쿠스틱 챔버 편성. 3악장 '행복한 아침 인사'. 1악장과 같은 조성과 편성·음색. C major, 약 66 BPM, 4/4. 1악장 주제가 부드럽게 되살아나 행복한 아침 인사처럼 포근하게 전개되고, 첼레스타·글로켄슈필·뮤직박스가 반짝이며, 실키한 현악 패드의 따뜻한 우아함, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 맑고 투명한 콘서트 그랜드 피아노가 포근한 아르페지오와 노래하듯 흐르는 귀여운 멜로디를 이끌고, 첼레스타와 뮤직박스, 글로켄슈필이 아기자기하게 반짝이며, 부드러운 피치카토의 바이올린·비올라가 통통 튀는 리듬을 더하고, 플루트와 클라리넷이 나긋하게 대구를 주고받고, 섬세한 콘서트 하프 아르페지오와 실키한 현악 패드가 따뜻하게 배경을 채운다. 넓고 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻하고 포근한 어쿠스틱 울림. 말소리·내레이션·영상 아래에 은은하게 깔리도록 강한 타격이나 날카로운 고음 없이 부드럽고 잔잔하며, 중간에 갑자기 크게 튀지 않는 고른 다이내믹. 탁하거나 먹먹하거나 날카롭지 않은 맑고 포근한 소리. 꿈과 희망이 담긴 산뜻하고 사랑스러운 분위기. 길이 3분 20초 정도.",
+    "002a": "순수 연주곡, 보컬 없음. 꿈과 희망을 담은 잔잔하고 귀여운 창작 영상용 BGM. 따뜻하고 맑은 콘서트 그랜드 피아노를 중심으로, 귀여운 첼레스타·뮤직박스·글로켄슈필의 반짝이는 장식, 부드러운 피치카토 현악, 공기처럼 부드러운 플루트와 클라리넷, 섬세한 콘서트 하프 아르페지오, 실키한 현악 패드가 어우러진 고퀄리티 어쿠스틱 챔버 편성. 1악장 '작은 등불'. 해 질 녘 작은 등불이 하나둘 켜지는 듯한 포근하고 신비로운 시작. G major, 약 72 BPM, 4/4. 뮤직박스가 아기자기하고 사랑스러운 창작 멜로디를 들려주고, 부드러운 피아노 아르페지오와 첼레스타의 반짝임, 콘서트 하프 아르페지오, 7th와 9th 텐션의 포근한 울림, 차분하고 다정한 전개, 끝은 잔향을 남기며 여리게 마무리. 맑고 투명한 콘서트 그랜드 피아노가 포근한 아르페지오와 노래하듯 흐르는 귀여운 멜로디를 이끌고, 첼레스타와 뮤직박스, 글로켄슈필이 아기자기하게 반짝이며, 부드러운 피치카토의 바이올린·비올라가 통통 튀는 리듬을 더하고, 플루트와 클라리넷이 나긋하게 대구를 주고받고, 섬세한 콘서트 하프 아르페지오와 실키한 현악 패드가 따뜻하게 배경을 채운다. 넓고 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻하고 포근한 어쿠스틱 울림. 말소리·내레이션·영상 아래에 은은하게 깔리도록 강한 타격이나 날카로운 고음 없이 부드럽고 잔잔하며, 중간에 갑자기 크게 튀지 않는 고른 다이내믹. 탁하거나 먹먹하거나 날카롭지 않은 맑고 포근한 소리. 꿈과 희망이 담긴 산뜻하고 사랑스러운 분위기. 길이 3분 20초 정도.",
+    "002b": "순수 연주곡, 보컬 없음. 꿈과 희망을 담은 잔잔하고 귀여운 창작 영상용 BGM. 따뜻하고 맑은 콘서트 그랜드 피아노를 중심으로, 귀여운 첼레스타·뮤직박스·글로켄슈필의 반짝이는 장식, 부드러운 피치카토 현악, 공기처럼 부드러운 플루트와 클라리넷, 섬세한 콘서트 하프 아르페지오, 실키한 현악 패드가 어우러진 고퀄리티 어쿠스틱 챔버 편성. 2악장 '소원 불빛'. 1악장과 같은 조성과 편성·음색. G major, 약 76 BPM, 4/4. 소원을 비는 마음처럼 유려하게 흐르는 피아노 멜로디와 아르페지오, 플루트와 클라리넷의 나긋한 대구, 피치카토 현악의 가벼운 스텝, 글로켄슈필과 첼레스타의 반짝임, 점점 밝아지는 희망과 은은한 감정의 고조, 끝은 자연스럽게 잔향을 남기며 마무리. 맑고 투명한 콘서트 그랜드 피아노가 포근한 아르페지오와 노래하듯 흐르는 귀여운 멜로디를 이끌고, 첼레스타와 뮤직박스, 글로켄슈필이 아기자기하게 반짝이며, 부드러운 피치카토의 바이올린·비올라가 통통 튀는 리듬을 더하고, 플루트와 클라리넷이 나긋하게 대구를 주고받고, 섬세한 콘서트 하프 아르페지오와 실키한 현악 패드가 따뜻하게 배경을 채운다. 넓고 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻하고 포근한 어쿠스틱 울림. 말소리·내레이션·영상 아래에 은은하게 깔리도록 강한 타격이나 날카로운 고음 없이 부드럽고 잔잔하며, 중간에 갑자기 크게 튀지 않는 고른 다이내믹. 탁하거나 먹먹하거나 날카롭지 않은 맑고 포근한 소리. 꿈과 희망이 담긴 산뜻하고 사랑스러운 분위기. 길이 3분 20초 정도.",
+    "002c": "순수 연주곡, 보컬 없음. 꿈과 희망을 담은 잔잔하고 귀여운 창작 영상용 BGM. 따뜻하고 맑은 콘서트 그랜드 피아노를 중심으로, 귀여운 첼레스타·뮤직박스·글로켄슈필의 반짝이는 장식, 부드러운 피치카토 현악, 공기처럼 부드러운 플루트와 클라리넷, 섬세한 콘서트 하프 아르페지오, 실키한 현악 패드가 어우러진 고퀄리티 어쿠스틱 챔버 편성. 3악장 '별빛 소원 성취'. 1악장과 같은 조성과 편성·음색. G major, 약 68 BPM, 4/4. 1악장 주제가 부드럽게 되살아나 소원이 반짝이며 이루어지는 듯 따뜻하게 전개되고, 뮤직박스·첼레스타·글로켄슈필의 반짝임, 실키한 현악 패드의 포근한 감싸안음, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 맑고 투명한 콘서트 그랜드 피아노가 포근한 아르페지오와 노래하듯 흐르는 귀여운 멜로디를 이끌고, 첼레스타와 뮤직박스, 글로켄슈필이 아기자기하게 반짝이며, 부드러운 피치카토의 바이올린·비올라가 통통 튀는 리듬을 더하고, 플루트와 클라리넷이 나긋하게 대구를 주고받고, 섬세한 콘서트 하프 아르페지오와 실키한 현악 패드가 따뜻하게 배경을 채운다. 넓고 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻하고 포근한 어쿠스틱 울림. 말소리·내레이션·영상 아래에 은은하게 깔리도록 강한 타격이나 날카로운 고음 없이 부드럽고 잔잔하며, 중간에 갑자기 크게 튀지 않는 고른 다이내믹. 탁하거나 먹먹하거나 날카롭지 않은 맑고 포근한 소리. 꿈과 희망이 담긴 산뜻하고 사랑스러운 분위기. 길이 3분 20초 정도.",
+    "003a": "순수 연주곡, 보컬 없음. 꿈과 희망을 담은 잔잔하고 귀여운 창작 영상용 BGM. 따뜻하고 맑은 콘서트 그랜드 피아노를 중심으로, 귀여운 첼레스타·뮤직박스·글로켄슈필의 반짝이는 장식, 부드러운 피치카토 현악, 공기처럼 부드러운 플루트와 클라리넷, 섬세한 콘서트 하프 아르페지오, 실키한 현악 패드가 어우러진 고퀄리티 어쿠스틱 챔버 편성. 1악장 '종이별 행진'. 색색의 종이별들이 통통 튀며 행진하는 듯한 귀엽고 발랄한 시작. F major, 약 78 BPM, 4/4. 통통 튀는 피아노 행진 멜로디와 부드러운 왼손 리듬, 피치카토 현악의 경쾌한 스텝, 글로켄슈필과 첼레스타의 반짝이는 장식, 클라리넷의 귀여운 대구, 7th와 9th 텐션의 산뜻한 울림, 차분하고 사랑스러운 전개, 끝은 잔향을 남기며 여리게 마무리. 맑고 투명한 콘서트 그랜드 피아노가 포근한 아르페지오와 노래하듯 흐르는 귀여운 멜로디를 이끌고, 첼레스타와 뮤직박스, 글로켄슈필이 아기자기하게 반짝이며, 부드러운 피치카토의 바이올린·비올라가 통통 튀는 리듬을 더하고, 플루트와 클라리넷이 나긋하게 대구를 주고받고, 섬세한 콘서트 하프 아르페지오와 실키한 현악 패드가 따뜻하게 배경을 채운다. 넓고 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻하고 포근한 어쿠스틱 울림. 말소리·내레이션·영상 아래에 은은하게 깔리도록 강한 타격이나 날카로운 고음 없이 부드럽고 잔잔하며, 중간에 갑자기 크게 튀지 않는 고른 다이내믹. 탁하거나 먹먹하거나 날카롭지 않은 맑고 포근한 소리. 꿈과 희망이 담긴 산뜻하고 사랑스러운 분위기. 길이 3분 20초 정도.",
+    "003b": "순수 연주곡, 보컬 없음. 꿈과 희망을 담은 잔잔하고 귀여운 창작 영상용 BGM. 따뜻하고 맑은 콘서트 그랜드 피아노를 중심으로, 귀여운 첼레스타·뮤직박스·글로켄슈필의 반짝이는 장식, 부드러운 피치카토 현악, 공기처럼 부드러운 플루트와 클라리넷, 섬세한 콘서트 하프 아르페지오, 실키한 현악 패드가 어우러진 고퀄리티 어쿠스틱 챔버 편성. 2악장 '반짝이는 광장'. 1악장과 같은 조성과 편성·음색. F major, 약 80 BPM, 4/4. 반짝이는 광장을 산책하듯 유려하게 흐르는 피아노 아르페지오와 노래하는 멜로디, 플루트와 클라리넷의 나긋한 대구, 피치카토 현악의 가벼운 리듬, 글로켄슈필·뮤직박스·하프 아르페지오의 반짝임, 점점 밝아지는 희망과 은은한 감정의 고조, 끝은 자연스럽게 잔향을 남기며 마무리. 맑고 투명한 콘서트 그랜드 피아노가 포근한 아르페지오와 노래하듯 흐르는 귀여운 멜로디를 이끌고, 첼레스타와 뮤직박스, 글로켄슈필이 아기자기하게 반짝이며, 부드러운 피치카토의 바이올린·비올라가 통통 튀는 리듬을 더하고, 플루트와 클라리넷이 나긋하게 대구를 주고받고, 섬세한 콘서트 하프 아르페지오와 실키한 현악 패드가 따뜻하게 배경을 채운다. 넓고 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻하고 포근한 어쿠스틱 울림. 말소리·내레이션·영상 아래에 은은하게 깔리도록 강한 타격이나 날카로운 고음 없이 부드럽고 잔잔하며, 중간에 갑자기 크게 튀지 않는 고른 다이내믹. 탁하거나 먹먹하거나 날카롭지 않은 맑고 포근한 소리. 꿈과 희망이 담긴 산뜻하고 사랑스러운 분위기. 길이 3분 20초 정도.",
+    "003c": "순수 연주곡, 보컬 없음. 꿈과 희망을 담은 잔잔하고 귀여운 창작 영상용 BGM. 따뜻하고 맑은 콘서트 그랜드 피아노를 중심으로, 귀여운 첼레스타·뮤직박스·글로켄슈필의 반짝이는 장식, 부드러운 피치카토 현악, 공기처럼 부드러운 플루트와 클라리넷, 섬세한 콘서트 하프 아르페지오, 실키한 현악 패드가 어우러진 고퀄리티 어쿠스틱 챔버 편성. 3악장 '별들의 퍼레이드'. 1악장과 같은 조성과 편성·음색. F major, 약 74 BPM, 4/4. 1악장 주제가 부드럽게 되살아나 종이별들의 퍼레이드처럼 사랑스럽게 전개되고, 글로켄슈필·첼레스타·뮤직박스가 반짝이며, 실키한 현악 패드의 따뜻한 감싸안음, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 맑고 투명한 콘서트 그랜드 피아노가 포근한 아르페지오와 노래하듯 흐르는 귀여운 멜로디를 이끌고, 첼레스타와 뮤직박스, 글로켄슈필이 아기자기하게 반짝이며, 부드러운 피치카토의 바이올린·비올라가 통통 튀는 리듬을 더하고, 플루트와 클라리넷이 나긋하게 대구를 주고받고, 섬세한 콘서트 하프 아르페지오와 실키한 현악 패드가 따뜻하게 배경을 채운다. 넓고 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻하고 포근한 어쿠스틱 울림. 말소리·내레이션·영상 아래에 은은하게 깔리도록 강한 타격이나 날카로운 고음 없이 부드럽고 잔잔하며, 중간에 갑자기 크게 튀지 않는 고른 다이내믹. 탁하거나 먹먹하거나 날카롭지 않은 맑고 포근한 소리. 꿈과 희망이 담긴 산뜻하고 사랑스러운 분위기. 길이 3분 20초 정도."
+  },
+  "tracks": [
+    {
+      "number": "001",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "포근한 아침",
+      "title_en": "Cloud Pillow Morning",
+      "title_ko": "구름 베개 아침",
+      "target_bpm": "66~74",
+      "meter": "4/4",
+      "key": "C major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Dreamy",
+        "Cozy",
+        "Cute",
+        "Hopeful",
+        "Morning"
+      ],
+      "description": "푹신한 구름 베개에 누워 포근한 아침을 맞이하는 듯한 귀여운 3악장 모음곡. 첼레스타·뮤직박스가 아침 햇살처럼 반짝인다.",
+      "movements": [
+        {
+          "movement": "I. Cloud Pillow",
+          "movement_ko": "구름 베개",
+          "bpm": 68,
+          "raw_duration_sec": 199.37,
+          "trimmed_duration_sec": 197.1,
+          "texture": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드"
+        },
+        {
+          "movement": "II. Cotton Cloud Stroll",
+          "movement_ko": "솜구름 산책",
+          "bpm": 74,
+          "raw_duration_sec": 200.18,
+          "trimmed_duration_sec": 197.7,
+          "texture": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드"
+        },
+        {
+          "movement": "III. Happy Morning Hello",
+          "movement_ko": "행복한 아침 인사",
+          "bpm": 66,
+          "raw_duration_sec": 199.97,
+          "trimmed_duration_sec": 197.7,
+          "texture": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드"
+        }
+      ],
+      "filename": "001-cloud-pillow-morning.mp3",
+      "relative_path": "music-library-dream-hope-bgm-30/tracks/001-cloud-pillow-morning.mp3",
+      "status": "complete",
+      "batch": 1,
+      "duration_sec": 584.5,
+      "duration_display": "9분 45초 (584.5초)",
+      "duration_mmss": "9:44.5",
+      "codec": "mp3",
+      "sample_rate": 48000,
+      "channels": 2,
+      "bit_rate": 192022,
+      "file_size_bytes": 14029676,
+      "loudness_lufs": -15.43,
+      "loudness_range_lu": 8.1,
+      "true_peak_dbtp": -1.54,
+      "hard_clipping_samples": 0,
+      "sha256": "9aac8f4535681abf1c3b929acb40f485b1856912f778db5891a5c7c53cdb5a17",
+      "generated_at": "2026-12-23",
+      "generator": "music (free CLI, media-generation)",
+      "movement_count": 3,
+      "max_single_generation_sec": 200.0,
+      "assembly": {
+        "method": "3 movements (same key, same warm chamber palette: concert grand piano + celesta/music box/glockenspiel + pizzicato strings + flute/clarinet + concert harp + silky string pad) → trim leading/trailing silence below -45 dB (0.1 s pre-roll, 0.5 s post-roll) → 2× equal-power triangle crossfade of 4.0 s → two-pass loudnorm (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → MP3 48 kHz/192 kbps",
+        "crossfade_sec": 4.0,
+        "crossfade_curve": "triangle (equal-power approximation)",
+        "seam_times_sec": [
+          193.1,
+          386.8
+        ],
+        "seam_min_rms_db": [
+          -33.98,
+          -33.34
+        ],
+        "loudness_note": "영상 BGM용 방송 레벨(-15.2 ±0.8 LUFS)로 마스터링. 말소리·내레이션 아래 은은하게 깔리도록 다이내믹 유지(LRA 6.6~8.1 LU)."
+      },
+      "generation_attempts": {
+        "001a": 1,
+        "001b": 1,
+        "001c": 1
+      },
+      "prompts": {
+        "001a": "순수 연주곡, 보컬 없음. 꿈과 희망을 담은 잔잔하고 귀여운 창작 영상용 BGM. 따뜻하고 맑은 콘서트 그랜드 피아노를 중심으로, 귀여운 첼레스타·뮤직박스·글로켄슈필의 반짝이는 장식, 부드러운 피치카토 현악, 공기처럼 부드러운 플루트와 클라리넷, 섬세한 콘서트 하프 아르페지오, 실키한 현악 패드가 어우러진 고퀄리티 어쿠스틱 챔버 편성. 1악장 '구름 베개'. 푹신한 구름 베개에 누워 포근한 아침을 맞이하는 설레는 시작. C major, 약 68 BPM, 4/4. 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 첼레스타와 뮤직박스가 아침 햇살처럼 톡톡 반짝이고, 7th와 9th 텐션의 포근한 울림, 감정을 절제한 차분한 전개, 끝은 잔향을 남기며 여리게 마무리. 맑고 투명한 콘서트 그랜드 피아노가 포근한 아르페지오와 노래하듯 흐르는 귀여운 멜로디를 이끌고, 첼레스타와 뮤직박스, 글로켄슈필이 아기자기하게 반짝이며, 부드러운 피치카토의 바이올린·비올라가 통통 튀는 리듬을 더하고, 플루트와 클라리넷이 나긋하게 대구를 주고받고, 섬세한 콘서트 하프 아르페지오와 실키한 현악 패드가 따뜻하게 배경을 채운다. 넓고 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻하고 포근한 어쿠스틱 울림. 말소리·내레이션·영상 아래에 은은하게 깔리도록 강한 타격이나 날카로운 고음 없이 부드럽고 잔잔하며, 중간에 갑자기 크게 튀지 않는 고른 다이내믹. 탁하거나 먹먹하거나 날카롭지 않은 맑고 포근한 소리. 꿈과 희망이 담긴 산뜻하고 사랑스러운 분위기. 길이 3분 20초 정도.",
+        "001b": "순수 연주곡, 보컬 없음. 꿈과 희망을 담은 잔잔하고 귀여운 창작 영상용 BGM. 따뜻하고 맑은 콘서트 그랜드 피아노를 중심으로, 귀여운 첼레스타·뮤직박스·글로켄슈필의 반짝이는 장식, 부드러운 피치카토 현악, 공기처럼 부드러운 플루트와 클라리넷, 섬세한 콘서트 하프 아르페지오, 실키한 현악 패드가 어우러진 고퀄리티 어쿠스틱 챔버 편성. 2악장 '솜구름 산책'. 1악장과 같은 조성과 편성·음색. C major, 약 74 BPM, 4/4. 솜구름 위를 산책하듯 통통 튀는 피치카토 현악 리듬 위로 유려하게 흐르는 피아노 아르페지오와 노래하는 멜로디, 플루트와 클라리넷의 사랑스러운 대구, 글로켄슈필의 반짝임, 하프 아르페지오, 점점 밝아지는 희망과 은은한 감정의 고조, 끝은 자연스럽게 잔향을 남기며 마무리. 맑고 투명한 콘서트 그랜드 피아노가 포근한 아르페지오와 노래하듯 흐르는 귀여운 멜로디를 이끌고, 첼레스타와 뮤직박스, 글로켄슈필이 아기자기하게 반짝이며, 부드러운 피치카토의 바이올린·비올라가 통통 튀는 리듬을 더하고, 플루트와 클라리넷이 나긋하게 대구를 주고받고, 섬세한 콘서트 하프 아르페지오와 실키한 현악 패드가 따뜻하게 배경을 채운다. 넓고 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻하고 포근한 어쿠스틱 울림. 말소리·내레이션·영상 아래에 은은하게 깔리도록 강한 타격이나 날카로운 고음 없이 부드럽고 잔잔하며, 중간에 갑자기 크게 튀지 않는 고른 다이내믹. 탁하거나 먹먹하거나 날카롭지 않은 맑고 포근한 소리. 꿈과 희망이 담긴 산뜻하고 사랑스러운 분위기. 길이 3분 20초 정도.",
+        "001c": "순수 연주곡, 보컬 없음. 꿈과 희망을 담은 잔잔하고 귀여운 창작 영상용 BGM. 따뜻하고 맑은 콘서트 그랜드 피아노를 중심으로, 귀여운 첼레스타·뮤직박스·글로켄슈필의 반짝이는 장식, 부드러운 피치카토 현악, 공기처럼 부드러운 플루트와 클라리넷, 섬세한 콘서트 하프 아르페지오, 실키한 현악 패드가 어우러진 고퀄리티 어쿠스틱 챔버 편성. 3악장 '행복한 아침 인사'. 1악장과 같은 조성과 편성·음색. C major, 약 66 BPM, 4/4. 1악장 주제가 부드럽게 되살아나 행복한 아침 인사처럼 포근하게 전개되고, 첼레스타·글로켄슈필·뮤직박스가 반짝이며, 실키한 현악 패드의 따뜻한 우아함, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 맑고 투명한 콘서트 그랜드 피아노가 포근한 아르페지오와 노래하듯 흐르는 귀여운 멜로디를 이끌고, 첼레스타와 뮤직박스, 글로켄슈필이 아기자기하게 반짝이며, 부드러운 피치카토의 바이올린·비올라가 통통 튀는 리듬을 더하고, 플루트와 클라리넷이 나긋하게 대구를 주고받고, 섬세한 콘서트 하프 아르페지오와 실키한 현악 패드가 따뜻하게 배경을 채운다. 넓고 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻하고 포근한 어쿠스틱 울림. 말소리·내레이션·영상 아래에 은은하게 깔리도록 강한 타격이나 날카로운 고음 없이 부드럽고 잔잔하며, 중간에 갑자기 크게 튀지 않는 고른 다이내믹. 탁하거나 먹먹하거나 날카롭지 않은 맑고 포근한 소리. 꿈과 희망이 담긴 산뜻하고 사랑스러운 분위기. 길이 3분 20초 정도."
+      },
+      "structure": "3 movements, continuous suite: I (gentle opening) → II (gently rising, sparkle middle) → III (return of theme & peaceful finale)",
+      "edition": "dream_hope_bgm_chamber",
+      "ensemble": [
+        "Concert Grand Piano (lead)",
+        "Celesta (sparkling accents)",
+        "Music Box",
+        "Glockenspiel",
+        "Violins / Violas (gentle pizzicato)",
+        "Flutes (airy)",
+        "Clarinets (soft)",
+        "Concert Harp (delicate arpeggios)",
+        "Silky String Pad"
+      ],
+      "generation_note": "2026-12-23 01:28 1차 배치 프롬프트로 3악장(1악장·2악장·3악장) 모두 1회씩 첫 시도 성공"
+    },
+    {
+      "number": "002",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "반짝이는 소원",
+      "title_en": "Tiny Lantern Wishes",
+      "title_ko": "작은 등불 소원",
+      "target_bpm": "68~76",
+      "meter": "4/4",
+      "key": "G major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Dreamy",
+        "Wishful",
+        "Gentle",
+        "Cute",
+        "Evening"
+      ],
+      "description": "해 질 녘 작은 등불이 하나둘 켜지며 소원을 빌듯 잔잔하게 흐르는 포근한 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Little Lantern",
+          "movement_ko": "작은 등불",
+          "bpm": 72,
+          "raw_duration_sec": 199.08,
+          "trimmed_duration_sec": 196.65,
+          "texture": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드"
+        },
+        {
+          "movement": "II. Wishing Lights",
+          "movement_ko": "소원 불빛",
+          "bpm": 76,
+          "raw_duration_sec": 199.44,
+          "trimmed_duration_sec": 192.5,
+          "texture": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드"
+        },
+        {
+          "movement": "III. Starlight Wish Fulfilled",
+          "movement_ko": "별빛 소원 성취",
+          "bpm": 68,
+          "raw_duration_sec": 199.06,
+          "trimmed_duration_sec": 196.1,
+          "texture": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드"
+        }
+      ],
+      "filename": "002-tiny-lantern-wishes.mp3",
+      "relative_path": "music-library-dream-hope-bgm-30/tracks/002-tiny-lantern-wishes.mp3",
+      "status": "complete",
+      "batch": 1,
+      "duration_sec": 577.25,
+      "duration_display": "9분 37초 (577.3초)",
+      "duration_mmss": "9:37.2",
+      "codec": "mp3",
+      "sample_rate": 48000,
+      "channels": 2,
+      "bit_rate": 192023,
+      "file_size_bytes": 13855724,
+      "loudness_lufs": -15.47,
+      "loudness_range_lu": 7.5,
+      "true_peak_dbtp": -1.65,
+      "hard_clipping_samples": 0,
+      "sha256": "e130f7f8b0f620e2c86c0430171ebadbd42adbe02c19ba32020e089fc14071fc",
+      "generated_at": "2026-12-23",
+      "generator": "music (free CLI, media-generation)",
+      "movement_count": 3,
+      "max_single_generation_sec": 200.0,
+      "assembly": {
+        "method": "3 movements (same key, same warm chamber palette: concert grand piano + celesta/music box/glockenspiel + pizzicato strings + flute/clarinet + concert harp + silky string pad) → trim leading/trailing silence below -45 dB (0.1 s pre-roll, 0.5 s post-roll) → 2× equal-power triangle crossfade of 4.0 s → two-pass loudnorm (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → MP3 48 kHz/192 kbps",
+        "crossfade_sec": 4.0,
+        "crossfade_curve": "triangle (equal-power approximation)",
+        "seam_times_sec": [
+          192.65,
+          381.15
+        ],
+        "seam_min_rms_db": [
+          -30.19,
+          -33.96
+        ],
+        "loudness_note": "영상 BGM용 방송 레벨(-15.2 ±0.8 LUFS)로 마스터링. 말소리·내레이션 아래 은은하게 깔리도록 다이내믹 유지(LRA 6.6~8.1 LU).",
+        "note": "002b는 끝부분 감쇠 꼬리(-42~-49 dB)가 002c의 조용한 도입부와 만나 연결부 0.5초 RMS가 -42.5 dB까지 내려가던 것을, 002b 꼬리를 192.5초에서 0.15초 페이드로 정리해 연결부 최저 RMS -34.0 dB로 통과시킴. 002a는 content_blocked(recitation, 미과금) 후 같은 조성·편성 프롬프트로 재생성."
+      },
+      "generation_attempts": {
+        "002a": 2,
+        "002b": 1,
+        "002c": 1
+      },
+      "prompts": {
+        "002a": "순수 연주곡, 보컬 없음. 꿈과 희망을 담은 잔잔하고 귀여운 창작 영상용 BGM. 따뜻하고 맑은 콘서트 그랜드 피아노를 중심으로, 귀여운 첼레스타·뮤직박스·글로켄슈필의 반짝이는 장식, 부드러운 피치카토 현악, 공기처럼 부드러운 플루트와 클라리넷, 섬세한 콘서트 하프 아르페지오, 실키한 현악 패드가 어우러진 고퀄리티 어쿠스틱 챔버 편성. 1악장 '작은 등불'. 해 질 녘 작은 등불이 하나둘 켜지는 듯한 포근하고 신비로운 시작. G major, 약 72 BPM, 4/4. 뮤직박스가 아기자기하고 사랑스러운 창작 멜로디를 들려주고, 부드러운 피아노 아르페지오와 첼레스타의 반짝임, 콘서트 하프 아르페지오, 7th와 9th 텐션의 포근한 울림, 차분하고 다정한 전개, 끝은 잔향을 남기며 여리게 마무리. 맑고 투명한 콘서트 그랜드 피아노가 포근한 아르페지오와 노래하듯 흐르는 귀여운 멜로디를 이끌고, 첼레스타와 뮤직박스, 글로켄슈필이 아기자기하게 반짝이며, 부드러운 피치카토의 바이올린·비올라가 통통 튀는 리듬을 더하고, 플루트와 클라리넷이 나긋하게 대구를 주고받고, 섬세한 콘서트 하프 아르페지오와 실키한 현악 패드가 따뜻하게 배경을 채운다. 넓고 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻하고 포근한 어쿠스틱 울림. 말소리·내레이션·영상 아래에 은은하게 깔리도록 강한 타격이나 날카로운 고음 없이 부드럽고 잔잔하며, 중간에 갑자기 크게 튀지 않는 고른 다이내믹. 탁하거나 먹먹하거나 날카롭지 않은 맑고 포근한 소리. 꿈과 희망이 담긴 산뜻하고 사랑스러운 분위기. 길이 3분 20초 정도.",
+        "002b": "순수 연주곡, 보컬 없음. 꿈과 희망을 담은 잔잔하고 귀여운 창작 영상용 BGM. 따뜻하고 맑은 콘서트 그랜드 피아노를 중심으로, 귀여운 첼레스타·뮤직박스·글로켄슈필의 반짝이는 장식, 부드러운 피치카토 현악, 공기처럼 부드러운 플루트와 클라리넷, 섬세한 콘서트 하프 아르페지오, 실키한 현악 패드가 어우러진 고퀄리티 어쿠스틱 챔버 편성. 2악장 '소원 불빛'. 1악장과 같은 조성과 편성·음색. G major, 약 76 BPM, 4/4. 소원을 비는 마음처럼 유려하게 흐르는 피아노 멜로디와 아르페지오, 플루트와 클라리넷의 나긋한 대구, 피치카토 현악의 가벼운 스텝, 글로켄슈필과 첼레스타의 반짝임, 점점 밝아지는 희망과 은은한 감정의 고조, 끝은 자연스럽게 잔향을 남기며 마무리. 맑고 투명한 콘서트 그랜드 피아노가 포근한 아르페지오와 노래하듯 흐르는 귀여운 멜로디를 이끌고, 첼레스타와 뮤직박스, 글로켄슈필이 아기자기하게 반짝이며, 부드러운 피치카토의 바이올린·비올라가 통통 튀는 리듬을 더하고, 플루트와 클라리넷이 나긋하게 대구를 주고받고, 섬세한 콘서트 하프 아르페지오와 실키한 현악 패드가 따뜻하게 배경을 채운다. 넓고 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻하고 포근한 어쿠스틱 울림. 말소리·내레이션·영상 아래에 은은하게 깔리도록 강한 타격이나 날카로운 고음 없이 부드럽고 잔잔하며, 중간에 갑자기 크게 튀지 않는 고른 다이내믹. 탁하거나 먹먹하거나 날카롭지 않은 맑고 포근한 소리. 꿈과 희망이 담긴 산뜻하고 사랑스러운 분위기. 길이 3분 20초 정도.",
+        "002c": "순수 연주곡, 보컬 없음. 꿈과 희망을 담은 잔잔하고 귀여운 창작 영상용 BGM. 따뜻하고 맑은 콘서트 그랜드 피아노를 중심으로, 귀여운 첼레스타·뮤직박스·글로켄슈필의 반짝이는 장식, 부드러운 피치카토 현악, 공기처럼 부드러운 플루트와 클라리넷, 섬세한 콘서트 하프 아르페지오, 실키한 현악 패드가 어우러진 고퀄리티 어쿠스틱 챔버 편성. 3악장 '별빛 소원 성취'. 1악장과 같은 조성과 편성·음색. G major, 약 68 BPM, 4/4. 1악장 주제가 부드럽게 되살아나 소원이 반짝이며 이루어지는 듯 따뜻하게 전개되고, 뮤직박스·첼레스타·글로켄슈필의 반짝임, 실키한 현악 패드의 포근한 감싸안음, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 맑고 투명한 콘서트 그랜드 피아노가 포근한 아르페지오와 노래하듯 흐르는 귀여운 멜로디를 이끌고, 첼레스타와 뮤직박스, 글로켄슈필이 아기자기하게 반짝이며, 부드러운 피치카토의 바이올린·비올라가 통통 튀는 리듬을 더하고, 플루트와 클라리넷이 나긋하게 대구를 주고받고, 섬세한 콘서트 하프 아르페지오와 실키한 현악 패드가 따뜻하게 배경을 채운다. 넓고 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻하고 포근한 어쿠스틱 울림. 말소리·내레이션·영상 아래에 은은하게 깔리도록 강한 타격이나 날카로운 고음 없이 부드럽고 잔잔하며, 중간에 갑자기 크게 튀지 않는 고른 다이내믹. 탁하거나 먹먹하거나 날카롭지 않은 맑고 포근한 소리. 꿈과 희망이 담긴 산뜻하고 사랑스러운 분위기. 길이 3분 20초 정도."
+      },
+      "structure": "3 movements, continuous suite: I (gentle opening) → II (gently rising, sparkle middle) → III (return of theme & peaceful finale)",
+      "edition": "dream_hope_bgm_chamber",
+      "ensemble": [
+        "Concert Grand Piano (lead)",
+        "Celesta (sparkling accents)",
+        "Music Box",
+        "Glockenspiel",
+        "Violins / Violas (gentle pizzicato)",
+        "Flutes (airy)",
+        "Clarinets (soft)",
+        "Concert Harp (delicate arpeggios)",
+        "Silky String Pad"
+      ],
+      "generation_note": "2026-12-23 01:28 1차 배치 프롬프트로 3악장 생성 — 002a는 content_blocked(recitation, 미과금) 1회 후 표현을 바꿔 재생성 성공, 002b·002c 첫 시도 성공. 002b는 감쇠 꼬리를 192.5초에서 0.15초 페이드로 정리해 연결부 최저 RMS -34.0 dB 확보"
+    },
+    {
+      "number": "003",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "귀여운 행진",
+      "title_en": "Paper Star Parade",
+      "title_ko": "종이별 행진",
+      "target_bpm": "74~80",
+      "meter": "4/4",
+      "key": "F major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Cute",
+        "Playful",
+        "Hopeful",
+        "Sparkling",
+        "Warm"
+      ],
+      "description": "색색의 종이별이 통통 튀며 행진하는 듯한 귀엽고 사랑스러운 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Paper Star Parade",
+          "movement_ko": "종이별 행진",
+          "bpm": 78,
+          "raw_duration_sec": 198.29,
+          "trimmed_duration_sec": 195.7,
+          "texture": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드"
+        },
+        {
+          "movement": "II. Sparkling Square",
+          "movement_ko": "반짝이는 광장",
+          "bpm": 80,
+          "raw_duration_sec": 199.7,
+          "trimmed_duration_sec": 195.1,
+          "texture": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드"
+        },
+        {
+          "movement": "III. Parade of Stars",
+          "movement_ko": "별들의 퍼레이드",
+          "bpm": 74,
+          "raw_duration_sec": 197.21,
+          "trimmed_duration_sec": 193.7,
+          "texture": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드"
+        }
+      ],
+      "filename": "003-paper-star-parade.mp3",
+      "relative_path": "music-library-dream-hope-bgm-30/tracks/003-paper-star-parade.mp3",
+      "status": "complete",
+      "batch": 1,
+      "duration_sec": 576.5,
+      "duration_display": "9분 37초 (576.5초)",
+      "duration_mmss": "9:36.5",
+      "codec": "mp3",
+      "sample_rate": 48000,
+      "channels": 2,
+      "bit_rate": 192017,
+      "file_size_bytes": 13837292,
+      "loudness_lufs": -15.45,
+      "loudness_range_lu": 6.6,
+      "true_peak_dbtp": -1.68,
+      "hard_clipping_samples": 0,
+      "sha256": "51aa6db24f3516363d9a54363d71b563b44884d2458ba33e5f800e1841adb43e",
+      "generated_at": "2026-12-23",
+      "generator": "music (free CLI, media-generation)",
+      "movement_count": 3,
+      "max_single_generation_sec": 200.0,
+      "assembly": {
+        "method": "3 movements (same key, same warm chamber palette: concert grand piano + celesta/music box/glockenspiel + pizzicato strings + flute/clarinet + concert harp + silky string pad) → trim leading/trailing silence below -45 dB (0.1 s pre-roll, 0.5 s post-roll) → 2× equal-power triangle crossfade of 4.0 s → two-pass loudnorm (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → MP3 48 kHz/192 kbps",
+        "crossfade_sec": 4.0,
+        "crossfade_curve": "triangle (equal-power approximation)",
+        "seam_times_sec": [
+          191.7,
+          382.8
+        ],
+        "seam_min_rms_db": [
+          -36.15,
+          -25.31
+        ],
+        "loudness_note": "영상 BGM용 방송 레벨(-15.2 ±0.8 LUFS)로 마스터링. 말소리·내레이션 아래 은은하게 깔리도록 다이내믹 유지(LRA 6.6~8.1 LU)."
+      },
+      "generation_attempts": {
+        "003a": 1,
+        "003b": 1,
+        "003c": 1
+      },
+      "prompts": {
+        "003a": "순수 연주곡, 보컬 없음. 꿈과 희망을 담은 잔잔하고 귀여운 창작 영상용 BGM. 따뜻하고 맑은 콘서트 그랜드 피아노를 중심으로, 귀여운 첼레스타·뮤직박스·글로켄슈필의 반짝이는 장식, 부드러운 피치카토 현악, 공기처럼 부드러운 플루트와 클라리넷, 섬세한 콘서트 하프 아르페지오, 실키한 현악 패드가 어우러진 고퀄리티 어쿠스틱 챔버 편성. 1악장 '종이별 행진'. 색색의 종이별들이 통통 튀며 행진하는 듯한 귀엽고 발랄한 시작. F major, 약 78 BPM, 4/4. 통통 튀는 피아노 행진 멜로디와 부드러운 왼손 리듬, 피치카토 현악의 경쾌한 스텝, 글로켄슈필과 첼레스타의 반짝이는 장식, 클라리넷의 귀여운 대구, 7th와 9th 텐션의 산뜻한 울림, 차분하고 사랑스러운 전개, 끝은 잔향을 남기며 여리게 마무리. 맑고 투명한 콘서트 그랜드 피아노가 포근한 아르페지오와 노래하듯 흐르는 귀여운 멜로디를 이끌고, 첼레스타와 뮤직박스, 글로켄슈필이 아기자기하게 반짝이며, 부드러운 피치카토의 바이올린·비올라가 통통 튀는 리듬을 더하고, 플루트와 클라리넷이 나긋하게 대구를 주고받고, 섬세한 콘서트 하프 아르페지오와 실키한 현악 패드가 따뜻하게 배경을 채운다. 넓고 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻하고 포근한 어쿠스틱 울림. 말소리·내레이션·영상 아래에 은은하게 깔리도록 강한 타격이나 날카로운 고음 없이 부드럽고 잔잔하며, 중간에 갑자기 크게 튀지 않는 고른 다이내믹. 탁하거나 먹먹하거나 날카롭지 않은 맑고 포근한 소리. 꿈과 희망이 담긴 산뜻하고 사랑스러운 분위기. 길이 3분 20초 정도.",
+        "003b": "순수 연주곡, 보컬 없음. 꿈과 희망을 담은 잔잔하고 귀여운 창작 영상용 BGM. 따뜻하고 맑은 콘서트 그랜드 피아노를 중심으로, 귀여운 첼레스타·뮤직박스·글로켄슈필의 반짝이는 장식, 부드러운 피치카토 현악, 공기처럼 부드러운 플루트와 클라리넷, 섬세한 콘서트 하프 아르페지오, 실키한 현악 패드가 어우러진 고퀄리티 어쿠스틱 챔버 편성. 2악장 '반짝이는 광장'. 1악장과 같은 조성과 편성·음색. F major, 약 80 BPM, 4/4. 반짝이는 광장을 산책하듯 유려하게 흐르는 피아노 아르페지오와 노래하는 멜로디, 플루트와 클라리넷의 나긋한 대구, 피치카토 현악의 가벼운 리듬, 글로켄슈필·뮤직박스·하프 아르페지오의 반짝임, 점점 밝아지는 희망과 은은한 감정의 고조, 끝은 자연스럽게 잔향을 남기며 마무리. 맑고 투명한 콘서트 그랜드 피아노가 포근한 아르페지오와 노래하듯 흐르는 귀여운 멜로디를 이끌고, 첼레스타와 뮤직박스, 글로켄슈필이 아기자기하게 반짝이며, 부드러운 피치카토의 바이올린·비올라가 통통 튀는 리듬을 더하고, 플루트와 클라리넷이 나긋하게 대구를 주고받고, 섬세한 콘서트 하프 아르페지오와 실키한 현악 패드가 따뜻하게 배경을 채운다. 넓고 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻하고 포근한 어쿠스틱 울림. 말소리·내레이션·영상 아래에 은은하게 깔리도록 강한 타격이나 날카로운 고음 없이 부드럽고 잔잔하며, 중간에 갑자기 크게 튀지 않는 고른 다이내믹. 탁하거나 먹먹하거나 날카롭지 않은 맑고 포근한 소리. 꿈과 희망이 담긴 산뜻하고 사랑스러운 분위기. 길이 3분 20초 정도.",
+        "003c": "순수 연주곡, 보컬 없음. 꿈과 희망을 담은 잔잔하고 귀여운 창작 영상용 BGM. 따뜻하고 맑은 콘서트 그랜드 피아노를 중심으로, 귀여운 첼레스타·뮤직박스·글로켄슈필의 반짝이는 장식, 부드러운 피치카토 현악, 공기처럼 부드러운 플루트와 클라리넷, 섬세한 콘서트 하프 아르페지오, 실키한 현악 패드가 어우러진 고퀄리티 어쿠스틱 챔버 편성. 3악장 '별들의 퍼레이드'. 1악장과 같은 조성과 편성·음색. F major, 약 74 BPM, 4/4. 1악장 주제가 부드럽게 되살아나 종이별들의 퍼레이드처럼 사랑스럽게 전개되고, 글로켄슈필·첼레스타·뮤직박스가 반짝이며, 실키한 현악 패드의 따뜻한 감싸안음, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 맑고 투명한 콘서트 그랜드 피아노가 포근한 아르페지오와 노래하듯 흐르는 귀여운 멜로디를 이끌고, 첼레스타와 뮤직박스, 글로켄슈필이 아기자기하게 반짝이며, 부드러운 피치카토의 바이올린·비올라가 통통 튀는 리듬을 더하고, 플루트와 클라리넷이 나긋하게 대구를 주고받고, 섬세한 콘서트 하프 아르페지오와 실키한 현악 패드가 따뜻하게 배경을 채운다. 넓고 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻하고 포근한 어쿠스틱 울림. 말소리·내레이션·영상 아래에 은은하게 깔리도록 강한 타격이나 날카로운 고음 없이 부드럽고 잔잔하며, 중간에 갑자기 크게 튀지 않는 고른 다이내믹. 탁하거나 먹먹하거나 날카롭지 않은 맑고 포근한 소리. 꿈과 희망이 담긴 산뜻하고 사랑스러운 분위기. 길이 3분 20초 정도."
+      },
+      "structure": "3 movements, continuous suite: I (gentle opening) → II (gently rising, sparkle middle) → III (return of theme & peaceful finale)",
+      "edition": "dream_hope_bgm_chamber",
+      "ensemble": [
+        "Concert Grand Piano (lead)",
+        "Celesta (sparkling accents)",
+        "Music Box",
+        "Glockenspiel",
+        "Violins / Violas (gentle pizzicato)",
+        "Flutes (airy)",
+        "Clarinets (soft)",
+        "Concert Harp (delicate arpeggios)",
+        "Silky String Pad"
+      ],
+      "generation_note": "2026-12-23 01:28 1차 배치 프롬프트로 3악장(1악장·2악장·3악장) 모두 1회씩 첫 시도 성공"
+    },
+    {
+      "number": "004",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "발랄한 산들바람",
+      "title_en": "Bubblegum Breeze",
+      "title_ko": "버블검 산들바람",
+      "target_bpm": "72~80",
+      "meter": "4/4",
+      "key": "D major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Playful",
+        "Airy",
+        "Cute",
+        "Fresh",
+        "Bright"
+      ],
+      "description": "버블검처럼 통통 튀는 산들바람이 얼굴을 스치는 발랄하고 산뜻한 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Bubble Gum Breeze",
+          "movement_ko": "버블검 산들바람",
+          "bpm": 76
+        },
+        {
+          "movement": "II. Pinwheel Pinwheel",
+          "movement_ko": "바람개비",
+          "bpm": 80
+        },
+        {
+          "movement": "III. Sunny Sketchbook",
+          "movement_ko": "햇살 스케치북",
+          "bpm": 72
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "005",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "달빛 오르골",
+      "title_en": "Moonlight Music Box",
+      "title_ko": "달빛 오르골",
+      "target_bpm": "64~70",
+      "meter": "4/4",
+      "key": "Eb major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Moonlit",
+        "Gentle",
+        "Cute",
+        "Dreamy",
+        "Cozy"
+      ],
+      "description": "달빛 아래 오르골이 자장가처럼 잔잔히 돌아가는 포근한 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Winding the Moon",
+          "movement_ko": "달빛 태엽",
+          "bpm": 66
+        },
+        {
+          "movement": "II. Music Box Waltz",
+          "movement_ko": "오르골 왈츠",
+          "bpm": 70
+        },
+        {
+          "movement": "III. Sleepy Moon",
+          "movement_ko": "졸린 달",
+          "bpm": 64
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "006",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "포근한 몽상",
+      "title_en": "Dandelion Daydream",
+      "title_ko": "민들레 백일몽",
+      "target_bpm": "66~74",
+      "meter": "4/4",
+      "key": "A major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Dreamy",
+        "Airy",
+        "Gentle",
+        "Hopeful",
+        "Warm"
+      ],
+      "description": "민들레 홀씨가 바람에 날아가듯 유려하게 이어지는 포근한 백일몽 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Dandelion Fluff",
+          "movement_ko": "민들레 홀씨",
+          "bpm": 70
+        },
+        {
+          "movement": "II. Windy Wish",
+          "movement_ko": "바람의 소원",
+          "bpm": 74
+        },
+        {
+          "movement": "III. Soft Landing",
+          "movement_ko": "포근한 착지",
+          "bpm": 66
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "007",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "별빛 자장가",
+      "title_en": "Little Comet Lullaby",
+      "title_ko": "꼬마 혜성 자장가",
+      "target_bpm": "62~68",
+      "meter": "4/4",
+      "key": "Bb major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Starry",
+        "Lullaby",
+        "Cute",
+        "Gentle",
+        "Cozy"
+      ],
+      "description": "꼬마 혜성이 별자리를 그리며 잠드는 듯한 별빛 자장가 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Comet Cradle",
+          "movement_ko": "혜성 요람",
+          "bpm": 64
+        },
+        {
+          "movement": "II. Star Trail",
+          "movement_ko": "별자리 길",
+          "bpm": 68
+        },
+        {
+          "movement": "III. Goodnight Universe",
+          "movement_ko": "잘 자요 우주",
+          "bpm": 62
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "008",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "잠자리 은하",
+      "title_en": "Pajama Pocket Galaxy",
+      "title_ko": "파자마 주머니 은하",
+      "target_bpm": "66~72",
+      "meter": "4/4",
+      "key": "C major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Dreamy",
+        "Playful",
+        "Cozy",
+        "Cute",
+        "Starry"
+      ],
+      "description": "파자마 주머니 속 작은 은하를 산책하는 듯 신비롭고 귀여운 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Pocket Stars",
+          "movement_ko": "주머니 별들",
+          "bpm": 68
+        },
+        {
+          "movement": "II. Milky Way Pajamas",
+          "movement_ko": "은하수 파자마",
+          "bpm": 72
+        },
+        {
+          "movement": "III. Tucked In Cosmos",
+          "movement_ko": "포근한 우주",
+          "bpm": 66
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "009",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "톡톡 튀는 귀여움",
+      "title_en": "Soda Pop Sprinkles",
+      "title_ko": "소다 팝 스프링클",
+      "target_bpm": "76~84",
+      "meter": "4/4",
+      "key": "G major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Cute",
+        "Playful",
+        "Sparkling",
+        "Fresh",
+        "Bright"
+      ],
+      "description": "소다에 스프링클이 톡톡 터지듯 산뜻하고 귀여운 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Fizz Fizz",
+          "movement_ko": "톡톡 거품",
+          "bpm": 80
+        },
+        {
+          "movement": "II. Sprinkles Sprinkle",
+          "movement_ko": "스프링클",
+          "bpm": 84
+        },
+        {
+          "movement": "III. Sweet Soda Sweet",
+          "movement_ko": "달콤한 소다",
+          "bpm": 76
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "010",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "솜사탕 왈츠",
+      "title_en": "Cotton Candy Carousel",
+      "title_ko": "솜사탕 회전목마",
+      "target_bpm": "74~82",
+      "meter": "3/4",
+      "key": "F major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Cute",
+        "Waltz",
+        "Dreamy",
+        "Sweet",
+        "Warm"
+      ],
+      "description": "솜사탕빛 회전목마가 천천히 돌아가는 사랑스러운 3/4 왈츠 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Carousel Morning",
+          "movement_ko": "회전목마 아침",
+          "bpm": 78
+        },
+        {
+          "movement": "II. Cotton Candy Ride",
+          "movement_ko": "솜사탕 놀이기구",
+          "bpm": 82
+        },
+        {
+          "movement": "III. Round and Round",
+          "movement_ko": "빙글빙글",
+          "bpm": 74
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "011",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "나른한 햇살",
+      "title_en": "Sleepy Sunbeam",
+      "title_ko": "졸린 햇살",
+      "target_bpm": "60~66",
+      "meter": "4/4",
+      "key": "D major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Cozy",
+        "Gentle",
+        "Sleepy",
+        "Warm",
+        "Dreamy"
+      ],
+      "description": "창가에 내려앉은 졸린 햇살처럼 나른하고 포근한 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Sunbeam Yawn",
+          "movement_ko": "햇살 하품",
+          "bpm": 62
+        },
+        {
+          "movement": "II. Window Nap",
+          "movement_ko": "창가 낮잠",
+          "bpm": 66
+        },
+        {
+          "movement": "III. Golden Doze",
+          "movement_ko": "황금빛 졸음",
+          "bpm": 60
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "012",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "찻잔의 반짝임",
+      "title_en": "Teacup Twinkle",
+      "title_ko": "찻잔 반짝",
+      "target_bpm": "68~76",
+      "meter": "4/4",
+      "key": "A major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Cute",
+        "Gentle",
+        "Sparkling",
+        "Cozy",
+        "Sweet"
+      ],
+      "description": "찻잔 위에 비친 작은 빛망울이 반짝이는 귀여운 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Teacup Bubbles",
+          "movement_ko": "찻잔 방울",
+          "bpm": 72
+        },
+        {
+          "movement": "II. Spoon Twist",
+          "movement_ko": "스푼 돌리기",
+          "bpm": 76
+        },
+        {
+          "movement": "III. Tea Time Twinkle",
+          "movement_ko": "티타임 반짝",
+          "bpm": 68
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "013",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "반딧불 소풍",
+      "title_en": "Firefly Picnic",
+      "title_ko": "반딧불 소풍",
+      "target_bpm": "70~78",
+      "meter": "4/4",
+      "key": "E major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Gentle",
+        "Cute",
+        "Warm",
+        "Evening",
+        "Hopeful"
+      ],
+      "description": "반딧불이 불빛을 켜며 저녁 소풍을 나서는 잔잔하고 귀여운 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Firefly Basket",
+          "movement_ko": "반딧불 바구니",
+          "bpm": 74
+        },
+        {
+          "movement": "II. Lantern Meadow",
+          "movement_ko": "등불 들판",
+          "bpm": 78
+        },
+        {
+          "movement": "III. Glow Home",
+          "movement_ko": "빛나는 귀가",
+          "bpm": 70
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "014",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "폭신폭신 들판",
+      "title_en": "Marshmallow Meadow",
+      "title_ko": "마시멜로 들판",
+      "target_bpm": "66~72",
+      "meter": "4/4",
+      "key": "Bb major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Cozy",
+        "Soft",
+        "Cute",
+        "Warm",
+        "Dreamy"
+      ],
+      "description": "마시멜로처럼 폭신한 들판을 뒹굴듯 부드럽고 포근한 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Marshmallow Field",
+          "movement_ko": "마시멜로 들판",
+          "bpm": 68
+        },
+        {
+          "movement": "II. Cloud Puff Footsteps",
+          "movement_ko": "폭신 발걸음",
+          "bpm": 72
+        },
+        {
+          "movement": "III. Soft Grass Waltz",
+          "movement_ko": "연초록 왈츠",
+          "bpm": 66
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "015",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "비 오는 창가",
+      "title_en": "Rainy Window Daydream",
+      "title_ko": "비 오는 창가의 몽상",
+      "target_bpm": "64~70",
+      "meter": "4/4",
+      "key": "Eb major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Gentle",
+        "Dreamy",
+        "Reflective",
+        "Cozy",
+        "Hopeful"
+      ],
+      "description": "비 오는 창가에 기대어 멍하니 꿈꾸는 듯 잔잔한 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Raindrop Knock",
+          "movement_ko": "빗방울 노크",
+          "bpm": 66
+        },
+        {
+          "movement": "II. Foggy Glass",
+          "movement_ko": "뿌연 유리창",
+          "bpm": 70
+        },
+        {
+          "movement": "III. Rainbow Promise",
+          "movement_ko": "무지개 약속",
+          "bpm": 64
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "016",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "귀여운 깡충",
+      "title_en": "Bunny Slipper Hop",
+      "title_ko": "토끼 슬리퍼 깡충",
+      "target_bpm": "78~86",
+      "meter": "4/4",
+      "key": "C major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Cute",
+        "Playful",
+        "Hopping",
+        "Bright",
+        "Fun"
+      ],
+      "description": "토끼 슬리퍼를 신고 깡충깡충 뛰노는 귀엽고 경쾌한 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Bunny Hop",
+          "movement_ko": "토끼 깡충",
+          "bpm": 82
+        },
+        {
+          "movement": "II. Carrot Garden Groove",
+          "movement_ko": "당근밭 그루브",
+          "bpm": 86
+        },
+        {
+          "movement": "III. Happy Hoppers",
+          "movement_ko": "행복한 깡충",
+          "bpm": 78
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "017",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "하늘을 나는 연",
+      "title_en": "Kite String Melody",
+      "title_ko": "연줄 멜로디",
+      "target_bpm": "68~76",
+      "meter": "4/4",
+      "key": "G major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Hopeful",
+        "Airy",
+        "Gentle",
+        "Dreamy",
+        "Bright"
+      ],
+      "description": "바람을 타고 연이 오르듯 유려하게 흐르는 희망 가득한 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Kite String",
+          "movement_ko": "연줄",
+          "bpm": 72
+        },
+        {
+          "movement": "II. Windy Updraft",
+          "movement_ko": "바람 타기",
+          "bpm": 76
+        },
+        {
+          "movement": "III. Highest Sky",
+          "movement_ko": "가장 높은 하늘",
+          "bpm": 68
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "018",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "달콤한 햇살",
+      "title_en": "Jam Jar Sunshine",
+      "title_ko": "잼 단지 햇살",
+      "target_bpm": "66~74",
+      "meter": "4/4",
+      "key": "F major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Sweet",
+        "Bright",
+        "Cute",
+        "Warm",
+        "Fresh"
+      ],
+      "description": "유리 잼 단지에 담아 둔 햇살처럼 달콤하고 산뜻한 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Jam Jar Morning",
+          "movement_ko": "잼 단지 아침",
+          "bpm": 70
+        },
+        {
+          "movement": "II. Strawberry Glow",
+          "movement_ko": "딸기빛",
+          "bpm": 74
+        },
+        {
+          "movement": "III. Sweet Sunshine",
+          "movement_ko": "달콤한 햇살",
+          "bpm": 66
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "019",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "포근한 요새",
+      "title_en": "Starry Blanket Fort",
+      "title_ko": "별빛 이불 요새",
+      "target_bpm": "64~72",
+      "meter": "4/4",
+      "key": "D major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Cozy",
+        "Starry",
+        "Gentle",
+        "Cute",
+        "Warm"
+      ],
+      "description": "이불로 만든 요새 안에서 별빛을 보며 속삭이는 포근한 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Blanket Fort",
+          "movement_ko": "이불 요새",
+          "bpm": 68
+        },
+        {
+          "movement": "II. Pillow Castle",
+          "movement_ko": "베개 성",
+          "bpm": 72
+        },
+        {
+          "movement": "III. Starry Ceiling",
+          "movement_ko": "별빛 천장",
+          "bpm": 64
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "020",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "상큼한 왈츠",
+      "title_en": "Lemon Drop Waltz",
+      "title_ko": "레몬 드롭 왈츠",
+      "target_bpm": "72~80",
+      "meter": "3/4",
+      "key": "A major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Cute",
+        "Waltz",
+        "Fresh",
+        "Sweet",
+        "Playful"
+      ],
+      "description": "레몬 사탕처럼 상큼하고 사랑스러운 3/4 왈츠 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Lemon Twinkle",
+          "movement_ko": "레몬 반짝",
+          "bpm": 76
+        },
+        {
+          "movement": "II. Sour Sweet Step",
+          "movement_ko": "새콤달콤 스텝",
+          "bpm": 80
+        },
+        {
+          "movement": "III. Candy Waltz",
+          "movement_ko": "캔디 왈츠",
+          "bpm": 72
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "021",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "숲속 자장가",
+      "title_en": "Whispering Pines Lullaby",
+      "title_ko": "속삭이는 소나무 자장가",
+      "target_bpm": "62~68",
+      "meter": "4/4",
+      "key": "E major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Gentle",
+        "Lullaby",
+        "Forest",
+        "Cozy",
+        "Warm"
+      ],
+      "description": "소나무가 바람에 속삭이는 소리를 담은 숲속 자장가 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Pine Whisper",
+          "movement_ko": "소나무 속삭임",
+          "bpm": 64
+        },
+        {
+          "movement": "II. Forest Breath",
+          "movement_ko": "숲의 숨결",
+          "bpm": 68
+        },
+        {
+          "movement": "III. Moonlit Needles",
+          "movement_ko": "달빛 솔잎",
+          "bpm": 62
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "022",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "째깍째깍 꿈",
+      "title_en": "Pocket Watch Dreamer",
+      "title_ko": "회중시계 몽상가",
+      "target_bpm": "70~78",
+      "meter": "4/4",
+      "key": "Bb major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Cute",
+        "Playful",
+        "Clockwork",
+        "Dreamy",
+        "Warm"
+      ],
+      "description": "회중시계가 째깍거리며 이상한 나라의 꿈을 꾸는 귀여운 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Ticking Daydream",
+          "movement_ko": "째깍 백일몽",
+          "bpm": 74
+        },
+        {
+          "movement": "II. Clockwork Clouds",
+          "movement_ko": "시계태엽 구름",
+          "bpm": 78
+        },
+        {
+          "movement": "III. Dream Chime",
+          "movement_ko": "꿈의 종소리",
+          "bpm": 70
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "023",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "구름 항해",
+      "title_en": "Sailboat on a Cloud",
+      "title_ko": "구름 위 세일보트",
+      "target_bpm": "68~76",
+      "meter": "4/4",
+      "key": "Eb major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Hopeful",
+        "Airy",
+        "Dreamy",
+        "Gentle",
+        "Adventure"
+      ],
+      "description": "구름 바다를 항해하는 종이배 세일보트의 희망찬 항해 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Cloud Harbor",
+          "movement_ko": "구름 항구",
+          "bpm": 72
+        },
+        {
+          "movement": "II. Sail the Sky",
+          "movement_ko": "하늘 항해",
+          "bpm": 76
+        },
+        {
+          "movement": "III. Homeward Breeze",
+          "movement_ko": "귀갓길 바람",
+          "bpm": 68
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "024",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "하늘 소풍",
+      "title_en": "Picnic in the Sky",
+      "title_ko": "하늘 소풍",
+      "target_bpm": "74~82",
+      "meter": "4/4",
+      "key": "C major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Playful",
+        "Bright",
+        "Hopeful",
+        "Cute",
+        "Fresh"
+      ],
+      "description": "하늘에 돗자리를 편 듯 산뜻하고 신나는 하늘 소풍 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Picnic Invite",
+          "movement_ko": "소풍 초대",
+          "bpm": 78
+        },
+        {
+          "movement": "II. Cloud Sandwich",
+          "movement_ko": "구름 샌드위치",
+          "bpm": 82
+        },
+        {
+          "movement": "III. Sky Blanket Picnic",
+          "movement_ko": "하늘 소풍",
+          "bpm": 74
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "025",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "정원의 잠자리",
+      "title_en": "Goodnight Little Garden",
+      "title_ko": "잘 자요 작은 정원",
+      "target_bpm": "60~66",
+      "meter": "4/4",
+      "key": "G major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Gentle",
+        "Lullaby",
+        "Cozy",
+        "Cute",
+        "Warm"
+      ],
+      "description": "작은 정원의 꽃들이 하나둘 잠드는 포근한 자장가 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Garden Yawn",
+          "movement_ko": "정원 하품",
+          "bpm": 62
+        },
+        {
+          "movement": "II. Sleeping Petals",
+          "movement_ko": "잠든 꽃잎",
+          "bpm": 66
+        },
+        {
+          "movement": "III. Goodnight Dew",
+          "movement_ko": "잘 자요 이슬",
+          "bpm": 60
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "026",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "깜찍한 미소",
+      "title_en": "Button Button Smile",
+      "title_ko": "단추 단추 미소",
+      "target_bpm": "72~80",
+      "meter": "4/4",
+      "key": "F major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Cute",
+        "Playful",
+        "Bright",
+        "Sweet",
+        "Warm"
+      ],
+      "description": "동그란 단추처럼 깜찍한 미소가 피어나는 귀여운 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Button Nose",
+          "movement_ko": "단추 코",
+          "bpm": 76
+        },
+        {
+          "movement": "II. Sew a Smile",
+          "movement_ko": "미소 꿰매기",
+          "bpm": 80
+        },
+        {
+          "movement": "III. Giggling Buttons",
+          "movement_ko": "까르르 단추",
+          "bpm": 72
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "027",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "달콤한 아침",
+      "title_en": "Honey Toast Morning",
+      "title_ko": "꿀 토스트 아침",
+      "target_bpm": "66~74",
+      "meter": "4/4",
+      "key": "D major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Sweet",
+        "Cozy",
+        "Warm",
+        "Morning",
+        "Cute"
+      ],
+      "description": "따뜻한 꿀 토스트 한 조각처럼 달콤하고 포근한 아침 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Golden Toast",
+          "movement_ko": "황금빛 토스트",
+          "bpm": 70
+        },
+        {
+          "movement": "II. Honey Drizzle",
+          "movement_ko": "꿀 한 줄",
+          "bpm": 74
+        },
+        {
+          "movement": "III. Morning Table",
+          "movement_ko": "아침 식탁",
+          "bpm": 66
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "028",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "물 위의 소원",
+      "title_en": "Paper Boat Wishes",
+      "title_ko": "종이배 소원",
+      "target_bpm": "64~72",
+      "meter": "4/4",
+      "key": "A major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Gentle",
+        "Wishful",
+        "Dreamy",
+        "Hopeful",
+        "Cozy"
+      ],
+      "description": "시냇물에 종이배를 띄우며 소원을 담는 잔잔한 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Fold the Wish",
+          "movement_ko": "소원 접기",
+          "bpm": 68
+        },
+        {
+          "movement": "II. Stream of Stars",
+          "movement_ko": "별빛 시냇물",
+          "bpm": 72
+        },
+        {
+          "movement": "III. Sail Away",
+          "movement_ko": "소원 띄우기",
+          "bpm": 64
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "029",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "별빛 세레나데",
+      "title_en": "Sleepy Star Serenade",
+      "title_ko": "졸린 별 세레나데",
+      "target_bpm": "64~70",
+      "meter": "4/4",
+      "key": "E major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Starry",
+        "Lullaby",
+        "Gentle",
+        "Dreamy",
+        "Warm"
+      ],
+      "description": "하늘의 별들이 하나둘 눈을 감는 듯 잔잔한 별빛 세레나데 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Star Stretch",
+          "movement_ko": "별의 기지개",
+          "bpm": 66
+        },
+        {
+          "movement": "II. Twinkle Nocturne",
+          "movement_ko": "반짝 녹턴",
+          "bpm": 70
+        },
+        {
+          "movement": "III. Last Star",
+          "movement_ko": "별 하나",
+          "bpm": 64
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    },
+    {
+      "number": "030",
+      "category": "dream-hope-bgm",
+      "category_ko": "꿈과 희망 영상용 BGM",
+      "sub_mood": "꿈과 희망 피날레",
+      "title_en": "Dream & Hope Finale",
+      "title_ko": "꿈과 희망 피날레",
+      "target_bpm": "70~78",
+      "meter": "4/4",
+      "key": "C major",
+      "instrumentation": "Concert Grand Piano + Celesta / Music Box / Glockenspiel + Pizzicato Strings + Flute & Clarinet + Concert Harp + Silky String Pad",
+      "instrumentation_ko": "콘서트 그랜드 피아노 + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 + 실키한 현악 패드",
+      "target_duration": "9:30~10:00 (약 10분대, 3악장 모음곡)",
+      "mood": [
+        "Hopeful",
+        "Cute",
+        "Warm",
+        "Dreamy",
+        "Finale"
+      ],
+      "description": "이 앨범을 꿈과 희망의 합창으로 마무리하는 따뜻한 피날레 3악장 모음곡.",
+      "movements": [
+        {
+          "movement": "I. Dreamer's Overture",
+          "movement_ko": "몽상가의 서곡",
+          "bpm": 74
+        },
+        {
+          "movement": "II. Hope in Bloom",
+          "movement_ko": "희망 피어나다",
+          "bpm": 78
+        },
+        {
+          "movement": "III. Big Warm Finale",
+          "movement_ko": "따뜻한 피날레",
+          "bpm": 70
+        }
+      ],
+      "filename": null,
+      "relative_path": null,
+      "status": "planned",
+      "batch": 2,
+      "duration_sec": null,
+      "loudness_lufs": null,
+      "true_peak_dbtp": null,
+      "sha256": null,
+      "movement_count": 3
+    }
+  ]
+}
