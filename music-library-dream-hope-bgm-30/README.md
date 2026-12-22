@@ -13,15 +13,15 @@
 - 장르: Instrumental BGM / Acoustic Chamber Pop / New Age Piano · 서브장르: Video BGM, Cute BGM, Dreamy, Lullaby, Neo-Classical Chamber
 - 모든 곡은 무료 **`music` CLI**(media-generation)로 생성했습니다 — 유료 결제·추가 크레딧 없음.
 
-## 앨범 현황 (2026-12-23, **1차 배치 001~003 완성 — 3/30곡**)
+## 앨범 현황 (2026-12-23, **7/30곡 완성 — 1차 001~003 · 2차 004~007**)
 
 | 항목 | 내용 |
 |:---:|---|
 | 앨범명 | Dream & Hope BGM 30 — Cute Dreamy Video BGM |
 | 총 트랙 | 30곡 (전곡 약 9~10분대 3악장 모음곡, 영상 제작용 BGM) |
-| 완성 트랙 | **3곡 (3/30)** — 1차 배치 001~003 |
-| 예정 트랙 | **27곡** (004~030) |
-| 완성 트랙 재생 시간 | 28분 58초 (1738.3초) |
+| 완성 트랙 | **7곡 (7/30)** — 1차 001~003 · 2차 004~007 |
+| 예정 트랙 | **23곡** (008~030) |
+| 완성 트랙 재생 시간 | 67분 32초 (4051.8초) |
 | 완성 시 전체 예상 재생 시간 | 약 290분 (30곡 × 약 9분 40초) |
 | 보컬 | 없음 (전곡 연주곡) |
 | Explicit | No |
@@ -40,7 +40,7 @@
 
 | 분류 | 설명 | 곡 수 | 완성 | 트랙 번호 | 길이 | 템포 |
 |:---:|---|---:|:---:|---|---|---|
-| **Dream & Hope Video BGM** (꿈과 희망 영상용 BGM) | 꿈과 희망을 담은 잔잔하고 귀여운 영상 제작용 BGM. 콘서트 그랜드 피아노(리드) + 첼레스타·뮤직박스·글로켄슈필의 귀여운 반짝임 + 부드러운 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 아르페지오 + 실키한 현악 패드. 넓은 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻한 어쿠스틱 울림. 말소리·내레이션 아래 은은하게 깔리도록 강한 타격·날카로운 고음 없이 고른 다이내믹(방송 레벨 -15.2 ±0.8 LUFS). 1회 생성 상한(약 5분) 때문에 같은 조성·같은 편성의 3악장을 만들어 4초 크로스페이드로 유기적으로 연결. | 30곡 | 3곡 (001~003) | 001~030 | 9:30~10:00 | 60~86 BPM |
+| **Dream & Hope Video BGM** (꿈과 희망 영상용 BGM) | 꿈과 희망을 담은 잔잔하고 귀여운 영상 제작용 BGM. 콘서트 그랜드 피아노(리드) + 첼레스타·뮤직박스·글로켄슈필의 귀여운 반짝임 + 부드러운 피치카토 현악 + 플루트·클라리넷 + 콘서트 하프 아르페지오 + 실키한 현악 패드. 넓은 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻한 어쿠스틱 울림. 말소리·내레이션 아래 은은하게 깔리도록 강한 타격·날카로운 고음 없이 고른 다이내믹(방송 레벨 -15.2 ±0.8 LUFS). 1회 생성 상한(약 5분) 때문에 같은 조성·같은 편성의 3악장을 만들어 4초 크로스페이드로 유기적으로 연결. | 30곡 | 7곡 (001~007) | 001~030 | 9:30~10:00 | 60~86 BPM |
 
 ### 하위 무드 (30곡)
 
@@ -57,18 +57,22 @@
 | 정원의 잠자리 · 깜찍한 미소 · 달콤한 아침 | 025, 026, 027 |
 | 물 위의 소원 · 별빛 세레나데 · 꿈과 희망 피날레 | 028, 029, 030 |
 
-## 완성 트랙 (3곡) — 실측 (1차 배치 001~003)
+## 완성 트랙 (7곡) — 실측 (1차 001~003 · 2차 004~007)
 
 | 트랙 | 제목 (EN) | 한국어 제목 | 하위 무드 | Key · 템포 | 길이 | 용량 | Loudness | True Peak | LRA | 파일 |
 |:---:|---|---|---|---|---:|---:|---:|---:|---:|---|
 | 001 | Cloud Pillow Morning | 구름 베개 아침 | 포근한 아침 | C major · 68/74/66 BPM · 4/4 | 9분 44초 (584.5초) (9:44.5) | 13.38 MB | -15.43 LUFS | -1.54 dBTP | 8.1 LU | [![Cloud Pillow Morning](tracks/001-cloud-pillow-morning.mp3)](tracks/001-cloud-pillow-morning.mp3) |
 | 002 | Tiny Lantern Wishes | 작은 등불 소원 | 반짝이는 소원 | G major · 72/76/68 BPM · 4/4 | 9분 37초 (577.2초) (9:37.2) | 13.21 MB | -15.47 LUFS | -1.65 dBTP | 7.5 LU | [![Tiny Lantern Wishes](tracks/002-tiny-lantern-wishes.mp3)](tracks/002-tiny-lantern-wishes.mp3) |
 | 003 | Paper Star Parade | 종이별 행진 | 귀여운 행진 | F major · 78/80/74 BPM · 4/4 | 9분 36초 (576.5초) (9:36.5) | 13.20 MB | -15.45 LUFS | -1.68 dBTP | 6.6 LU | [![Paper Star Parade](tracks/003-paper-star-parade.mp3)](tracks/003-paper-star-parade.mp3) |
+| 004 | Bubblegum Breeze | 버블검 산들바람 | 발랄한 산들바람 | D major · 76/80/72 BPM · 4/4 | 9분 36초 (575.7초) (9:35.7) | 13.18 MB | -15.46 LUFS | -1.56 dBTP | 8.2 LU | [![Bubblegum Breeze](tracks/004-bubblegum-breeze.mp3)](tracks/004-bubblegum-breeze.mp3) |
+| 005 | Moonlight Music Box | 달빛 오르골 | 달빛 오르골 | Eb major · 66/70/64 BPM · 4/4 | 9분 41초 (581.0초) (9:41.0) | 13.30 MB | -15.47 LUFS | -1.63 dBTP | 9.8 LU | [![Moonlight Music Box](tracks/005-moonlight-music-box.mp3)](tracks/005-moonlight-music-box.mp3) |
+| 006 | Dandelion Daydream | 민들레 백일몽 | 포근한 몽상 | A major · 70/74/66 BPM · 4/4 | 9분 40초 (580.0초) (9:40.0) | 13.28 MB | -15.48 LUFS | -1.61 dBTP | 7.8 LU | [![Dandelion Daydream](tracks/006-dandelion-daydream.mp3)](tracks/006-dandelion-daydream.mp3) |
+| 007 | Little Comet Lullaby | 꼬마 혜성 자장가 | 별빛 자장가 | Bb major · 64/68/62 BPM · 4/4 | 9분 37초 (576.9초) (9:36.9) | 13.20 MB | -15.45 LUFS | -1.55 dBTP | 8.9 LU | [![Little Comet Lullaby](tracks/007-little-comet-lullaby.mp3)](tracks/007-little-comet-lullaby.mp3) |
 
 - 공통 편성: 콘서트 그랜드 피아노(리드) + 첼레스타·뮤직박스·글로켄슈필 + 피치카토 현악(바이올린·비올라) + 플루트·클라리넷 + 콘서트 하프 아르페지오 + 실키한 현악 패드
 - 사운드: 넓고 자연스러운 스테레오 공간감, 또렷한 악기 분리, 따뜻하고 포근한 어쿠스틱 울림. 탁하거나 먹먹하거나 날카롭지 않은 맑고 포근한 소리
 - 감정: 꿈과 희망이 담긴 잔잔하고 산뜻하며 사랑스러운 분위기 — 강한 타격·날카로운 고음 없이 영상·내레이션 아래 은은하게 깔리는 고른 다이내믹
-- 마스터링: 3악장(각 197~199초) 무음 정리(< -45 dB, 0.1초 프리롤·0.5초 포스트롤) → **4.0초 트라이앵글 크로스페이드 2회** → two-pass `loudnorm`(I=-15.2, TP=-1.5, LRA=14) → libmp3lame 192 kbps / 48 kHz / stereo. 실측 **-15.47 ~ -15.43 LUFS**, True Peak **-1.68 ~ -1.54 dBTP**, 하드 클리핑 0, 1초 이상 무음 없음, 연결부 0.5초 RMS 최저 **-36.2 dB**(≥ -40 dB)
+- 마스터링: 3악장(각 192~200초) 무음 정리(< -45 dB, 0.1초 프리롤·0.5초 포스트롤) → **4.0초 트라이앵글 크로스페이드 2회** → two-pass `loudnorm`(I=-15.2, TP=-1.5, LRA=14) → libmp3lame 192 kbps / 48 kHz / stereo. 실측 **-15.48 ~ -15.43 LUFS**, True Peak **-1.68 ~ -1.54 dBTP**, 하드 클리핑 0, 1초 이상 무음 없음, 연결부 0.5초 RMS 최저 **-36.8 dB**(≥ -40 dB)
 
 ### 10분대 3악장 — 악장 구성 및 연결 방식
 
@@ -111,6 +115,54 @@
 - 연결부 QA: 크로스페이드 앞뒤 5초 구간 0.5초 RMS 최저값 -36.15 dB / -25.31 dB — -40 dB 아래로 떨어지는 구간 없음
 - 정규화: 3악장 조립 WAV → two-pass `loudnorm` (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → 실측 **-15.45 LUFS / -1.68 dBTP / LRA 6.6 LU**
 
+#### 004 Bubblegum Breeze (버블검 산들바람) — D major, 76/80/72 BPM, 총 9분 36초 (575.7초) · 9:35.7
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 길이 |
+|:---:|:---:|---:|---:|---:|
+| I. Bubble Gum Breeze | 버블검 산들바람 | 76 BPM | 198.24초 | 195.25초 |
+| II. Pinwheel Pinwheel | 바람개비 | 80 BPM | 197.95초 | 195.75초 |
+| III. Sunny Sketchbook | 햇살 스케치북 | 72 BPM | 200.06초 | 192.70초 |
+
+- 연결: 크로스페이드 4.0초 × 2회 (연결 지점 근사 시각 191.2초, 383.0초) · 최종 길이 575.70초 (9:35.7)
+- 연결부 QA: 크로스페이드 앞뒤 5초 구간 0.5초 RMS 최저값 -36.77 dB / -30.35 dB — -40 dB 아래로 떨어지는 구간 없음
+- 정규화: 3악장 조립 WAV → two-pass `loudnorm` (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → 실측 **-15.46 LUFS / -1.56 dBTP / LRA 8.2 LU**
+
+#### 005 Moonlight Music Box (달빛 오르골) — Eb major, 66/70/64 BPM, 총 9분 41초 (581.0초) · 9:41.0
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 길이 |
+|:---:|:---:|---:|---:|---:|
+| I. Winding the Moon | 달빛 태엽 | 66 BPM | 199.61초 | 196.95초 |
+| II. Music Box Waltz | 오르골 왈츠 | 70 BPM | 199.78초 | 197.15초 |
+| III. Sleepy Moon | 졸린 달 | 64 BPM | 198.12초 | 194.85초 |
+
+- 연결: 크로스페이드 4.0초 × 2회 (연결 지점 근사 시각 192.9초, 386.1초) · 최종 길이 580.95초 (9:41.0)
+- 연결부 QA: 크로스페이드 앞뒤 5초 구간 0.5초 RMS 최저값 -35.36 dB / -31.07 dB — -40 dB 아래로 떨어지는 구간 없음
+- 정규화: 3악장 조립 WAV → two-pass `loudnorm` (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → 실측 **-15.47 LUFS / -1.63 dBTP / LRA 9.8 LU**
+
+#### 006 Dandelion Daydream (민들레 백일몽) — A major, 70/74/66 BPM, 총 9분 40초 (580.0초) · 9:40.0
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 길이 |
+|:---:|:---:|---:|---:|---:|
+| I. Dandelion Fluff | 민들레 홀씨 | 70 BPM | 195.67초 | 192.50초 |
+| II. Windy Wish | 바람의 소원 | 74 BPM | 200.42초 | 197.40초 |
+| III. Soft Landing | 포근한 착지 | 66 BPM | 200.21초 | 198.15초 |
+
+- 연결: 크로스페이드 4.0초 × 2회 (연결 지점 근사 시각 188.5초, 381.9초) · 최종 길이 580.05초 (9:40.0)
+- 연결부 QA: 크로스페이드 앞뒤 5초 구간 0.5초 RMS 최저값 -35.11 dB / -28.28 dB — -40 dB 아래로 떨어지는 구간 없음
+- 정규화: 3악장 조립 WAV → two-pass `loudnorm` (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → 실측 **-15.48 LUFS / -1.61 dBTP / LRA 7.8 LU**
+
+#### 007 Little Comet Lullaby (꼬마 혜성 자장가) — Bb major, 64/68/62 BPM, 총 9분 37초 (576.9초) · 9:36.9
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 길이 |
+|:---:|:---:|---:|---:|---:|
+| I. Comet Cradle | 혜성 요람 | 64 BPM | 199.49초 | 196.35초 |
+| II. Star Trail | 별자리 길 | 68 BPM | 196.85초 | 193.75초 |
+| III. Goodnight Universe | 잘 자요 우주 | 62 BPM | 198.29초 | 194.75초 |
+
+- 연결: 크로스페이드 4.0초 × 2회 (연결 지점 근사 시각 192.3초, 382.1초) · 최종 길이 576.85초 (9:36.9)
+- 연결부 QA: 크로스페이드 앞뒤 5초 구간 0.5초 RMS 최저값 -35.95 dB / -33.10 dB — -40 dB 아래로 떨어지는 구간 없음
+- 정규화: 3악장 조립 WAV → two-pass `loudnorm` (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → 실측 **-15.45 LUFS / -1.55 dBTP / LRA 8.9 LU**
+
 ## 전체 30곡 트랙리스트
 
 | 트랙 | 상태 | 제목 (EN) | 한국어 제목 | 하위 무드 | Key | 템포 | 박자 | 길이 |
@@ -118,10 +170,10 @@
 | 001 | ✅ 완성 | Cloud Pillow Morning | 구름 베개 아침 | 포근한 아침 | C major | 66~74 | 4/4 | 9분 44초 (584.5초) (9:44.5) |
 | 002 | ✅ 완성 | Tiny Lantern Wishes | 작은 등불 소원 | 반짝이는 소원 | G major | 68~76 | 4/4 | 9분 37초 (577.2초) (9:37.2) |
 | 003 | ✅ 완성 | Paper Star Parade | 종이별 행진 | 귀여운 행진 | F major | 74~80 | 4/4 | 9분 36초 (576.5초) (9:36.5) |
-| 004 | 📝 예정 | Bubblegum Breeze | 버블검 산들바람 | 발랄한 산들바람 | D major | 72~80 | 4/4 | 약 9:40 (예정) |
-| 005 | 📝 예정 | Moonlight Music Box | 달빛 오르골 | 달빛 오르골 | Eb major | 64~70 | 4/4 | 약 9:40 (예정) |
-| 006 | 📝 예정 | Dandelion Daydream | 민들레 백일몽 | 포근한 몽상 | A major | 66~74 | 4/4 | 약 9:40 (예정) |
-| 007 | 📝 예정 | Little Comet Lullaby | 꼬마 혜성 자장가 | 별빛 자장가 | Bb major | 62~68 | 4/4 | 약 9:40 (예정) |
+| 004 | ✅ 완성 | Bubblegum Breeze | 버블검 산들바람 | 발랄한 산들바람 | D major | 72~80 | 4/4 | 9분 36초 (575.7초) (9:35.7) |
+| 005 | ✅ 완성 | Moonlight Music Box | 달빛 오르골 | 달빛 오르골 | Eb major | 64~70 | 4/4 | 9분 41초 (581.0초) (9:41.0) |
+| 006 | ✅ 완성 | Dandelion Daydream | 민들레 백일몽 | 포근한 몽상 | A major | 66~74 | 4/4 | 9분 40초 (580.0초) (9:40.0) |
+| 007 | ✅ 완성 | Little Comet Lullaby | 꼬마 혜성 자장가 | 별빛 자장가 | Bb major | 62~68 | 4/4 | 9분 37초 (576.9초) (9:36.9) |
 | 008 | 📝 예정 | Pajama Pocket Galaxy | 파자마 주머니 은하 | 잠자리 은하 | C major | 66~72 | 4/4 | 약 9:40 (예정) |
 | 009 | 📝 예정 | Soda Pop Sprinkles | 소다 팝 스프링클 | 톡톡 튀는 귀여움 | G major | 76~84 | 4/4 | 약 9:40 (예정) |
 | 010 | 📝 예정 | Cotton Candy Carousel | 솜사탕 회전목마 | 솜사탕 왈츠 | F major | 74~82 | 3/4 | 약 9:40 (예정) |
@@ -146,13 +198,17 @@
 | 029 | 📝 예정 | Sleepy Star Serenade | 졸린 별 세레나데 | 별빛 세레나데 | E major | 64~70 | 4/4 | 약 9:40 (예정) |
 | 030 | 📝 예정 | Dream & Hope Finale | 꿈과 희망 피날레 | 꿈과 희망 피날레 | C major | 70~78 | 4/4 | 약 9:40 (예정) |
 
-## 품질 검증 (완성 3곡)
+## 품질 검증 (완성 7곡)
 
 | 트랙 | 샘플레이트 | 채널 | 비트레이트 | Loudness (LUFS) | True Peak (dBTP) | LRA | 하드 클리핑 | 긴 무음(≥1초) | 연결부 최저 RMS | 기준 충족 |
 |:---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|:---:|
 | 001 | 48000 Hz | 2 (Stereo) | 192 kbps | -15.43 | -1.54 | 8.1 LU | 0 | 없음 | -33.98 dB | ✅ |
 | 002 | 48000 Hz | 2 (Stereo) | 192 kbps | -15.47 | -1.65 | 7.5 LU | 0 | 없음 | -33.96 dB | ✅ |
 | 003 | 48000 Hz | 2 (Stereo) | 192 kbps | -15.45 | -1.68 | 6.6 LU | 0 | 없음 | -36.15 dB | ✅ |
+| 004 | 48000 Hz | 2 (Stereo) | 192 kbps | -15.46 | -1.56 | 8.2 LU | 0 | 없음 | -36.77 dB | ✅ |
+| 005 | 48000 Hz | 2 (Stereo) | 192 kbps | -15.47 | -1.63 | 9.8 LU | 0 | 없음 | -35.36 dB | ✅ |
+| 006 | 48000 Hz | 2 (Stereo) | 192 kbps | -15.48 | -1.61 | 7.8 LU | 0 | 없음 | -35.11 dB | ✅ |
+| 007 | 48000 Hz | 2 (Stereo) | 192 kbps | -15.45 | -1.55 | 8.9 LU | 0 | 없음 | -35.95 dB | ✅ |
 
 **검수 기준** (ffprobe / ffmpeg `loudnorm`·`astats`·`silencedetect` 실측)
 
@@ -162,19 +218,24 @@
 - 의도치 않은 1초 이상 무음 구간 없음(`silencedetect=n=-45dB:d=1.0` 결과 없음)
 - 긴 곡 악장 연결부: 크로스페이드 앞뒤 5초 구간의 0.5초 RMS 최저값이 -40 dB 이상 (급락·급등 없음)
 
-### SHA-256 (완성 3곡)
+### SHA-256 (완성 7곡)
 
 | 트랙 | 파일 | SHA-256 |
 |:---:|---|---|
 | 001 | `001-cloud-pillow-morning.mp3` | `9aac8f4535681abf1c3b929acb40f485b1856912f778db5891a5c7c53cdb5a17` |
 | 002 | `002-tiny-lantern-wishes.mp3` | `e130f7f8b0f620e2c86c0430171ebadbd42adbe02c19ba32020e089fc14071fc` |
 | 003 | `003-paper-star-parade.mp3` | `51aa6db24f3516363d9a54363d71b563b44884d2458ba33e5f800e1841adb43e` |
+| 004 | `004-bubblegum-breeze.mp3` | `65180735bd407b8d689cea2ab12eb9d9803a12876bc202d2c64827c89900234b` |
+| 005 | `005-moonlight-music-box.mp3` | `35ef5100172fbeffe1cba30a4497cfc3ae8ec14aa17b01eb4c255984442851ea` |
+| 006 | `006-dandelion-daydream.mp3` | `f448e3bfc3672e420f439de6ebd7d7eb415e0d0dcc65add524c6cb0b703ab476` |
+| 007 | `007-little-comet-lullaby.mp3` | `2e8fd69ee608779b758447c8ad7684d635734aa6d30407183a50e9507f05da03` |
 
 ## 생성 방식 · `music` CLI 정보
 
 - 사용 명령: 무료 `music` CLI (`music "<프롬프트>" --out <경로>.mp3`), `skills/media-generation` 스킬 기준
 - **1회 생성 최대 길이 상한: 약 5분(약 300초)** — 스킬 문서: *"A length named in the prompt is followed, up to about five minutes."*
-- 1차 배치(001~003) 호출: 2026-12-23 01:28 · 9악장 중 8악장 첫 시도 성공(생성 길이 197~200초), `002a`는 `content_blocked`(recitation, 미과금) 1회 → 표현을 바꿔 재생성 성공. 총 호출 10회(성공 9, 차단 1·미과금). **`energy_exhausted` 없음, 유료 결제·추가 크레딧 없음.**
+- 1차 배치(001~003) 호출: 2026-12-23 01:28 · 9악장 중 8악장 첫 시도 성공(생성 길이 197~200초), `002a`는 `content_blocked`(recitation, 미과금) 1회 → 표현을 바꿔 재생성 성공. 총 호출 10회(성공 9, 차단 1·미과금).
+- 2차 배치(004~007) 호출: 2026-12-23 01:44 · 12악장 중 11악장 첫 시도 성공(생성 길이 196~200초), `006c`는 `content_blocked`(recitation, 미과금) 1회 → 표현을 바꿔 재생성 성공. 총 호출 13회(성공 12, 차단 1·미과금). **`energy_exhausted` 없음, 유료 결제·추가 크레딧 없음.**
 - 3악장(각 197~200초) → 앞뒤 무음(< -45 dB) 정리(0.1초 프리롤/0.5초 포스트롤) → **4.0초 트라이앵글 크로스페이드 ×2** → two-pass `loudnorm` (I=-15.2, TP=-1.5, LRA=14) → MP3 48 kHz/192 kbps stereo
 - `002b`는 끝부분 감쇠 꼬리(-42~-49 dB)가 `002c`의 조용한 도입부와 만나 연결부 0.5초 RMS가 -42.5 dB까지 내려가던 것을, `002b` 꼬리를 192.5초에서 0.15초 페이드로 정리해 연결부 최저 RMS -34.0 dB로 통과시켰습니다.
 
@@ -188,27 +249,27 @@ music-library-dream-hope-bgm-30/
     ├── 001-cloud-pillow-morning.mp3
     ├── 002-tiny-lantern-wishes.mp3
     ├── 003-paper-star-parade.mp3
-    └── (004~030: 다음 배치에서 추가 예정)
+    ├── 004-bubblegum-breeze.mp3
+    ├── 005-moonlight-music-box.mp3
+    ├── 006-dandelion-daydream.mp3
+    └── 007-little-comet-lullaby.mp3
+    (다음 배치에서 008~030 추가 예정)
 ```
 
-## 다음 배치 (004~010 예정)
+## 다음 배치 (008~010 예정)
 
-1차 배치로 001~003을 완성했습니다. 남은 27곡(004~030)은 `catalog.json`에 제목·조성·템포·3악장 구성·설명까지 모두 설계되어 있습니다.
+1~2차 배치로 001~007을 완성했습니다. 남은 23곡(008~030)은 `catalog.json`에 제목·조성·템포·3악장 구성·설명까지 모두 설계되어 있습니다.
 
 | 트랙 | 제목 (EN / KO) | Key · 템포 · 박자 | 하위 무드 |
 |:---:|---|---|---|
-| 004 | Bubblegum Breeze / 버블검 산들바람 | D major · 72~80 BPM · 4/4 | 발랄한 산들바람 |
-| 005 | Moonlight Music Box / 달빛 오르골 | Eb major · 64~70 BPM · 4/4 | 달빛 오르골 |
-| 006 | Dandelion Daydream / 민들레 백일몽 | A major · 66~74 BPM · 4/4 | 포근한 몽상 |
-| 007 | Little Comet Lullaby / 꼬마 혜성 자장가 | Bb major · 62~68 BPM · 4/4 | 별빛 자장가 |
 | 008 | Pajama Pocket Galaxy / 파자마 주머니 은하 | C major · 66~72 BPM · 4/4 | 잠자리 은하 |
 | 009 | Soda Pop Sprinkles / 소다 팝 스프링클 | G major · 76~84 BPM · 4/4 | 톡톡 튀는 귀여움 |
 | 010 | Cotton Candy Carousel / 솜사탕 회전목마 | F major · 74~82 BPM · 3/4 | 솜사탕 왈츠 |
 
-- 권장 다음 배치: **004~010 (7곡)** → **011~020 (10곡)** → **021~030 (10곡)** — 각 배치는 같은 방식(3악장 4초 크로스페이드 + two-pass loudnorm -15.2 LUFS)으로 이어서 제작합니다.
+- 권장 다음 배치: **008~010 (3곡)** → **011~020 (10곡)** → **021~030 (10곡)** — 각 배치는 같은 방식(3악장 4초 크로스페이드 + two-pass loudnorm -15.2 LUFS)으로 이어서 제작합니다.
 
 ## 참고
 
 - 이 앨범은 GitHub `rrobokr/rrobo` 공개 저장소에만 푸시했습니다. Bandcamp/RouteNote/SNS 등 외부 게시는 이번 작업 범위에 포함하지 않아 실행하지 않았습니다.
-- 샘플 복사본: `downloads/dream-hope-bgm-30-samples/` (완성 3곡, 레포 파일과 SHA-256 동일)
+- 샘플 복사본: `downloads/dream-hope-bgm-30-samples/` (완성 7곡, 레포 파일과 SHA-256 동일)
 - 저작권: © 2026 R.ROBO · star.lee. 모든 곡은 이 앨범을 위해 새로 생성한 오리지널 연주곡이며 제3자 샘플·기존 곡 멜로디를 사용하지 않았습니다. AI 생성 음원임을 Bandcamp/RouteNote 공개 시 고지합니다.
