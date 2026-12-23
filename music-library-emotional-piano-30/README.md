@@ -1,0 +1,144 @@
+# 🎹 Emotional Piano 30 — 마음을 울리는 감성 피아노 30곡
+
+이원재님의 지시로 새로 시작한 **마음을 울리는 감성 피아노 30곡 앨범**입니다. 전곡 **약 9~10분대의 3악장 모음곡**이며, 깊이 감동적이고 서정적인 **콘서트 그랜드 피아노 솔로**가 확실한 주인공입니다. 감정을 더 깊게 하는 대목에서만 은은하고 절제된 첼로·바이올린·따뜻한 스트링 패드가 살짝 감싸 감동을 깊게 합니다.
+
+기존 `music-library/`, `music-library-swing-jazz-piano/`, `music-library-bright-piano-30/`, `music-library-dream-hope-bgm-30/`는 전혀 수정하지 않았고, 완전히 분리된 새 폴더 `music-library-emotional-piano-30/`입니다.
+
+> **이원재님 원문 지시**
+> - "감성적인 피아노곡 30곡 해야겠어 마음을 울리는"
+> - 선택 카드: "🎼 8~10분대 · 서정적 긴 클래식 (새벽 3시 남은 사용량으로 시작)"
+> - "영어 제목으로 해도되"
+
+- 아티스트: **R.ROBO (star.lee)** · 저작권: © 2026 R.ROBO · star.lee
+- 전곡 **순수 창작 연주곡(Instrumental, 보컬 없음)** — 특정 아티스트·기존 곡의 멜로디·화성·제목을 참조하거나 모방하지 않았습니다.
+- 악기: **콘서트 그랜드 피아노**(리드) + **표현력 깊은 첼로** + **실키한 바이올린** + **따뜻한 스트링 패드** (모두 은은하고 절제된 조연)
+- 장르: New Age Piano / Classical Piano / Instrumental Piano · 서브장르: Modern Classical, Neo-Classical, Nocturne, Adagio, Elegy, Emotional Piano
+- 모든 곡은 무료 **`music` CLI**(media-generation)로 생성했습니다 — 유료 결제·추가 크레딧 없음 ($0.00, 브라우저 미사용).
+
+## 앨범 현황 (2026-12-24, **1차 배치 001~003 완성 — 3/30곡**)
+
+| 항목 | 내용 |
+|:---:|---|
+| 앨범명 | Emotional Piano 30 — Heart-Touching Emotional Piano |
+| 총 트랙 | 30곡 (전곡 약 9~10분대 3악장 서정 클래식) |
+| 완성 트랙 | **3곡 (3/30)** — 1차 배치 001~003 |
+| 예정 트랙 | **27곡** (004~030) |
+| 완성 트랙 재생 시간 | 28분 28초 (1708.5초) |
+| 완성 시 전체 예상 재생 시간 | 약 285분 (30곡 × 약 9분 30초) |
+| 보컬 | 없음 (전곡 연주곡) |
+| Explicit | No |
+| 생성 도구 | 무료 `music` CLI (1회 최대 생성 길이 약 5분 → 3악장을 6~8초 크로스페이드로 연결) |
+
+## 앨범 콘셉트 · 편성 · 사운드
+
+- **분위기**: 깊이 감동적이고 마음을 울리는, 가슴에 조용히 스며드는 서정 — 밤·비·편지·작별·막차 이후의 고요
+- **길이**: 곡당 **약 9분 30초~10분**(3악장 모음곡). `music` CLI 1회 생성 상한(약 5분) 때문에 같은 조성·같은 피아노 음색의 3악장(각 3분 20초 내외)을 생성해 **이퀄파워(cos/sin) 크로스페이드 2회**로 하나의 연속된 모음곡으로 연결
+- **편성**: 콘서트 그랜드 피아노(리드) + 표현력 깊은 첼로 + 실키한 바이올린 + 따뜻한 스트링 패드 (첼로·바이올린·패드는 절제된 조연으로만)
+- **사운드**: 맑고 따뜻하며 깊은 울림, 넓은 스테레오 콘서트홀 공간감, 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 소리
+- **마스터링**: 방송·음원 스트리밍 기준 **`-15.2 ~ -15.5 LUFS`**, True Peak `-1.5 dBTP` 이하, 하드 클리핑 0, 48 kHz / Stereo / 192 kbps MP3
+- **구조**: 3악장 연속 모음곡 — I (고요한 도입) → II (감정이 은은하게 차오르는 중간 악장) → III (주제 회귀 & 평화로운 피날레)
+
+## 분류 구성
+
+| 분류 | 설명 | 곡 수 | 완성 | 트랙 번호 | 길이 | 템포 |
+|:---:|---|---:|:---:|---|---|---|
+| **Emotional Piano** (감성 피아노 서정 클래식) | 깊이 감동적이고 마음을 울리는 서정 솔로 콘서트 그랜드 피아노가 주인공. 감정이 깊어지는 대목에서만 은은하고 절제된 첼로·바이올린·스트링 패드가 감싼다. 1회 생성 상한(약 5분) 때문에 같은 조성의 3악장을 만들어 이퀄파워 크로스페이드로 유기적으로 연결. | 30곡 | 3곡 (001~003) | 001~030 | 9:30~9:50 | 52~66 BPM |
+
+## 완성 트랙 (3곡) — 실측 (1차 배치 001~003)
+
+| 트랙 | 제목 (EN) | 한국어 제목 | 하위 무드 | Key · 템포 | 길이 | 용량 | Loudness | True Peak | LRA | 파일 |
+|:---:|---|---|---|---|---:|---:|---:|---:|---:|---|
+| 001 | Rain on Old Letters | 오래된 편지 위에 내리는 비 | 비 오는 밤의 녹턴 | D minor → F major · 62/66/60 BPM · 4/4 | 9분 26초 (566.0초) (9:26.0) | 12.96 MB | -15.44 LUFS | -1.62 dBTP | 9.10 LU | [![Rain on Old Letters](tracks/001-rain-on-old-letters.mp3)](tracks/001-rain-on-old-letters.mp3) |
+| 002 | Window Seat Goodbye | 창가 좌석의 작별 | 창가 좌석의 작별 | E minor · 58/62/56 BPM · 4/4 | 9분 34초 (573.9초) (9:33.9) | 13.14 MB | -15.44 LUFS | -1.56 dBTP | 8.50 LU | [![Window Seat Goodbye](tracks/002-window-seat-goodbye.mp3)](tracks/002-window-seat-goodbye.mp3) |
+| 003 | After the Last Train | 막차가 떠난 뒤 | 막차가 떠난 밤의 아다지오 | C# minor → E major · 54/58/52 BPM · 4/4 | 9분 29초 (568.6초) (9:28.6) | 13.02 MB | -15.40 LUFS | -1.63 dBTP | 8.10 LU | [![After the Last Train](tracks/003-after-the-last-train.mp3)](tracks/003-after-the-last-train.mp3) |
+
+- 마스터링: 3악장(각 192~201초) 무음 정리(< -45 dB, 0.1초 프리롤·0.5초 포스트롤) → 연결부 여분 꼬리 정리 → **6.0~8.0초 이퀄파워(cos/sin) 크로스페이드 2회** → two-pass `loudnorm`(I=-15.2, TP=-1.5, LRA=14) → libmp3lame 192 kbps / 48 kHz / stereo
+- 실측: **-15.44 ~ -15.40 LUFS**, True Peak **-1.63 ~ -1.56 dBTP**, LRA **8.1 ~ 9.1 LU**, 하드 클리핑 **0**, 1초 이상 무음 없음, 연결부 0.5초 RMS 최저 **-35.97 dB** (목표 ≥ -38 dB 충족)
+
+### 3악장 구성 및 연결 방식
+
+`music` CLI는 1회 생성 길이가 **약 5분**까지입니다. 그래서 10분대 곡은 **같은 조성·같은 피아노 음색으로 3악장(각 3분 20초 내외)을 각각 생성**한 뒤, 앞뒤 무음(< -45 dB)을 정리하고 **이퀄파워(cos/sin) 크로스페이드 2회**로 이어 붙여 하나의 연속된 모음곡으로 만들었습니다. 연결부는 악장의 자연스러운 잔향이 다음 악장의 인트로와 겹쳐 들어가며, 0.5초 RMS가 -38 dB 아래로 떨어지지 않습니다.
+
+#### 001 Rain on Old Letters (오래된 편지 위에 내리는 비) — D minor → F major, 62/66/60 BPM, 총 9분 26초 (566.0초) · 9:26.0
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 | 사용 길이(꼬리 정리) |
+|:---:|:---:|---:|---:|---:|---:|
+| I. Letters in the Drawer | 서랍 속의 편지들 | 62 BPM | 195.67초 | 192.45초 | 186.45초 |
+| II. Rain on the Window | 비 내리는 창가 | 66 BPM | 197.98초 | 194.90초 | 193.90초 |
+| III. What the Ink Remembered | 잉크가 기억한 것 | 60 BPM | 200.21초 | 197.70초 | 197.70초 |
+
+- 편성: 콘서트 그랜드 피아노(리드) + 은은한 첼로(1악장) + 실키한 바이올린·표현력 깊은 첼로(2~3악장)
+- 연결: 크로스페이드 **6.0초** ×2, 연결부 시작 180.45초 · 368.35초, 연결부 0.5초 RMS 최저 **-32.11 dB / -33.55 dB**
+- 실측: 566.05초 (9:26.0), -15.44 LUFS, True Peak -1.62 dBTP, LRA 9.10 LU, 하드 클리핑 0, 48 kHz / Stereo / 192 kbps, 13,586,732 bytes
+- 생성 시도: 001a 1회, 001b 2회, 001c 1회
+- SHA-256: `44e84c1db1bb87491d7d19e7207fd4f24a5564bc57cf006438158f4fcec4e6ba`
+
+#### 002 Window Seat Goodbye (창가 좌석의 작별) — E minor, 58/62/56 BPM, 총 9분 34초 (573.9초) · 9:33.9
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 | 사용 길이(꼬리 정리) |
+|:---:|:---:|---:|---:|---:|---:|
+| I. Platform Lights | 플랫폼의 불빛 | 58 BPM | 199.73초 | 195.90초 | 195.90초 |
+| II. Window Seat | 창가 좌석 | 62 BPM | 199.54초 | 196.80초 | 196.80초 |
+| III. Quiet Goodbye | 조용한 작별 | 56 BPM | 200.18초 | 197.15초 | 197.15초 |
+
+- 편성: 콘서트 그랜드 피아노(리드) + 따뜻한 스트링 패드(1악장) + 부드럽게 스웰하는 첼로(2~3악장) + 실키한 바이올린
+- 연결: 크로스페이드 **8.0초** ×2, 연결부 시작 187.9초 · 376.7초, 연결부 0.5초 RMS 최저 **-30.55 dB / -31.24 dB**
+- 실측: 573.85초 (9:33.9), -15.44 LUFS, True Peak -1.56 dBTP, LRA 8.50 LU, 하드 클리핑 0, 48 kHz / Stereo / 192 kbps, 13,773,932 bytes
+- 생성 시도: 002a 1회, 002b 1회, 002c 1회
+- SHA-256: `05c67bfe796a0c3ab8a9102bd16da6d60d4ce13bb5239b900ad23d491aa2201e`
+
+#### 003 After the Last Train (막차가 떠난 뒤) — C# minor → E major, 54/58/52 BPM, 총 9분 29초 (568.6초) · 9:28.6
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 | 사용 길이(꼬리 정리) |
+|:---:|:---:|---:|---:|---:|---:|
+| I. Empty Platform | 텅 빈 플랫폼 | 54 BPM | 200.54초 | 196.15초 | 192.15초 |
+| II. Last Light | 마지막 불빛 | 58 BPM | 199.97초 | 196.50초 | 196.50초 |
+| III. The Way Home | 집으로 가는 길 | 52 BPM | 199.22초 | 195.95초 | 195.95초 |
+
+- 편성: 콘서트 그랜드 피아노(성긴 듯 섬세한 솔로 리드) + 따뜻한 스트링 패드 + 은은한 첼로(2악장)·바이올린(3악장)
+- 연결: 크로스페이드 **8.0초** ×2, 연결부 시작 184.15초 · 372.65초, 연결부 0.5초 RMS 최저 **-35.97 dB / -33.64 dB**
+- 실측: 568.6초 (9:28.6), -15.40 LUFS, True Peak -1.63 dBTP, LRA 8.10 LU, 하드 클리핑 0, 48 kHz / Stereo / 192 kbps, 13,647,788 bytes
+- 생성 시도: 003a 2회, 003b 2회, 003c 1회
+- SHA-256: `754050d85b0de243bdccaf7740899de166c64345a09f9b4ff83a6d01c4886cc2`
+
+## 예정 트랙 (004~030, 27곡 — 제목은 임시)
+
+| 트랙 | 제목 (EN) | 한국어 제목 | Key |
+|:---:|---|---|---|
+| 004 | Letters Never Sent | 보내지 못한 편지 | D minor |
+| 005 | The Piano by the Window | 창가의 피아노 | F major |
+| 006 | If Winter Comes Gently | 겨울이 조용히 온다면 | A minor |
+| 007 | Echoes in the Hallway | 복도의 메아리 | C minor |
+| 008 | A Song for the Quiet Hours | 고요한 시간의 노래 | G major |
+| 009 | Where the River Remembers | 강이 기억하는 곳 | E minor |
+| 010 | Old Photographs | 오래된 사진들 | Bb major |
+| 011 | Snowfall Lullaby | 눈 내리는 자장가 | D major |
+| 012 | The Long Way Home | 머나먼 귀갓길 | B minor |
+| 013 | Moonlight on the Empty Street | 빈 거리의 달빛 | C# minor |
+| 014 | A Letter to Yesterday | 어제에게 보내는 편지 | A major |
+| 015 | Between Two Heartbeats | 두 심장 박동 사이 | F# minor |
+| 016 | The Garden After Rain | 비 갠 뒤의 정원 | Eb major |
+| 017 | Whispering Piano | 속삭이는 피아노 | C minor |
+| 018 | Last Waltz of Autumn | 가을의 마지막 왈츠 | G minor |
+| 019 | The Bench by the Lake | 호숫가 벤치 | D major |
+| 020 | Lullaby for a Weary Heart | 지친 마음을 위한 자장가 | Ab major |
+| 021 | September Farewell | 구월의 작별 | B minor |
+| 022 | Paper Boats at Dusk | 황혼의 종이배 | E major |
+| 023 | When the Stars Are Listening | 별이 귀 기울일 때 | F minor |
+| 024 | Towards the Dawn | 새벽을 향해 | Db major |
+| 025 | The Sweetest Melancholy | 가장 다정한 우울 | C# minor |
+| 026 | A Promise in the Rain | 빗속의 약속 | F major |
+| 027 | Somewhere Beyond the Fog | 안개 너머 어딘가 | E minor |
+| 028 | Tenderly, Always | 언제나 다정하게 | A major |
+| 029 | The Hour Before Sunrise | 해 뜨기 한 시간 전 | Bb major |
+| 030 | The Heart Remembers | 마음은 기억한다 | C major |
+
+## 제작 노트 (2026-12-24)
+
+- 무료 `music` CLI 총 **13회 호출**: 저장 11회, `content_blocked`(recitation, 미과금) 2회, `energy_exhausted` 0회. 유료 결제·추가 크레딧 0원, 브라우저 미사용.
+- 1차 9악장 중 `001b`가 1회 `content_blocked` → 표현을 바꿔 재생성 성공. 연결부 여백을 줄이기 위해 `003a`·`003b`는 v2를 추가 생성해 채택(`001a_v2`는 `content_blocked` 미과금 → 기존 `001a` 유지).
+- 연결부는 4초 트라이앵글 대신 **이퀄파워(cos/sin) 크로스페이드(6.0~8.0초)**를 적용하고, 악장이 자연히 잦아드는 꼬리는 필요한 만큼만 정리해 연결부 최저 레벨을 -38 dB 이상으로 맞췄습니다.
+- 기존 앨범 폴더는 수정하지 않았습니다.
+
+---
+© 2026 R.ROBO · star.lee — Original AI-generated instrumental compositions (free `music` CLI). No paid credits used.

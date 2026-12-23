@@ -1,0 +1,784 @@
+{
+ "catalog_version": "1.0",
+ "updated_at": "2026-12-24",
+ "album": {
+  "title": "Emotional Piano 30 — Heart-Touching Emotional Piano",
+  "title_ko": "이모셔널 피아노 30 — 마음을 울리는 감성 피아노 30곡",
+  "artist": "R.ROBO",
+  "artist_alias": "star.lee",
+  "copyright": "© 2026 R.ROBO · star.lee",
+  "folder": "music-library-emotional-piano-30",
+  "repository": "https://github.com/rrobokr/rrobo",
+  "genre": [
+   "New Age Piano",
+   "Classical Piano",
+   "Instrumental Piano"
+  ],
+  "subgenres": [
+   "Modern Classical",
+   "Neo-Classical",
+   "Nocturne",
+   "Adagio",
+   "Elegy",
+   "Emotional Piano"
+  ],
+  "mood": [
+   "Emotional",
+   "Heartfelt",
+   "Lyrical",
+   "Tender",
+   "Melancholic",
+   "Warm",
+   "Nocturnal",
+   "Bittersweet"
+  ],
+  "instruments": [
+   "Concert Grand Piano (lead) — all 30 tracks",
+   "Expressive Cello (subtle, restrained)",
+   "Silky Legato Violin",
+   "Warm Soft String Pad"
+  ],
+  "concept_note": "이원재님 지시 \"감성적인 피아노곡 30곡 해야겠어 마음을 울리는\" + 선택 카드 \"🎼 8~10분대 · 서정적 긴 클래식 (새벽 3시 남은 사용량으로 시작)\"에 따라 시작한 앨범. 전곡 약 9~10분대 3악장 모음곡. 깊이 감동적이고 마음을 울리는 서정적 솔로 콘서트 그랜드 피아노가 확실한 주인공이며, 감정을 더 깊게 하는 대목에서만 은은하고 절제된 첼로·바이올린·따뜻한 스트링 패드가 살짝 감싼다. 영어 제목 승인(\"영어 제목으로 해도되\").",
+  "categories": [
+   "emotional-piano (30곡, 약 9~10분대 3악장 서정 클래식)"
+  ],
+  "total_tracks": 30,
+  "completed_tracks": 3,
+  "planned_tracks": 27,
+  "completed_duration_sec": 1708.5,
+  "completed_duration_display": "28분 28초 (1708.5초)",
+  "estimated_full_album_minutes": 285,
+  "instrumental": true,
+  "explicit": false,
+  "ai_generated_disclosure": "All tracks are original AI-generated instrumental compositions (no vocals, no covers, no samples of existing works).",
+  "copyright_note": "© 2026 R.ROBO · star.lee. Original compositions; commercial use permitted for streaming/sales via Bandcamp and RouteNote.",
+  "license_note": "Original works created for this library. No third-party samples, melodies, or existing works referenced.",
+  "bandcamp": {
+   "store_url": "https://withstarlee.bandcamp.com",
+   "status": "not_published_yet"
+  },
+  "routenote": {
+   "status": "not_submitted_yet",
+   "note": "30곡 완성 후 제출 예정"
+  },
+  "target_use": [
+   "Late-night listening & reflection",
+   "Reading / journaling BGM",
+   "Study & work focus",
+   "Cafe / quiet space BGM",
+   "Emotional storytelling & short film",
+   "Sleep & relaxation"
+  ],
+  "user_brief_quotes": [
+   "감성적인 피아노곡 30곡 해야겠어 마음을 울리는",
+   "영어 제목으로 해도되"
+  ],
+  "progress_note": "2026-12-24 1차 배치: 001~003 (마음을 울리는 감성 피아노 3곡 — 서정적 D minor/F major 녹턴, bittersweet E minor 비가, 고요한 C# minor/E major 아다지오) 완성 — 3/30곡. 다음 배치: 004~006 예정."
+ },
+ "categories": [
+  {
+   "id": "emotional-piano",
+   "name": "Emotional Piano — Lyrical Classical",
+   "name_ko": "감성 피아노 서정 클래식",
+   "track_count": 30,
+   "track_numbers": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030"
+   ],
+   "completed_numbers": [
+    "001",
+    "002",
+    "003"
+   ],
+   "target_length": "9:30~9:50 (약 9분 30초~10분대, 3악장 모음곡)",
+   "bpm_range": [
+    52,
+    66
+   ],
+   "keys": [
+    "D minor → F major",
+    "E minor",
+    "C# minor → E major"
+   ],
+   "character": "깊이 감동적이고 마음을 울리는 서정 솔로 콘서트 그랜드 피아노가 확실한 주인공. 감정을 더 깊게 하는 대목에서만 은은하고 절제된 첼로·바이올린·따뜻한 스트링 패드가 살짝 감싼다. 1회 생성 상한(약 5분) 때문에 같은 조성의 3악장을 만들어 6~8초 이퀄파워 크로스페이드로 유기적으로 연결.",
+   "sub_moods": [
+    "비 오는 밤의 녹턴",
+    "창가 좌석의 작별",
+    "막차가 떠난 밤의 아다지오",
+    "보내지 못한 편지",
+    "창가의 피아노",
+    "겨울이 조용히 온다면",
+    "복도의 메아리",
+    "고요한 시간의 노래",
+    "강이 기억하는 곳",
+    "오래된 사진들",
+    "눈 내리는 자장가",
+    "머나먼 귀갓길",
+    "빈 거리의 달빛",
+    "어제에게 보내는 편지",
+    "두 심장 박동 사이",
+    "비 갠 뒤의 정원",
+    "속삭이는 피아노",
+    "가을의 마지막 왈츠",
+    "호숫가 벤치",
+    "지친 마음을 위한 자장가",
+    "구월의 작별",
+    "황혼의 종이배",
+    "별이 귀 기울일 때",
+    "새벽을 향해",
+    "가장 다정한 우울",
+    "빗속의 약속",
+    "안개 너머 어딘가",
+    "언제나 다정하게",
+    "해 뜨기 한 시간 전",
+    "마음은 기억한다"
+   ]
+  }
+ ],
+ "quality_standards": {
+  "container": "MP3 (libmp3lame)",
+  "sample_rate": 48000,
+  "channels": 2,
+  "bit_rate_bps": 192000,
+  "loudness_target_lufs": -15.2,
+  "loudness_tolerance_lu": 0.3,
+  "loudness_range_lufs": [
+   -15.5,
+   -15.2
+  ],
+  "true_peak_max_dbtp": -1.0,
+  "hard_clipping_max": 0,
+  "max_unintended_silence_sec": 1.0,
+  "long_track_seam_check": "악장 연결부(크로스페이드 구간) 앞뒤의 0.5초 RMS가 -38 dB 아래로 떨어지지 않을 것",
+  "normalization_method": "3 movements → trim(< -45 dB) → 필요 시 꼬리 여분 정리 → 2× 이퀄파워(cos/sin) 크로스페이드(6.0~8.0초) → two-pass loudnorm (I=-15.2, TP=-1.5, LRA=14) → libmp3lame 192 kbps 48 kHz stereo; 실측 -15.44 ~ -15.40 LUFS",
+  "verified_first_batch": "001~003: 실측 LUFS -15.44 ~ -15.40, True Peak -1.63 ~ -1.56 dBTP, LRA 8.1 ~ 9.1 LU, 하드 클리핑 0, 1초 이상 무음 없음, 연결부 0.5초 RMS 최저 -35.97 dB (≥ -38 dB)."
+ },
+ "generation_method": {
+  "cli": "music (free CLI, media-generation skill)",
+  "max_single_generation_sec": "약 300초(약 5분) — 실제 1회 생성 최대 길이 상한",
+  "note": "skill reference: 'A length named in the prompt is followed, up to about five minutes.' 10분대 곡은 3악장(각 197~200초)을 각각 생성해 이퀄파워 크로스페이드로 연결.",
+  "paid_credit_used": false,
+  "calls": {
+   "total": 13,
+   "saved": 11,
+   "content_blocked_not_charged": 2,
+   "energy_exhausted": 0,
+   "detail": "1차 9악장: 001b content_blocked(recitation, 미과금) 1회 → 표현을 바꿔 재생성 성공. 001a·003a·003b는 연결부 여백을 줄이기 위해 v2를 추가 생성(003a_v2·003b_v2 채택, 001a_v2는 content_blocked 미과금 → 기존 001a 유지)."
+  }
+ },
+ "naming_rule": "{number}-{kebab-case-title-en}.mp3",
+ "generation_prompts": {
+  "001a": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 녹턴 모음곡 1악장 '서랍 속의 편지들'. 오래된 편지를 꺼내 든 듯한 그리움과 따뜻한 회상. D minor(라단조), 느린 약 62 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, 감정이 깊어지는 대목에서만 표현력 깊은 첼로가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 첼로는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며, 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 끝은 잔향을 남기며 여리게 마무리. 길이 3분 20초 정도.",
+  "001b": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 녹턴 모음곡 2악장 '비 내리는 창가'. 1악장과 이어지는 같은 피아노 음색과 조성. F major(바장조), 약 66 BPM, 4/4. 부드럽게 흐르는 왼손 아르페지오와 여리게 이어지는 오른손 선율, 7th와 9th 텐션의 은은한 울림, 그리움이 고요히 차오르는 감정의 고조. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, 실키한 레가토의 바이올린 한 줄기와 표현력 깊은 첼로가 아주 은은하고 절제된 선율로만 살짝 어우러진다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며, 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 끝은 자연스럽게 잔향을 남기며 마무리. 길이 3분 20초 정도.",
+  "001c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 녹턴 모음곡 3악장 '잉크가 기억한 것'. 1악장과 같은 피아노 음색, D minor에서 F major로 따뜻하게 풀리는 피날레. 약 60 BPM, 4/4. 1악장 주제가 부드럽게 되살아나 노래하듯 전개되고, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, 표현력 깊은 첼로와 실키한 바이올린이 아주 은은하고 절제된 선율로만 살짝 감싸 준다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며, 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 마지막은 길고 평화로운 잔향으로 여리게 마무리. 길이 3분 20초 정도.",
+  "002a": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 가슴 아프고 bittersweet한 창작 클래식 비가(엘레지) 모음곡 1악장 '플랫폼의 불빛'. 떠나야 하는 사람을 배웅하는 듯한 애틋하고 쓸쓸한 시작. E minor(마단조), 느린 약 58 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, 따뜻한 스트링 패드가 아주 은은하고 여리게 공간을 채우며 감싼다. 스트링은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며, 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 끝은 잔향을 남기며 여리게 마무리. 길이 3분 20초 정도.",
+  "002b": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노와 표현력 깊은 첼로가 어우러진 깊이 감동적인 서정 클래식. 가슴 아프고 bittersweet한 창작 클래식 비가 모음곡 2악장 '창가 좌석'. 1악장과 이어지는 피아노 음색. E minor, 약 62 BPM, 4/4. 기차 창가에 기대어 흘러가는 풍경을 바라보는 듯 유려하게 흐르는 아르페지오와 노래하는 멜로디, 애틋함이 차오르는 감정의 고조. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노가 선명하게 앞에서 이끌고, 표현력 깊은 첼로가 따뜻하고 애절한 긴 선율로 부드럽게 스웰하며 감싸 주며, 실키한 바이올린이 아주 은은하게 빛을 더한다. 첼로와 바이올린은 강하지 않고 절제된 감정으로 피아노를 받쳐 줄 뿐이며, 피아노가 확실히 주인공이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 끝은 자연스럽게 잔향을 남기며 마무리. 길이 3분 20초 정도.",
+  "002c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노와 표현력 깊은 첼로가 어우러진 깊이 감동적인 서정 클래식. 가슴 아프고 bittersweet한 창작 클래식 비가 모음곡 3악장 '조용한 작별'. 1악장과 같은 피아노 음색, E minor, 약 56 BPM, 4/4. 1악장 주제가 부드럽게 되살아나 기차가 멀어지듯 서서히 잦아들고, 첼로의 따뜻하고 애절한 긴 선율이 은은하게 스웰하며 감정의 절정을 이루고, 실키한 바이올린이 포근하게 감싸며 평화롭게 마무리, 긴 잔향의 여운. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노가 선명하게 앞에서 이끌며, 현악은 강하지 않고 절제된 감정으로 피아노를 받쳐 줄 뿐이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 마지막은 길고 평화로운 잔향으로 여리게 마무리. 길이 3분 20초 정도.",
+  "003a": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노 솔로. 조용하고 깊이 감동적인 밤의 창작 클래식 아다지오 모음곡 1악장 '텅 빈 플랫폼'. 막차가 떠난 뒤 고요한 밤의 역, 쓸쓸하지만 평온하고 다정한 시작. C# minor(올림다단조), 아주 느린 약 54 BPM, 4/4. 성긴 듯 여백이 많은 섬세한 피아노, 낮고 부드러운 왼손 아르페지오와 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 투명하고 따뜻한 콘서트 그랜드 피아노 솔로에, 따뜻한 스트링 패드가 아주 은은하고 여리게 공간을 채운다. 스트링은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며, 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 잔잔한 선율이 끊김 없이 이어지며, 마지막은 마지막 화음을 길게 울리며 또렷한 여운이 남도록 자연스럽게 마무리. 길이 3분 20초 정도.",
+  "003b": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노 솔로. 조용하고 깊이 감동적인 밤의 창작 클래식 아다지오 모음곡 2악장 '마지막 불빛'. 1악장과 이어지는 같은 피아노 음색. E major(마장조), 아주 느린 약 58 BPM, 4/4. 곡의 시작부터 부드러운 피아노 선율이 여리지만 또렷하게 시작되고, 중간에 긴 정적 없이 잔잔하게 이어지는 섬세한 피아노, 유려하게 흐르는 아르페지오와 다정한 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 밤이 깊어지며 마음이 따뜻해지는 은은한 감정의 고조. 맑고 투명하고 따뜻한 콘서트 그랜드 피아노 솔로에, 따뜻한 스트링 패드와 표현력 깊은 첼로가 아주 은은하고 절제된 선율로 살짝 감싼다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며, 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 끝은 자연스럽게 잔향을 남기며 마무리. 길이 3분 20초 정도.",
+  "003c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노 솔로. 조용하고 깊이 감동적인 밤의 창작 클래식 아다지오 모음곡 3악장 '집으로 가는 길'. 1악장과 같은 피아노 음색, C# minor에서 E major로 따뜻하게 풀리는 피날레. 아주 느린 약 52 BPM, 4/4. 성긴 듯 여백이 많은 섬세한 피아노, 1악장 주제가 부드럽게 되살아나 다정하게 전개되고, 은은한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 맑고 투명하고 따뜻한 콘서트 그랜드 피아노 솔로에, 따뜻한 스트링 패드와 실키한 바이올린이 아주 은은하고 절제된 선율로 살짝 감싼다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며, 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 마지막은 길고 평화로운 잔향으로 여리게 마무리. 길이 3분 20초 정도."
+ },
+ "tracks": [
+  {
+   "number": "001",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "sub_mood": "비 오는 밤의 녹턴",
+   "title_en": "Rain on Old Letters",
+   "title_ko": "오래된 편지 위에 내리는 비",
+   "target_bpm": "60~66",
+   "meter": "4/4",
+   "key": "D minor → F major",
+   "instrumentation": "Concert Grand Piano (lead) + subtle Expressive Cello (mvt I) + Silky Violin & Expressive Cello (mvt II–III)",
+   "instrumentation_ko": "콘서트 그랜드 피아노(리드) + 은은한 첼로(1악장) + 실키한 바이올린·표현력 깊은 첼로(2~3악장)",
+   "target_duration": "9:30~9:50 (약 9분 30초~10분대, 3악장 모음곡)",
+   "mood": [
+    "Emotional",
+    "Nocturne",
+    "Nostalgic",
+    "Rainy",
+    "Tender"
+   ],
+   "description": "오래된 편지를 꺼내 든 듯한 그리움과 따뜻한 회상을 그린 서정적 D minor/F major 녹턴 모음곡. 피아노가 선명한 주인공이 되고 첼로·바이올린은 은은하게만 감싼다.",
+   "movements": [
+    {
+     "movement": "I. Letters in the Drawer",
+     "movement_ko": "서랍 속의 편지들",
+     "bpm": 62,
+     "raw_duration_sec": 195.67,
+     "trimmed_duration_sec": 192.45,
+     "used_duration_sec": 186.45,
+     "extra_tail_cut_sec": 6.0,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    },
+    {
+     "movement": "II. Rain on the Window",
+     "movement_ko": "비 내리는 창가",
+     "bpm": 66,
+     "raw_duration_sec": 197.98,
+     "trimmed_duration_sec": 194.9,
+     "used_duration_sec": 193.9,
+     "extra_tail_cut_sec": 1.0,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    },
+    {
+     "movement": "III. What the Ink Remembered",
+     "movement_ko": "잉크가 기억한 것",
+     "bpm": 60,
+     "raw_duration_sec": 200.21,
+     "trimmed_duration_sec": 197.7,
+     "used_duration_sec": 197.7,
+     "extra_tail_cut_sec": 0.0,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    }
+   ],
+   "filename": "001-rain-on-old-letters.mp3",
+   "relative_path": "music-library-emotional-piano-30/tracks/001-rain-on-old-letters.mp3",
+   "status": "complete",
+   "batch": 1,
+   "duration_sec": 566.05,
+   "duration_display": "9분 26초 (566.0초)",
+   "duration_mmss": "9:26.0",
+   "codec": "mp3",
+   "sample_rate": 48000,
+   "channels": 2,
+   "bit_rate": 192000,
+   "file_size_bytes": 13586732,
+   "loudness_lufs": -15.44,
+   "loudness_range_lu": 9.1,
+   "true_peak_dbtp": -1.62,
+   "hard_clipping_samples": 0,
+   "sha256": "44e84c1db1bb87491d7d19e7207fd4f24a5564bc57cf006438158f4fcec4e6ba",
+   "generated_at": "2026-12-24",
+   "generator": "music (free CLI, media-generation)",
+   "movement_count": 3,
+   "max_single_generation_sec": 200.0,
+   "assembly": {
+    "method": "3 movements (same key, same piano tone) → trim leading/trailing silence below -45 dB (0.1 s pre-roll, 0.5 s post-roll) → extra tail trim where needed (mvt I/II) → 2× equal-power (cos/sin) crossfade of 6.0 s → two-pass loudnorm (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → MP3 48 kHz/192 kbps",
+    "crossfade_sec": 6.0,
+    "crossfade_curve": "equal-power (cos/sin)",
+    "seam_times_sec": [
+     180.45,
+     368.35
+    ],
+    "seam_min_rms_db": [
+     -32.11,
+     -33.55
+    ],
+    "seam_check_window": "연결부(크로스페이드 시작) 앞 5초 ~ 크로스페이드 끝 + 3초 구간, 0.5초 RMS 최솟값",
+    "loudness_note": "무압축에 가까운 선형 다이내믹 유지(LRA 8~9 LU). 방송·음원 스트리밍 기준 -15.2 ±0.8 LUFS."
+   },
+   "generation_attempts": {
+    "001a": 1,
+    "001b": 2,
+    "001c": 1
+   },
+   "prompts": {
+    "001a": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 녹턴 모음곡 1악장 '서랍 속의 편지들'. 오래된 편지를 꺼내 든 듯한 그리움과 따뜻한 회상. D minor(라단조), 느린 약 62 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, 감정이 깊어지는 대목에서만 표현력 깊은 첼로가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 첼로는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며, 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 끝은 잔향을 남기며 여리게 마무리. 길이 3분 20초 정도.",
+    "001b": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 녹턴 모음곡 2악장 '비 내리는 창가'. 1악장과 이어지는 같은 피아노 음색과 조성. F major(바장조), 약 66 BPM, 4/4. 부드럽게 흐르는 왼손 아르페지오와 여리게 이어지는 오른손 선율, 7th와 9th 텐션의 은은한 울림, 그리움이 고요히 차오르는 감정의 고조. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, 실키한 레가토의 바이올린 한 줄기와 표현력 깊은 첼로가 아주 은은하고 절제된 선율로만 살짝 어우러진다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며, 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 끝은 자연스럽게 잔향을 남기며 마무리. 길이 3분 20초 정도.",
+    "001c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 녹턴 모음곡 3악장 '잉크가 기억한 것'. 1악장과 같은 피아노 음색, D minor에서 F major로 따뜻하게 풀리는 피날레. 약 60 BPM, 4/4. 1악장 주제가 부드럽게 되살아나 노래하듯 전개되고, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, 표현력 깊은 첼로와 실키한 바이올린이 아주 은은하고 절제된 선율로만 살짝 감싸 준다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며, 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 마지막은 길고 평화로운 잔향으로 여리게 마무리. 길이 3분 20초 정도."
+   },
+   "structure": "3 movements, continuous suite: I (calm opening) → II (gently rising middle) → III (theme return & peaceful finale)"
+  },
+  {
+   "number": "002",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "sub_mood": "창가 좌석의 작별",
+   "title_en": "Window Seat Goodbye",
+   "title_ko": "창가 좌석의 작별",
+   "target_bpm": "56~62",
+   "meter": "4/4",
+   "key": "E minor",
+   "instrumentation": "Concert Grand Piano (lead) + Warm Soft String Pad (mvt I) + Expressive Cello swell (mvt II–III) + Silky Violin",
+   "instrumentation_ko": "콘서트 그랜드 피아노(리드) + 따뜻한 스트링 패드(1악장) + 부드럽게 스웰하는 첼로(2~3악장) + 실키한 바이올린",
+   "target_duration": "9:30~9:50 (약 9분 30초~10분대, 3악장 모음곡)",
+   "mood": [
+    "Bittersweet",
+    "Elegy",
+    "Emotional",
+    "Farewell",
+    "Tender"
+   ],
+   "description": "기차 창가에 기대어 흘러가는 풍경과 작별의 애틋함을 담은 bittersweet E minor 비가(엘레지) 모음곡. 2·3악장에서 첼로가 은은하게 스웰하며 감정을 깊게 한다.",
+   "movements": [
+    {
+     "movement": "I. Platform Lights",
+     "movement_ko": "플랫폼의 불빛",
+     "bpm": 58,
+     "raw_duration_sec": 199.73,
+     "trimmed_duration_sec": 195.9,
+     "used_duration_sec": 195.9,
+     "extra_tail_cut_sec": 0.0,
+     "texture": "콘서트 그랜드 피아노(리드) + 첼로 스웰·바이올린·스트링 패드"
+    },
+    {
+     "movement": "II. Window Seat",
+     "movement_ko": "창가 좌석",
+     "bpm": 62,
+     "raw_duration_sec": 199.54,
+     "trimmed_duration_sec": 196.8,
+     "used_duration_sec": 196.8,
+     "extra_tail_cut_sec": 0.0,
+     "texture": "콘서트 그랜드 피아노(리드) + 첼로 스웰·바이올린·스트링 패드"
+    },
+    {
+     "movement": "III. Quiet Goodbye",
+     "movement_ko": "조용한 작별",
+     "bpm": 56,
+     "raw_duration_sec": 200.18,
+     "trimmed_duration_sec": 197.15,
+     "used_duration_sec": 197.15,
+     "extra_tail_cut_sec": 0.0,
+     "texture": "콘서트 그랜드 피아노(리드) + 첼로 스웰·바이올린·스트링 패드"
+    }
+   ],
+   "filename": "002-window-seat-goodbye.mp3",
+   "relative_path": "music-library-emotional-piano-30/tracks/002-window-seat-goodbye.mp3",
+   "status": "complete",
+   "batch": 1,
+   "duration_sec": 573.85,
+   "duration_display": "9분 34초 (573.9초)",
+   "duration_mmss": "9:33.9",
+   "codec": "mp3",
+   "sample_rate": 48000,
+   "channels": 2,
+   "bit_rate": 192000,
+   "file_size_bytes": 13773932,
+   "loudness_lufs": -15.44,
+   "loudness_range_lu": 8.5,
+   "true_peak_dbtp": -1.56,
+   "hard_clipping_samples": 0,
+   "sha256": "05c67bfe796a0c3ab8a9102bd16da6d60d4ce13bb5239b900ad23d491aa2201e",
+   "generated_at": "2026-12-24",
+   "generator": "music (free CLI, media-generation)",
+   "movement_count": 3,
+   "max_single_generation_sec": 200.0,
+   "assembly": {
+    "method": "3 movements (same key, same piano tone) → trim leading/trailing silence below -45 dB (0.1 s pre-roll, 0.5 s post-roll) → extra tail trim where needed (mvt I/II) → 2× equal-power (cos/sin) crossfade of 8.0 s → two-pass loudnorm (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → MP3 48 kHz/192 kbps",
+    "crossfade_sec": 8.0,
+    "crossfade_curve": "equal-power (cos/sin)",
+    "seam_times_sec": [
+     187.9,
+     376.7
+    ],
+    "seam_min_rms_db": [
+     -30.55,
+     -31.24
+    ],
+    "seam_check_window": "연결부(크로스페이드 시작) 앞 5초 ~ 크로스페이드 끝 + 3초 구간, 0.5초 RMS 최솟값",
+    "loudness_note": "무압축에 가까운 선형 다이내믹 유지(LRA 8~9 LU). 방송·음원 스트리밍 기준 -15.2 ±0.8 LUFS."
+   },
+   "generation_attempts": {
+    "002a": 1,
+    "002b": 1,
+    "002c": 1
+   },
+   "prompts": {
+    "002a": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 가슴 아프고 bittersweet한 창작 클래식 비가(엘레지) 모음곡 1악장 '플랫폼의 불빛'. 떠나야 하는 사람을 배웅하는 듯한 애틋하고 쓸쓸한 시작. E minor(마단조), 느린 약 58 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, 따뜻한 스트링 패드가 아주 은은하고 여리게 공간을 채우며 감싼다. 스트링은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며, 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 끝은 잔향을 남기며 여리게 마무리. 길이 3분 20초 정도.",
+    "002b": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노와 표현력 깊은 첼로가 어우러진 깊이 감동적인 서정 클래식. 가슴 아프고 bittersweet한 창작 클래식 비가 모음곡 2악장 '창가 좌석'. 1악장과 이어지는 피아노 음색. E minor, 약 62 BPM, 4/4. 기차 창가에 기대어 흘러가는 풍경을 바라보는 듯 유려하게 흐르는 아르페지오와 노래하는 멜로디, 애틋함이 차오르는 감정의 고조. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노가 선명하게 앞에서 이끌고, 표현력 깊은 첼로가 따뜻하고 애절한 긴 선율로 부드럽게 스웰하며 감싸 주며, 실키한 바이올린이 아주 은은하게 빛을 더한다. 첼로와 바이올린은 강하지 않고 절제된 감정으로 피아노를 받쳐 줄 뿐이며, 피아노가 확실히 주인공이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 끝은 자연스럽게 잔향을 남기며 마무리. 길이 3분 20초 정도.",
+    "002c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노와 표현력 깊은 첼로가 어우러진 깊이 감동적인 서정 클래식. 가슴 아프고 bittersweet한 창작 클래식 비가 모음곡 3악장 '조용한 작별'. 1악장과 같은 피아노 음색, E minor, 약 56 BPM, 4/4. 1악장 주제가 부드럽게 되살아나 기차가 멀어지듯 서서히 잦아들고, 첼로의 따뜻하고 애절한 긴 선율이 은은하게 스웰하며 감정의 절정을 이루고, 실키한 바이올린이 포근하게 감싸며 평화롭게 마무리, 긴 잔향의 여운. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노가 선명하게 앞에서 이끌며, 현악은 강하지 않고 절제된 감정으로 피아노를 받쳐 줄 뿐이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 마지막은 길고 평화로운 잔향으로 여리게 마무리. 길이 3분 20초 정도."
+   },
+   "structure": "3 movements, continuous suite: I (calm opening) → II (gently rising middle) → III (theme return & peaceful finale)"
+  },
+  {
+   "number": "003",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "sub_mood": "막차가 떠난 밤의 아다지오",
+   "title_en": "After the Last Train",
+   "title_ko": "막차가 떠난 뒤",
+   "target_bpm": "52~58",
+   "meter": "4/4",
+   "key": "C# minor → E major",
+   "instrumentation": "Concert Grand Piano (sparse, tender, solo lead) + Warm Soft String Pad + Expressive Cello (mvt II) + Silky Violin (mvt III)",
+   "instrumentation_ko": "콘서트 그랜드 피아노(성긴 듯 섬세한 솔로 리드) + 따뜻한 스트링 패드 + 은은한 첼로(2악장)·바이올린(3악장)",
+   "target_duration": "9:30~9:50 (약 9분 30초~10분대, 3악장 모음곡)",
+   "mood": [
+    "Nocturnal",
+    "Adagio",
+    "Sparse",
+    "Tender",
+    "Quiet"
+   ],
+   "description": "막차가 떠난 뒤 고요한 밤의 역과 집으로 가는 길을 그린 조용한 C# minor/E major 아다지오 모음곡. 여백이 많은 섬세한 피아노가 다정하게 이어진다.",
+   "movements": [
+    {
+     "movement": "I. Empty Platform",
+     "movement_ko": "텅 빈 플랫폼",
+     "bpm": 54,
+     "raw_duration_sec": 200.54,
+     "trimmed_duration_sec": 196.15,
+     "used_duration_sec": 192.15,
+     "extra_tail_cut_sec": 4.0,
+     "texture": "성긴 듯 섬세한 콘서트 그랜드 피아노(리드) + 은은한 스트링 패드·첼로·바이올린"
+    },
+    {
+     "movement": "II. Last Light",
+     "movement_ko": "마지막 불빛",
+     "bpm": 58,
+     "raw_duration_sec": 199.97,
+     "trimmed_duration_sec": 196.5,
+     "used_duration_sec": 196.5,
+     "extra_tail_cut_sec": 0.0,
+     "texture": "성긴 듯 섬세한 콘서트 그랜드 피아노(리드) + 은은한 스트링 패드·첼로·바이올린"
+    },
+    {
+     "movement": "III. The Way Home",
+     "movement_ko": "집으로 가는 길",
+     "bpm": 52,
+     "raw_duration_sec": 199.22,
+     "trimmed_duration_sec": 195.95,
+     "used_duration_sec": 195.95,
+     "extra_tail_cut_sec": 0.0,
+     "texture": "성긴 듯 섬세한 콘서트 그랜드 피아노(리드) + 은은한 스트링 패드·첼로·바이올린"
+    }
+   ],
+   "filename": "003-after-the-last-train.mp3",
+   "relative_path": "music-library-emotional-piano-30/tracks/003-after-the-last-train.mp3",
+   "status": "complete",
+   "batch": 1,
+   "duration_sec": 568.6,
+   "duration_display": "9분 29초 (568.6초)",
+   "duration_mmss": "9:28.6",
+   "codec": "mp3",
+   "sample_rate": 48000,
+   "channels": 2,
+   "bit_rate": 192000,
+   "file_size_bytes": 13647788,
+   "loudness_lufs": -15.4,
+   "loudness_range_lu": 8.1,
+   "true_peak_dbtp": -1.63,
+   "hard_clipping_samples": 0,
+   "sha256": "754050d85b0de243bdccaf7740899de166c64345a09f9b4ff83a6d01c4886cc2",
+   "generated_at": "2026-12-24",
+   "generator": "music (free CLI, media-generation)",
+   "movement_count": 3,
+   "max_single_generation_sec": 200.0,
+   "assembly": {
+    "method": "3 movements (same key, same piano tone) → trim leading/trailing silence below -45 dB (0.1 s pre-roll, 0.5 s post-roll) → extra tail trim where needed (mvt I/II) → 2× equal-power (cos/sin) crossfade of 8.0 s → two-pass loudnorm (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → MP3 48 kHz/192 kbps",
+    "crossfade_sec": 8.0,
+    "crossfade_curve": "equal-power (cos/sin)",
+    "seam_times_sec": [
+     184.15,
+     372.65
+    ],
+    "seam_min_rms_db": [
+     -35.97,
+     -33.64
+    ],
+    "seam_check_window": "연결부(크로스페이드 시작) 앞 5초 ~ 크로스페이드 끝 + 3초 구간, 0.5초 RMS 최솟값",
+    "loudness_note": "무압축에 가까운 선형 다이내믹 유지(LRA 8~9 LU). 방송·음원 스트리밍 기준 -15.2 ±0.8 LUFS."
+   },
+   "generation_attempts": {
+    "003a": 2,
+    "003b": 2,
+    "003c": 1
+   },
+   "prompts": {
+    "003a": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노 솔로. 조용하고 깊이 감동적인 밤의 창작 클래식 아다지오 모음곡 1악장 '텅 빈 플랫폼'. 막차가 떠난 뒤 고요한 밤의 역, 쓸쓸하지만 평온하고 다정한 시작. C# minor(올림다단조), 아주 느린 약 54 BPM, 4/4. 성긴 듯 여백이 많은 섬세한 피아노, 낮고 부드러운 왼손 아르페지오와 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 투명하고 따뜻한 콘서트 그랜드 피아노 솔로에, 따뜻한 스트링 패드가 아주 은은하고 여리게 공간을 채운다. 스트링은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며, 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 잔잔한 선율이 끊김 없이 이어지며, 마지막은 마지막 화음을 길게 울리며 또렷한 여운이 남도록 자연스럽게 마무리. 길이 3분 20초 정도.",
+    "003b": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노 솔로. 조용하고 깊이 감동적인 밤의 창작 클래식 아다지오 모음곡 2악장 '마지막 불빛'. 1악장과 이어지는 같은 피아노 음색. E major(마장조), 아주 느린 약 58 BPM, 4/4. 곡의 시작부터 부드러운 피아노 선율이 여리지만 또렷하게 시작되고, 중간에 긴 정적 없이 잔잔하게 이어지는 섬세한 피아노, 유려하게 흐르는 아르페지오와 다정한 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 밤이 깊어지며 마음이 따뜻해지는 은은한 감정의 고조. 맑고 투명하고 따뜻한 콘서트 그랜드 피아노 솔로에, 따뜻한 스트링 패드와 표현력 깊은 첼로가 아주 은은하고 절제된 선율로 살짝 감싼다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며, 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 끝은 자연스럽게 잔향을 남기며 마무리. 길이 3분 20초 정도.",
+    "003c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노 솔로. 조용하고 깊이 감동적인 밤의 창작 클래식 아다지오 모음곡 3악장 '집으로 가는 길'. 1악장과 같은 피아노 음색, C# minor에서 E major로 따뜻하게 풀리는 피날레. 아주 느린 약 52 BPM, 4/4. 성긴 듯 여백이 많은 섬세한 피아노, 1악장 주제가 부드럽게 되살아나 다정하게 전개되고, 은은한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 맑고 투명하고 따뜻한 콘서트 그랜드 피아노 솔로에, 따뜻한 스트링 패드와 실키한 바이올린이 아주 은은하고 절제된 선율로 살짝 감싼다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며, 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 마지막은 길고 평화로운 잔향으로 여리게 마무리. 길이 3분 20초 정도."
+   },
+   "structure": "3 movements, continuous suite: I (calm opening) → II (gently rising middle) → III (theme return & peaceful finale)"
+  },
+  {
+   "number": "004",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "Letters Never Sent",
+   "title_ko": "보내지 못한 편지",
+   "key": "D minor",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "005",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "The Piano by the Window",
+   "title_ko": "창가의 피아노",
+   "key": "F major",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "006",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "If Winter Comes Gently",
+   "title_ko": "겨울이 조용히 온다면",
+   "key": "A minor",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "007",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "Echoes in the Hallway",
+   "title_ko": "복도의 메아리",
+   "key": "C minor",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "008",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "A Song for the Quiet Hours",
+   "title_ko": "고요한 시간의 노래",
+   "key": "G major",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "009",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "Where the River Remembers",
+   "title_ko": "강이 기억하는 곳",
+   "key": "E minor",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "010",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "Old Photographs",
+   "title_ko": "오래된 사진들",
+   "key": "Bb major",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "011",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "Snowfall Lullaby",
+   "title_ko": "눈 내리는 자장가",
+   "key": "D major",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "012",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "The Long Way Home",
+   "title_ko": "머나먼 귀갓길",
+   "key": "B minor",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "013",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "Moonlight on the Empty Street",
+   "title_ko": "빈 거리의 달빛",
+   "key": "C# minor",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "014",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "A Letter to Yesterday",
+   "title_ko": "어제에게 보내는 편지",
+   "key": "A major",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "015",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "Between Two Heartbeats",
+   "title_ko": "두 심장 박동 사이",
+   "key": "F# minor",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "016",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "The Garden After Rain",
+   "title_ko": "비 갠 뒤의 정원",
+   "key": "Eb major",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "017",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "Whispering Piano",
+   "title_ko": "속삭이는 피아노",
+   "key": "C minor",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "018",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "Last Waltz of Autumn",
+   "title_ko": "가을의 마지막 왈츠",
+   "key": "G minor",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "019",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "The Bench by the Lake",
+   "title_ko": "호숫가 벤치",
+   "key": "D major",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "020",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "Lullaby for a Weary Heart",
+   "title_ko": "지친 마음을 위한 자장가",
+   "key": "Ab major",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "021",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "September Farewell",
+   "title_ko": "구월의 작별",
+   "key": "B minor",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "022",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "Paper Boats at Dusk",
+   "title_ko": "황혼의 종이배",
+   "key": "E major",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "023",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "When the Stars Are Listening",
+   "title_ko": "별이 귀 기울일 때",
+   "key": "F minor",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "024",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "Towards the Dawn",
+   "title_ko": "새벽을 향해",
+   "key": "Db major",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "025",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "The Sweetest Melancholy",
+   "title_ko": "가장 다정한 우울",
+   "key": "C# minor",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "026",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "A Promise in the Rain",
+   "title_ko": "빗속의 약속",
+   "key": "F major",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "027",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "Somewhere Beyond the Fog",
+   "title_ko": "안개 너머 어딘가",
+   "key": "E minor",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "028",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "Tenderly, Always",
+   "title_ko": "언제나 다정하게",
+   "key": "A major",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "029",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "The Hour Before Sunrise",
+   "title_ko": "해 뜨기 한 시간 전",
+   "key": "Bb major",
+   "title_status": "provisional",
+   "status": "planned"
+  },
+  {
+   "number": "030",
+   "category": "emotional-piano",
+   "category_ko": "감성 피아노 서정 클래식",
+   "title_en": "The Heart Remembers",
+   "title_ko": "마음은 기억한다",
+   "key": "C major",
+   "title_status": "provisional",
+   "status": "planned"
+  }
+ ]
+}
