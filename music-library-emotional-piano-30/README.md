@@ -1,6 +1,6 @@
 # 🎹 Emotional Piano 30 — 마음을 울리는 감성 피아노 30곡
 
-이원재님의 지시로 새로 시작한 **마음을 울리는 감성 피아노 30곡 앨범**입니다. 전곡 **약 9~10분대의 3악장 모음곡**이며, 깊이 감동적이고 서정적인 **콘서트 그랜드 피아노 솔로**가 확실한 주인공입니다. 감정을 더 깊게 하는 대목에서만 은은하고 절제된 첼로·바이올린·따뜻한 스트링 패드가 살짝 감싸 감동을 깊게 합니다.
+이원재님의 지시로 시작한 **마음을 울리는 감성 피아노 30곡 앨범**입니다. 전곡 **약 9~10분대의 3악장 모음곡**이며, 깊이 감동적이고 서정적인 **콘서트 그랜드 피아노 솔로**가 확실한 주인공입니다. 감정을 더 깊게 하는 대목에서만 은은하고 절제된 첼로·바이올린·따뜻한 스트링 패드가 살짝 감싸 감동을 깊게 합니다.
 
 기존 `music-library/`, `music-library-swing-jazz-piano/`, `music-library-bright-piano-30/`, `music-library-dream-hope-bgm-30/`는 전혀 수정하지 않았고, 완전히 분리된 새 폴더 `music-library-emotional-piano-30/`입니다.
 
@@ -16,16 +16,15 @@
 - 장르: New Age Piano / Classical Piano / Instrumental Piano · 서브장르: Modern Classical, Neo-Classical, Nocturne, Adagio, Elegy, Emotional Piano
 - 모든 곡은 무료 **`music` CLI**(media-generation)로 생성했습니다 — 유료 결제·추가 크레딧 없음 ($0.00, 브라우저 미사용).
 
-## 앨범 현황 (2026-12-24, **20/30곡 완성 — 1~10차 배치 001~020**)
+## 앨범 현황 (2026-12-24, **30/30곡 완성 — 전곡 완주, 1~15차 배치 001~030**)
 
 | 항목 | 내용 |
 |:---:|---|
 | 앨범명 | Emotional Piano 30 — Heart-Touching Emotional Piano |
 | 총 트랙 | 30곡 (전곡 약 9~10분대 3악장 서정 클래식) |
-| 완성 트랙 | **20곡 (20/30)** — 1~10차 배치 001~020 |
-| 예정 트랙 | **10곡** (021~030) |
-| 완성 트랙 재생 시간 | 189분 18초 (11357.85초) |
-| 완성 시 전체 예상 재생 시간 | 약 283분 (30곡 × 약 9분 25초) |
+| 완성 트랙 | **30곡 (30/30)** — 1~15차 배치 001~030 |
+| 예정 트랙 | 없음 — **전곡 완성** |
+| 전체 재생 시간 | 284분 3초 (17043.2초) |
 | 보컬 | 없음 (전곡 연주곡) |
 | Explicit | No |
 | 생성 도구 | 무료 `music` CLI (1회 최대 생성 길이 약 5분 → 3악장을 6~8초 크로스페이드로 연결) |
@@ -35,7 +34,7 @@
 - **분위기**: 깊이 감동적이고 마음을 울리는, 가슴에 조용히 스며드는 서정 — 밤·비·편지·작별·막차 이후의 고요
 - **길이**: 곡당 **약 9분 20초~10분**(3악장 모음곡). `music` CLI 1회 생성 상한(약 5분) 때문에 같은 조성·같은 피아노 음색의 3악장(각 3분 20초 내외)을 생성해 **이퀄파워(cos/sin) 크로스페이드 2회**로 하나의 연속된 모음곡으로 연결
 - **편성**: 콘서트 그랜드 피아노(리드) + 표현력 깊은 첼로 + 실키한 바이올린 + 따뜻한 스트링 패드 (첼로·바이올린·패드는 절제된 조연으로만)
-- **사운드**: 맑고 따뜻하며 깊은 울림, 넓은 스테레오 콘서트홀 공간감, 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 소리 (009~020은 실제 어쿠스틱 그랜드 피아노·첼로·바이올린 질감을 프롬프트에 명시)
+- **사운드**: 맑고 따뜻하며 깊은 울림, 넓은 스테레오 콘서트홀 공간감, 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 소리 (009~030은 실제 어쿠스틱 그랜드 피아노·첼로·바이올린 질감을 프롬프트에 명시)
 - **마스터링**: 방송·음원 스트리밍 기준 **`-15.2 ~ -15.5 LUFS`**, True Peak `-1.5 dBTP` 이하, 하드 클리핑 0, 48 kHz / Stereo / 192 kbps MP3
 - **구조**: 3악장 연속 모음곡 — I (고요한 도입) → II (감정이 은은하게 차오르는 중간 악장) → III (주제 회귀 & 평화로운 피날레)
 
@@ -43,9 +42,9 @@
 
 | 분류 | 설명 | 곡 수 | 완성 | 트랙 번호 | 길이 | 템포 |
 |:---:|---|---:|:---:|---|---|---|
-| **Emotional Piano** (감성 피아노 서정 클래식) | 깊이 감동적이고 마음을 울리는 서정 솔로 콘서트 그랜드 피아노가 주인공. 감정이 깊어지는 대목에서만 은은하고 절제된 첼로·바이올린·스트링 패드가 감싼다. 1회 생성 상한(약 5분) 때문에 같은 조성의 3악장을 만들어 이퀄파워 크로스페이드로 유기적으로 연결. | 30곡 | 20곡 (001~020) | 001~030 | 9:10~9:50 | 52~68 BPM |
+| **Emotional Piano** (감성 피아노 서정 클래식) | 깊이 감동적이고 마음을 울리는 서정 솔로 콘서트 그랜드 피아노가 주인공. 감정이 깊어지는 대목에서만 은은하고 절제된 첼로·바이올린·스트링 패드가 감싼다. 1회 생성 상한(약 5분) 때문에 같은 조성의 3악장을 만들어 이퀄파워 크로스페이드로 유기적으로 연결. | 30곡 | 30곡 (001~030) | 001~030 | 9:10~9:50 | 52~68 BPM |
 
-## 완성 트랙 (20곡) — 실측 (1~10차 배치 001~020)
+## 완성 트랙 (30곡) — 실측 (1~15차 배치 001~030)
 
 | 트랙 | 제목 (EN) | 한국어 제목 | 하위 무드 | Key · 템포 | 길이 | 용량 | Loudness | True Peak | LRA | 파일 |
 |:---:|---|---|---|---|---:|---:|---:|---:|---:|---|
@@ -69,9 +68,19 @@
 | 018 | Still Water Reflection | 고요한 물결의 거울 | 고요한 물결의 녹턴 | D major (through B minor) · 60/58/62 BPM · 4/4 | 9분 33초 (572.8초) (9:32.8) | 13.11 MB | -15.45 LUFS | -1.68 dBTP | 8.3 LU | [![Still Water Reflection](tracks/018-still-water-reflection.mp3)](tracks/018-still-water-reflection.mp3) |
 | 019 | Footsteps in the Mist | 안개 속 발자국 | 안개 속 발자국의 아다지오 | F-sharp minor (through A major) · 58/56/62 BPM · 4/4 | 9분 28초 (567.7초) (9:27.7) | 13.00 MB | -15.41 LUFS | -1.59 dBTP | 9.2 LU | [![Footsteps in the Mist](tracks/019-footsteps-in-the-mist.mp3)](tracks/019-footsteps-in-the-mist.mp3) |
 | 020 | Borrowed Umbrella | 빌려 쓴 우산 | 빌려 쓴 우산의 녹턴 | G major (through E minor) · 66/60/64 BPM · 4/4 | 9분 26초 (565.6초) (9:25.6) | 12.95 MB | -15.27 LUFS | -1.56 dBTP | 9.6 LU | [![Borrowed Umbrella](tracks/020-borrowed-umbrella.mp3)](tracks/020-borrowed-umbrella.mp3) |
+| 021 | Dusk Over the Orchard | 과수원 위의 황혼 | 과수원 황혼의 녹턴 | G major (through E minor) · 60/56/62 BPM · 4/4 | 9분 26초 (565.9초) (9:25.9) | 12.95 MB | -15.47 LUFS | -1.62 dBTP | 9.1 LU | [![Dusk Over the Orchard](tracks/021-dusk-over-the-orchard.mp3)](tracks/021-dusk-over-the-orchard.mp3) |
+| 022 | Letters Tied in Blue | 파란 리본으로 묶은 편지 | 파란 리본 편지의 녹턴 | F major (through D minor) · 58/54/60 BPM · 4/4 | 9분 23초 (562.8초) (9:22.8) | 12.88 MB | -15.4 LUFS | -1.68 dBTP | 10.1 LU | [![Letters Tied in Blue](tracks/022-letters-tied-in-blue.mp3)](tracks/022-letters-tied-in-blue.mp3) |
+| 023 | Waiting for Spring | 봄을 기다리며 | 늦겨울 창가의 아다지오 | C major (through A minor) · 60/56/64 BPM · 4/4 | 9분 28초 (568.4초) (9:28.4) | 13.01 MB | -15.43 LUFS | -1.57 dBTP | 9.7 LU | [![Waiting for Spring](tracks/023-waiting-for-spring.mp3)](tracks/023-waiting-for-spring.mp3) |
+| 024 | Quiet Bridge at Midnight | 자정의 고요한 다리 | 자정 다리의 녹턴 | A minor → F major → C major · 54/58/60 BPM · 4/4 | 9분 30초 (569.5초) (9:29.5) | 13.04 MB | -15.37 LUFS | -1.56 dBTP | 8.8 LU | [![Quiet Bridge at Midnight](tracks/024-quiet-bridge-at-midnight.mp3)](tracks/024-quiet-bridge-at-midnight.mp3) |
+| 025 | Soft Voice of Yesterday | 어제의 다정한 목소리 | 어제의 목소리 녹턴 | D major (through B minor) · 58/54/62 BPM · 4/4 | 9분 26초 (565.8초) (9:25.8) | 12.95 MB | -15.34 LUFS | -1.77 dBTP | 8.7 LU | [![Soft Voice of Yesterday](tracks/025-soft-voice-of-yesterday.mp3)](tracks/025-soft-voice-of-yesterday.mp3) |
+| 026 | Warm Scarf on the Chair | 의자 위 따뜻한 스카프 | 겨울 창가 스카프의 녹턴 | D major (through B minor) · 60/56/62 BPM · 4/4 | 9분 23초 (563.1초) (9:23.1) | 12.89 MB | -15.46 LUFS | -1.63 dBTP | 7.7 LU | [![Warm Scarf on the Chair](tracks/026-warm-scarf-on-the-chair.mp3)](tracks/026-warm-scarf-on-the-chair.mp3) |
+| 027 | Cloudless Farewell | 구름 없는 이별 | 맑게 건네는 작별의 아다지오 | G major (through E minor) · 58/54/62 BPM · 4/4 | 9분 39초 (578.5초) (9:38.5) | 13.24 MB | -15.38 LUFS | -1.65 dBTP | 7.9 LU | [![Cloudless Farewell](tracks/027-cloudless-farewell.mp3)](tracks/027-cloudless-farewell.mp3) |
+| 028 | Stars Over the Hilltop | 언덕 위의 별 | 언덕 별빛의 녹턴 | F major (through D minor) · 60/56/62 BPM · 4/4 | 9분 40초 (580.2초) (9:40.2) | 13.28 MB | -15.39 LUFS | -1.64 dBTP | 8.9 LU | [![Stars Over the Hilltop](tracks/028-stars-over-the-hilltop.mp3)](tracks/028-stars-over-the-hilltop.mp3) |
+| 029 | One More Dance in Silence | 침묵 속 마지막 춤 한 곡 | 침묵의 왈츠 | A minor (through C major) · 64/60/62 BPM · 3/4 왈츠 | 9분 24초 (563.9초) (9:23.9) | 12.91 MB | -15.45 LUFS | -1.63 dBTP | 8.2 LU | [![One More Dance in Silence](tracks/029-one-more-dance-in-silence.mp3)](tracks/029-one-more-dance-in-silence.mp3) |
+| 030 | Dawn After Long Grief | 긴 슬픔 뒤의 새벽 | 긴 슬픔 뒤의 새벽 | C minor → E-flat major → C major · 56/58/64 BPM · 4/4 | 9분 27초 (567.3초) (9:27.3) | 12.99 MB | -15.43 LUFS | -1.66 dBTP | 8.0 LU | [![Dawn After Long Grief](tracks/030-dawn-after-long-grief.mp3)](tracks/030-dawn-after-long-grief.mp3) |
 
 - 마스터링: 3악장(각 188~198초) 무음 정리(< -45 dB, 0.1초 프리롤·0.5초 포스트롤) → 연결부 여분 꼬리 정리 → **6.0~8.0초 이퀄파워(cos/sin) 크로스페이드 2회** → two-pass `loudnorm`(I=-15.2, TP=-1.5, LRA=14) → libmp3lame 192 kbps / 48 kHz / stereo
-- 실측: **-15.49 ~ -15.27 LUFS**, True Peak **-1.71 ~ -1.56 dBTP**, LRA **7.2 ~ 9.6 LU**, 하드 클리핑 **0**, 1초 이상 무음 없음, 길이 **562.05 ~ 576.10초**, 연결부 0.5초 RMS 최저 **-37.49 dB** (목표 ≥ -38 dB 충족)
+- 실측: **-15.49 ~ -15.27 LUFS**, True Peak **-1.77 ~ -1.56 dBTP**, LRA **7.2 ~ 10.1 LU**, 하드 클리핑 **0**, 1초 이상 무음 없음, 길이 **562.05 ~ 580.20초**, 연결부 0.5초 RMS 최저 **-37.49 dB** (목표 ≥ -38 dB 충족)
 
 ### 3악장 구성 및 연결 방식
 
@@ -357,29 +366,194 @@
 - 생성 시도: 020a 1회, 020b 1회, 020c 2회
 - SHA-256: `37c11aa07fd76aa8db9ec8571742b55db453891ecee7486d4084e84ce833d22b`
 
-## 예정 트랙 (021~030, 10곡 — 제목은 임시)
+#### 021 Dusk Over the Orchard (과수원 위의 황혼) — G major (through E minor), 60/56/62 BPM, 총 9분 26초 (565.9초) · 9:25.9
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 | 사용 길이(꼬리 정리) |
+|:---:|:---:|---:|---:|---:|---:|
+| I. Gold Between the Rows | 줄 사이의 황금빛 | 60 BPM | 198.29초 | 194.30초 | 194.30초 |
+| II. Apples in the Last Light | 마지막 빛 속의 사과 | 56 BPM | 193.32초 | 190.00초 | 190.00초 |
+| III. Night Falls Softly | 밤이 조용히 내리고 | 62 BPM | 196.34초 | 193.55초 | 193.55초 |
+
+- 편성: 콘서트 그랜드 피아노(리드) + 표현력 깊은 첼로(1악장) + 표현력 깊은 첼로·실키한 바이올린(2~3악장)
+- 연결: 크로스페이드 **6.0초** ×2, 연결부 시작 188.3초 · 372.3초, 연결부 0.5초 RMS 최저 **-30.46 dB / -34.21 dB**
+- 실측: 565.85초 (9:25.9), -15.47 LUFS, True Peak -1.62 dBTP, LRA 9.1 LU, 하드 클리핑 0, 48 kHz / Stereo / 192 kbps, 13,582,124 bytes
+- 생성 시도: 021a 2회, 021b 1회, 021c 1회
+- SHA-256: `f96b634aff9327d6561ae6cbc9908e1eaf82a10cac867af8211de5cafd1b1526`
+
+#### 022 Letters Tied in Blue (파란 리본으로 묶은 편지) — F major (through D minor), 58/54/60 BPM, 총 9분 23초 (562.8초) · 9:22.8
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 | 사용 길이(꼬리 정리) |
+|:---:|:---:|---:|---:|---:|---:|
+| I. The Blue Ribbon | 파란 리본 | 58 BPM | 195.77초 | 192.30초 | 185.80초 |
+| II. Ink That Never Faded | 바래지 않은 잉크 | 54 BPM | 198.65초 | 194.55초 | 193.55초 |
+| III. The Last Page | 마지막 쪽 | 60 BPM | 198.10초 | 195.45초 | 195.45초 |
+
+- 편성: 콘서트 그랜드 피아노(리드) + 표현력 깊은 첼로(1악장) + 표현력 깊은 첼로·실키한 바이올린(2~3악장)
+- 연결: 크로스페이드 **6.0초** ×2, 연결부 시작 179.8초 · 367.35초, 연결부 0.5초 RMS 최저 **-33.71 dB / -32.86 dB**
+- 실측: 562.8초 (9:22.8), -15.4 LUFS, True Peak -1.68 dBTP, LRA 10.1 LU, 하드 클리핑 0, 48 kHz / Stereo / 192 kbps, 13,508,396 bytes
+- 생성 시도: 022a 1회, 022b 1회, 022c 1회
+- SHA-256: `560d0023ecf03e8e71d04ed8588828a04764fa56c2e3c09026aec9a219d7fdc3`
+
+#### 023 Waiting for Spring (봄을 기다리며) — C major (through A minor), 60/56/64 BPM, 총 9분 28초 (568.4초) · 9:28.4
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 | 사용 길이(꼬리 정리) |
+|:---:|:---:|---:|---:|---:|---:|
+| I. Late Winter Window | 늦겨울 창가 | 60 BPM | 200.30초 | 197.90초 | 194.90초 |
+| II. Melting Snow | 녹아내리는 눈 | 56 BPM | 200.21초 | 196.70초 | 191.70초 |
+| III. First Green | 첫 새순 | 64 BPM | 200.30초 | 197.75초 | 197.75초 |
+
+- 편성: 콘서트 그랜드 피아노(리드) + 표현력 깊은 첼로(1악장) + 표현력 깊은 첼로·실키한 바이올린(2~3악장)
+- 연결: 크로스페이드 **8.0초** ×2, 연결부 시작 186.9초 · 370.6초, 연결부 0.5초 RMS 최저 **-30.38 dB / -31.27 dB**
+- 실측: 568.35초 (9:28.4), -15.43 LUFS, True Peak -1.57 dBTP, LRA 9.7 LU, 하드 클리핑 0, 48 kHz / Stereo / 192 kbps, 13,642,028 bytes
+- 생성 시도: 023a 1회, 023b 2회, 023c 1회
+- SHA-256: `bf6e1be87f70f22f293e100c045a1125687b732820cbcfe8a1d18fbe42a2d0f5`
+
+#### 024 Quiet Bridge at Midnight (자정의 고요한 다리) — A minor → F major → C major, 54/58/60 BPM, 총 9분 30초 (569.5초) · 9:29.5
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 | 사용 길이(꼬리 정리) |
+|:---:|:---:|---:|---:|---:|---:|
+| I. Lamp on the Water | 물 위의 등불 | 54 BPM | 198.19초 | 194.15초 | 189.15초 |
+| II. Footsteps Fade | 멀어지는 발소리 | 58 BPM | 200.14초 | 197.35초 | 195.85초 |
+| III. Before Dawn | 새벽이 오기 전 | 60 BPM | 200.18초 | 196.55초 | 196.55초 |
+
+- 편성: 콘서트 그랜드 피아노(리드) + 표현력 깊은 첼로(1악장) + 표현력 깊은 첼로·실키한 바이올린(2~3악장)
+- 연결: 크로스페이드 **6.0초** ×2, 연결부 시작 183.15초 · 373.0초, 연결부 0.5초 RMS 최저 **-30.78 dB / -33.23 dB**
+- 실측: 569.55초 (9:29.5), -15.37 LUFS, True Peak -1.56 dBTP, LRA 8.8 LU, 하드 클리핑 0, 48 kHz / Stereo / 192 kbps, 13,670,828 bytes
+- 생성 시도: 024a 2회, 024b 1회, 024c 1회
+- SHA-256: `78d3377b997e9e87212ff5a0a2d213d1a51f84ddad08b7b92f715d95e9c5d2b3`
+
+#### 025 Soft Voice of Yesterday (어제의 다정한 목소리) — D major (through B minor), 58/54/62 BPM, 총 9분 26초 (565.8초) · 9:25.8
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 | 사용 길이(꼬리 정리) |
+|:---:|:---:|---:|---:|---:|---:|
+| I. A Voice in the Hallway | 복도에 남은 목소리 | 58 BPM | 199.80초 | 196.75초 | 196.75초 |
+| II. Over the Old Record | 낡은 축음기 너머로 | 54 BPM | 200.42초 | 197.45초 | 192.45초 |
+| III. Still Calling Me | 여전히 부르는 | 62 BPM | 196.34초 | 192.60초 | 192.60초 |
+
+- 편성: 콘서트 그랜드 피아노(리드) + 표현력 깊은 첼로(1악장) + 표현력 깊은 첼로·실키한 바이올린(2~3악장)
+- 연결: 크로스페이드 **8.0초** ×2, 연결부 시작 188.75초 · 373.2초, 연결부 0.5초 RMS 최저 **-32.32 dB / -30.07 dB**
+- 실측: 565.8초 (9:25.8), -15.34 LUFS, True Peak -1.77 dBTP, LRA 8.7 LU, 하드 클리핑 0, 48 kHz / Stereo / 192 kbps, 13,580,396 bytes
+- 생성 시도: 025a 1회, 025b 1회, 025c 1회
+- SHA-256: `32cdd2ec4d763a91aa07baec8fe391e591e7d7eeb6e85b511e2bcfd76d9965c2`
+
+#### 026 Warm Scarf on the Chair (의자 위 따뜻한 스카프) — D major (through B minor), 60/56/62 BPM, 총 9분 23초 (563.1초) · 9:23.1
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 | 사용 길이(꼬리 정리) |
+|:---:|:---:|---:|---:|---:|---:|
+| I. The Chair by the Window | 창가의 의자 | 60 BPM | 198.89초 | 195.65초 | 195.65초 |
+| II. Still Warm | 아직 남은 온기 | 56 BPM | 198.67초 | 194.65초 | 186.65초 |
+| III. Folded with Care | 다정하게 접어 둔 | 62 BPM | 199.97초 | 197.70초 | 196.80초 |
+
+- 편성: 콘서트 그랜드 피아노(리드) + 표현력 깊은 첼로(1악장) + 표현력 깊은 첼로·실키한 바이올린(2~3악장)
+- 연결: 크로스페이드 **8.0초** ×2, 연결부 시작 187.65초 · 366.3초, 연결부 0.5초 RMS 최저 **-34.18 dB / -33.87 dB**
+- 실측: 563.1초 (9:23.1), -15.46 LUFS, True Peak -1.63 dBTP, LRA 7.7 LU, 하드 클리핑 0, 48 kHz / Stereo / 192 kbps, 13,515,884 bytes
+- 생성 시도: 026a 1회, 026b 1회, 026c 1회
+- 비고: 3악장 시작 0.9초는 페이드인 구간 안에서 오프셋으로 조정(3악장 자체의 첫 프레이즈 숨 고르기 구간이 연결부 검수 창에 들어와, 크로스페이드 구간을 0.9초 늦춰 연결부 최저 레벨을 확보).
+- SHA-256: `4f933fb7fac2fa9dc3bf31863c1dc99dde380f1b7a16fb3808eb5bc27051a265`
+
+#### 027 Cloudless Farewell (구름 없는 이별) — G major (through E minor), 58/54/62 BPM, 총 9분 39초 (578.5초) · 9:38.5
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 | 사용 길이(꼬리 정리) |
+|:---:|:---:|---:|---:|---:|---:|
+| I. Clear Sky, Empty Road | 맑은 하늘, 텅 빈 길 | 58 BPM | 200.33초 | 197.25초 | 197.25초 |
+| II. A Hand Raised Slowly | 천천히 든 손 | 54 BPM | 199.01초 | 196.10초 | 196.10초 |
+| III. Not a Tear, Just Light | 눈물 대신 햇빛 | 62 BPM | 200.33초 | 197.20초 | 197.20초 |
+
+- 편성: 콘서트 그랜드 피아노(리드) + 표현력 깊은 첼로(1악장) + 표현력 깊은 첼로·실키한 바이올린(2~3악장)
+- 연결: 크로스페이드 **6.0초** ×2, 연결부 시작 191.25초 · 381.35초, 연결부 0.5초 RMS 최저 **-34.88 dB / -33.61 dB**
+- 실측: 578.55초 (9:38.5), -15.38 LUFS, True Peak -1.65 dBTP, LRA 7.9 LU, 하드 클리핑 0, 48 kHz / Stereo / 192 kbps, 13,886,828 bytes
+- 생성 시도: 027a 1회, 027b 2회, 027c 2회
+- SHA-256: `14d34a6f5ba7f718914f85e7d646bc5abccfc1ed25360375bbc50907922f83b3`
+
+#### 028 Stars Over the Hilltop (언덕 위의 별) — F major (through D minor), 60/56/62 BPM, 총 9분 40초 (580.2초) · 9:40.2
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 | 사용 길이(꼬리 정리) |
+|:---:|:---:|---:|---:|---:|---:|
+| I. Climbing the Quiet Hill | 조용한 언덕을 오르며 | 60 BPM | 200.09초 | 198.15초 | 198.15초 |
+| II. A Sky Full of Wishes | 소원 가득한 하늘 | 56 BPM | 200.30초 | 198.25초 | 198.25초 |
+| III. Stay Until Morning | 아침까지 곁에 | 62 BPM | 198.84초 | 195.80초 | 195.80초 |
+
+- 편성: 콘서트 그랜드 피아노(리드) + 표현력 깊은 첼로(1악장) + 표현력 깊은 첼로·실키한 바이올린(2~3악장)
+- 연결: 크로스페이드 **6.0초** ×2, 연결부 시작 192.15초 · 384.4초, 연결부 0.5초 RMS 최저 **-35.8 dB / -35.82 dB**
+- 실측: 580.2초 (9:40.2), -15.39 LUFS, True Peak -1.64 dBTP, LRA 8.9 LU, 하드 클리핑 0, 48 kHz / Stereo / 192 kbps, 13,925,996 bytes
+- 생성 시도: 028a 1회, 028b 1회, 028c 1회
+- SHA-256: `f9ec21235dca3def5155d1b5b48e95cf196510d864db7db53b780a53b09bda42`
+
+#### 029 One More Dance in Silence (침묵 속 마지막 춤 한 곡) — A minor (through C major), 64/60/62 BPM, 총 9분 24초 (563.9초) · 9:23.9
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 | 사용 길이(꼬리 정리) |
+|:---:|:---:|---:|---:|---:|---:|
+| I. A Waltz Without Music | 음악 없는 왈츠 | 64 BPM | 199.61초 | 196.65초 | 191.65초 |
+| II. Holding On Gently | 살며시 잡은 손 | 60 BPM | 198.05초 | 194.90초 | 194.90초 |
+| III. The Last Step | 마지막 한 걸음 | 62 BPM | 196.49초 | 193.30초 | 193.30초 |
+
+- 편성: 콘서트 그랜드 피아노(리드) + 표현력 깊은 첼로(1악장) + 표현력 깊은 첼로·실키한 바이올린(2~3악장)
+- 연결: 크로스페이드 **8.0초** ×2, 연결부 시작 183.65초 · 370.55초, 연결부 0.5초 RMS 최저 **-35.33 dB / -26.56 dB**
+- 실측: 563.85초 (9:23.9), -15.45 LUFS, True Peak -1.63 dBTP, LRA 8.2 LU, 하드 클리핑 0, 48 kHz / Stereo / 192 kbps, 13,533,740 bytes
+- 생성 시도: 029a 1회, 029b 1회, 029c 1회
+- SHA-256: `99d3bf1ec6c85016c11c5819a4312994c33b15324d8af27620074fc0892a222b`
+
+#### 030 Dawn After Long Grief (긴 슬픔 뒤의 새벽) — C minor → E-flat major → C major, 56/58/64 BPM, 총 9분 27초 (567.3초) · 9:27.3
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 | 사용 길이(꼬리 정리) |
+|:---:|:---:|---:|---:|---:|---:|
+| I. The Longest Night | 가장 긴 밤 | 56 BPM | 200.06초 | 196.35초 | 195.35초 |
+| II. First Light on the Sill | 창턱의 첫 새벽빛 | 58 BPM | 200.18초 | 196.45초 | 191.95초 |
+| III. Begin Again | 다시 시작 | 64 BPM | 199.46초 | 196.00초 | 196.00초 |
+
+- 편성: 콘서트 그랜드 피아노(리드) + 표현력 깊은 첼로(1악장) + 표현력 깊은 첼로·실키한 바이올린(2~3악장)
+- 연결: 크로스페이드 **8.0초** ×2, 연결부 시작 187.35초 · 371.3초, 연결부 0.5초 RMS 최저 **-34.23 dB / -34.7 dB**
+- 실측: 567.3초 (9:27.3), -15.43 LUFS, True Peak -1.66 dBTP, LRA 8.0 LU, 하드 클리핑 0, 48 kHz / Stereo / 192 kbps, 13,616,684 bytes
+- 생성 시도: 030a 1회, 030b 1회, 030c 1회
+- SHA-256: `0500518478ae6a4c6287b4238c76697601594c99760105accdcb444378e58870`
+
+## 앨범 완성 — 30/30곡 (2026-12-24)
 
 | 트랙 | 제목 (EN) | 한국어 제목 | Key |
 |:---:|---|---|---|
-| 021 | September Farewell | 구월의 작별 | B minor |
-| 022 | Paper Boats at Dusk | 황혼의 종이배 | E major |
-| 023 | When the Stars Are Listening | 별이 귀 기울일 때 | F minor |
-| 024 | Towards the Dawn | 새벽을 향해 | Db major |
-| 025 | The Sweetest Melancholy | 가장 다정한 우울 | C# minor |
-| 026 | A Promise in the Rain | 빗속의 약속 | F major |
-| 027 | Somewhere Beyond the Fog | 안개 너머 어딘가 | E minor |
-| 028 | Tenderly, Always | 언제나 다정하게 | A major |
-| 029 | The Hour Before Sunrise | 해 뜨기 한 시간 전 | Bb major |
-| 030 | The Heart Remembers | 마음은 기억한다 | C major |
+| 001 | Rain on Old Letters | 오래된 편지 위에 내리는 비 | D minor → F major |
+| 002 | Window Seat Goodbye | 창가 좌석의 작별 | E minor |
+| 003 | After the Last Train | 막차가 떠난 뒤 | C# minor → E major |
+| 004 | Letters Never Sent | 보내지 못한 편지 | D minor → F major |
+| 005 | The Piano by the Window | 창가의 피아노 | F major |
+| 006 | If Winter Comes Gently | 겨울이 조용히 온다면 | A minor → C major |
+| 007 | Echoes in the Hallway | 복도의 메아리 | C minor → E-flat major |
+| 008 | A Song for the Quiet Hours | 고요한 시간의 노래 | G major (through E minor) |
+| 009 | Autumn Bench Memory | 가을 벤치의 기억 | D major (through B minor) |
+| 010 | Quiet Harbor Dusk | 고요한 항구의 황혼 | F major (through D minor) |
+| 011 | Unspoken Promise | 말하지 못한 약속 | A minor → C major |
+| 012 | Candlelight Echoes | 촛불의 메아리 | E minor → G major |
+| 013 | First Snow on the Roof | 지붕 위 첫눈 | G major (through E minor) |
+| 014 | Farewell at Platform Four | 4번 플랫폼의 작별 | B minor → D major |
+| 015 | Fading Polaroid | 바래가는 폴라로이드 | F major (through D minor) |
+| 016 | Tea by the Rainy Glass | 비 내리는 창가의 차 한 잔 | G minor → G major (through B-flat major) |
+| 017 | Empty Music Room | 텅 빈 음악실 | A minor → A major (through D minor) |
+| 018 | Still Water Reflection | 고요한 물결의 거울 | D major (through B minor) |
+| 019 | Footsteps in the Mist | 안개 속 발자국 | F-sharp minor (through A major) |
+| 020 | Borrowed Umbrella | 빌려 쓴 우산 | G major (through E minor) |
+| 021 | Dusk Over the Orchard | 과수원 위의 황혼 | G major (through E minor) |
+| 022 | Letters Tied in Blue | 파란 리본으로 묶은 편지 | F major (through D minor) |
+| 023 | Waiting for Spring | 봄을 기다리며 | C major (through A minor) |
+| 024 | Quiet Bridge at Midnight | 자정의 고요한 다리 | A minor → F major → C major |
+| 025 | Soft Voice of Yesterday | 어제의 다정한 목소리 | D major (through B minor) |
+| 026 | Warm Scarf on the Chair | 의자 위 따뜻한 스카프 | D major (through B minor) |
+| 027 | Cloudless Farewell | 구름 없는 이별 | G major (through E minor) |
+| 028 | Stars Over the Hilltop | 언덕 위의 별 | F major (through D minor) |
+| 029 | One More Dance in Silence | 침묵 속 마지막 춤 한 곡 | A minor (through C major) |
+| 030 | Dawn After Long Grief | 긴 슬픔 뒤의 새벽 | C minor → E-flat major → C major |
+
+- 30곡 전곡 완성, 총 재생 시간 **284분 3초 (17043.2초)**, 전곡 48 kHz / Stereo / 192 kbps MP3, 실측 -15.49 ~ -15.27 LUFS, True Peak -1.77 ~ -1.56 dBTP.
 
 ## 제작 노트 (2026-12-24)
 
-- 무료 `music` CLI 총 **73회 호출**: 저장 62회, `content_blocked`(recitation, 미과금) 11회, `energy_exhausted` 0회. 유료 결제·추가 크레딧 0원, 브라우저 미사용.
+- 무료 `music` CLI 총 **108회 호출**: 저장 92회, `content_blocked`(recitation, 미과금) 16회, `energy_exhausted` 0회. 유료 결제·추가 크레딧 0원, 브라우저 미사용.
 - 1차 9악장 중 `001b`가 1회 `content_blocked` → 표현을 바꿔 재생성 성공. 연결부 여백을 줄이기 위해 `003a`·`003b`는 v2를 추가 생성해 채택(`001a_v2`는 `content_blocked` 미과금 → 기존 `001a` 유지).
 - 2차 배치(2026-12-24 07:10~07:15): `004 Letters Never Sent` 3악장 각 1회 호출로 완성 — 4/30곡.
 - 3차·4차 배치(2026-12-24 23:20~): `005`~`008` 4곡(12악장) 완성 — 8/30곡. 007b·008c는 `content_blocked`(미과금) 후 문구를 순화해 재생성.
 - 5~6차 배치 `009`~`014` 6곡(18악장): 병렬 생성분(20회 호출, 013a·013c `content_blocked` 후 재시도 성공)을 트리밍·이퀄파워 크로스페이드·two-pass loudnorm으로 조립 — 14/30곡. 009는 2악장이 3/4박자 왈츠(`Falling Leaves Waltz`).
 - 7~10차 배치 `015`~`020` 6곡(18악장): 병렬 생성분(23회 호출, 016b·017b·019b·020c `content_blocked` 후 표현을 바꿔 재시도 성공)을 같은 규격으로 조립 — 20/30곡. 016b·017b·019b·020c는 재시도 과정에서 제목·조성이 일부 순화·변경되어 최종 프롬프트 기준으로 수록했습니다.
+- 11~12차 배치 `021`~`025` 5곡(15악장): 병렬 생성분(18회 호출, 021a·023b·024a `content_blocked` 후 soft retry 1회로 성공)을 같은 규격으로 조립 — 25/30곡.
+- 13~15차 배치 `026`~`030` 5곡(15악장): 병렬 생성분(17회 호출, 027b·027c `content_blocked` 후 문구를 다듬어 재시도 성공)을 같은 규격으로 조립 — **30/30곡 완주**. 029는 3악장 모두 3/4박자 왈츠(`One More Dance in Silence`). 026은 3악장 첫 프레이즈 끝의 자연스러운 숨 고르기 구간이 연결부 검수 창에 들어와, 크로스페이드 구간을 0.9초 늦춘 헤드 오프셋으로 연결부 최저 레벨을 확보했습니다.
 - 연결부는 4초 트라이앵글 대신 **이퀄파워(cos/sin) 크로스페이드(6.0~8.0초)**를 적용하고, 악장이 자연히 잦아드는 꼬리는 필요한 만큼만 정리해 연결부 최저 레벨을 -38 dB 이상으로 맞췄습니다.
 - 기존 앨범 폴더는 수정하지 않았습니다.
 
