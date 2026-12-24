@@ -15,15 +15,15 @@
 - 장르: New Age Piano / Classical Piano / Instrumental Piano · 서브장르: Modern Classical, Neo-Classical, Nocturne, Adagio, Elegy, Emotional Piano
 - 모든 곡은 무료 **`music` CLI**(media-generation)로 생성했습니다 — 유료 결제·추가 크레딧 없음 ($0.00, 브라우저 미사용).
 
-## 앨범 현황 (2026-12-24, **4/30곡 완성 — 1·2차 배치 001~004**)
+## 앨범 현황 (2026-12-24, **8/30곡 완성 — 1~4차 배치 001~008**)
 
 | 항목 | 내용 |
 |:---:|---|
 | 앨범명 | Emotional Piano 30 — Heart-Touching Emotional Piano |
 | 총 트랙 | 30곡 (전곡 약 9~10분대 3악장 서정 클래식) |
-| 완성 트랙 | **4곡 (4/30)** — 1·2차 배치 001~004 |
-| 예정 트랙 | **26곡** (005~030) |
-| 완성 트랙 재생 시간 | 37분 58초 (2278.4초) |
+| 완성 트랙 | **8곡 (8/30)** — 1~4차 배치 001~008 |
+| 예정 트랙 | **22곡** (009~030) |
+| 완성 트랙 재생 시간 | 76분 0초 (4560.2초) |
 | 완성 시 전체 예상 재생 시간 | 약 285분 (30곡 × 약 9분 30초) |
 | 보컬 | 없음 (전곡 연주곡) |
 | Explicit | No |
@@ -42,9 +42,9 @@
 
 | 분류 | 설명 | 곡 수 | 완성 | 트랙 번호 | 길이 | 템포 |
 |:---:|---|---:|:---:|---|---|---|
-| **Emotional Piano** (감성 피아노 서정 클래식) | 깊이 감동적이고 마음을 울리는 서정 솔로 콘서트 그랜드 피아노가 주인공. 감정이 깊어지는 대목에서만 은은하고 절제된 첼로·바이올린·스트링 패드가 감싼다. 1회 생성 상한(약 5분) 때문에 같은 조성의 3악장을 만들어 이퀄파워 크로스페이드로 유기적으로 연결. | 30곡 | 4곡 (001~004) | 001~030 | 9:30~9:50 | 52~66 BPM |
+| **Emotional Piano** (감성 피아노 서정 클래식) | 깊이 감동적이고 마음을 울리는 서정 솔로 콘서트 그랜드 피아노가 주인공. 감정이 깊어지는 대목에서만 은은하고 절제된 첼로·바이올린·스트링 패드가 감싼다. 1회 생성 상한(약 5분) 때문에 같은 조성의 3악장을 만들어 이퀄파워 크로스페이드로 유기적으로 연결. | 30곡 | 8곡 (001~008) | 001~030 | 9:30~9:50 | 52~66 BPM |
 
-## 완성 트랙 (4곡) — 실측 (1·2차 배치 001~004)
+## 완성 트랙 (8곡) — 실측 (1~4차 배치 001~008)
 
 | 트랙 | 제목 (EN) | 한국어 제목 | 하위 무드 | Key · 템포 | 길이 | 용량 | Loudness | True Peak | LRA | 파일 |
 |:---:|---|---|---|---|---:|---:|---:|---:|---:|---|
@@ -52,9 +52,13 @@
 | 002 | Window Seat Goodbye | 창가 좌석의 작별 | 창가 좌석의 작별 | E minor · 58/62/56 BPM · 4/4 | 9분 34초 (573.9초) (9:33.9) | 13.14 MB | -15.44 LUFS | -1.56 dBTP | 8.50 LU | [![Window Seat Goodbye](tracks/002-window-seat-goodbye.mp3)](tracks/002-window-seat-goodbye.mp3) |
 | 003 | After the Last Train | 막차가 떠난 뒤 | 막차가 떠난 밤의 아다지오 | C# minor → E major · 54/58/52 BPM · 4/4 | 9분 29초 (568.6초) (9:28.6) | 13.02 MB | -15.40 LUFS | -1.63 dBTP | 8.10 LU | [![After the Last Train](tracks/003-after-the-last-train.mp3)](tracks/003-after-the-last-train.mp3) |
 | 004 | Letters Never Sent | 보내지 못한 편지 | 보내지 못한 편지의 녹턴 | D minor → F major · 60/64/58 BPM · 4/4 | 9분 30초 (570.0초) (9:30.0) | 13.05 MB | -15.49 LUFS | -1.59 dBTP | 8.20 LU | [![Letters Never Sent](tracks/004-letters-never-sent.mp3)](tracks/004-letters-never-sent.mp3) |
+| 005 | The Piano by the Window | 창가의 피아노 | 창가의 피아노 녹턴 | F major · 62/68/60 BPM · 4/4 | 9분 26초 (566.4초) (9:26.4) | 12.96 MB | -15.42 LUFS | -1.59 dBTP | 8.10 LU | [![The Piano by the Window](tracks/005-the-piano-by-the-window.mp3)](tracks/005-the-piano-by-the-window.mp3) |
+| 006 | If Winter Comes Gently | 겨울이 조용히 온다면 | 창가의 첫눈 아다지오 | A minor → C major · 56/60/54 BPM · 4/4 | 9분 36초 (576.1초) (9:36.1) | 13.19 MB | -15.46 LUFS | -1.65 dBTP | 9.20 LU | [![If Winter Comes Gently](tracks/006-if-winter-comes-gently.mp3)](tracks/006-if-winter-comes-gently.mp3) |
+| 007 | Echoes in the Hallway | 복도의 메아리 | 열린 문 너머 밤의 아다지오 | C minor → E-flat major · 58/62/54 BPM · 4/4 | 9분 24초 (563.5초) (9:23.5) | 12.90 MB | -15.31 LUFS | -1.71 dBTP | 8.50 LU | [![Echoes in the Hallway](tracks/007-echoes-in-the-hallway.mp3)](tracks/007-echoes-in-the-hallway.mp3) |
+| 008 | A Song for the Quiet Hours | 고요한 시간의 노래 | 집이 잠든 시간의 녹턴 | G major (through E minor) · 58/62/56 BPM · 4/4 | 9분 36초 (575.8초) (9:35.8) | 13.18 MB | -15.43 LUFS | -1.63 dBTP | 9.10 LU | [![A Song for the Quiet Hours](tracks/008-a-song-for-the-quiet-hours.mp3)](tracks/008-a-song-for-the-quiet-hours.mp3) |
 
 - 마스터링: 3악장(각 192~201초) 무음 정리(< -45 dB, 0.1초 프리롤·0.5초 포스트롤) → 연결부 여분 꼬리 정리 → **6.0~8.0초 이퀄파워(cos/sin) 크로스페이드 2회** → two-pass `loudnorm`(I=-15.2, TP=-1.5, LRA=14) → libmp3lame 192 kbps / 48 kHz / stereo
-- 실측: **-15.49 ~ -15.40 LUFS**, True Peak **-1.63 ~ -1.56 dBTP**, LRA **8.1 ~ 9.1 LU**, 하드 클리핑 **0**, 1초 이상 무음 없음, 연결부 0.5초 RMS 최저 **-35.97 dB** (목표 ≥ -38 dB 충족)
+- 실측: **-15.49 ~ -15.31 LUFS**, True Peak **-1.71 ~ -1.56 dBTP**, LRA **8.1 ~ 9.2 LU**, 하드 클리핑 **0**, 1초 이상 무음 없음, 연결부 0.5초 RMS 최저 **-35.97 dB** (목표 ≥ -38 dB 충족)
 
 ### 3악장 구성 및 연결 방식
 
@@ -116,14 +120,66 @@
 - 생성 시도: 004a 1회, 004b 1회, 004c 1회
 - SHA-256: `07cbe9b013f3a439138863b1e997fdeaee64e553571ad7ba50e5471043e61d02`
 
-## 예정 트랙 (005~030, 26곡 — 제목은 임시)
+#### 005 The Piano by the Window (창가의 피아노) — F major, 62/68/60 BPM, 총 9분 26초 (566.4초) · 9:26.4
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 | 사용 길이(꼬리 정리) |
+|:---:|:---:|---:|---:|---:|---:|
+| I. Morning Light on the Keys | 건반 위 아침 햇살 | 62 BPM | 198.89초 | 195.80초 | 188.30초 |
+| II. The Room That Still Sings | 아직 노래하는 방 | 68 BPM | 200.09초 | 197.70초 | 195.20초 |
+| III. The Seat You Left | 네가 앉던 자리 | 60 BPM | 199.92초 | 195.85초 | 195.85초 |
+
+- 편성: 콘서트 그랜드 피아노(리드) + 따뜻한 스트링 패드(1악장) + 실키한 바이올린·표현력 깊은 첼로(2악장) + 표현력 깊은 첼로·실키한 바이올린·스트링 패드(3악장)
+- 연결: 크로스페이드 **6.5초** ×2, 연결부 시작 181.8초 · 370.5초, 연결부 0.5초 RMS 최저 **-25.82 dB / -25.54 dB**
+- 실측: 566.35초 (9:26.4), -15.42 LUFS, True Peak -1.59 dBTP, LRA 8.10 LU, 하드 클리핑 0, 48 kHz / Stereo / 192 kbps, 13,593,644 bytes
+- 생성 시도: 005a 1회, 005b 1회, 005c 1회
+- SHA-256: `ec34e5bbfc4af2358b1f330314d35f3ad6f6318fdd50b9651de0c40fec031aa0`
+
+#### 006 If Winter Comes Gently (겨울이 조용히 온다면) — A minor → C major, 56/60/54 BPM, 총 9분 36초 (576.1초) · 9:36.1
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 | 사용 길이(꼬리 정리) |
+|:---:|:---:|---:|---:|---:|---:|
+| I. First Snow at the Window | 창가의 첫눈 | 56 BPM | 198.82초 | 195.25초 | 194.25초 |
+| II. Warm Hands in the Cold | 추위 속 따뜻한 손 | 60 BPM | 200.18초 | 197.80초 | 196.80초 |
+| III. Spring, Waiting Quietly | 조용히 기다리는 봄 | 54 BPM | 199.92초 | 197.05초 | 197.05초 |
+
+- 편성: 콘서트 그랜드 피아노(리드) + 따뜻한 스트링 패드(1악장) + 표현력 깊은 첼로·실키한 바이올린(2악장) + 따뜻한 스트링 패드·실키한 바이올린(3악장)
+- 연결: 크로스페이드 **6.0초** ×2, 연결부 시작 188.25초 · 379.05초, 연결부 0.5초 RMS 최저 **-34.72 dB / -31.82 dB**
+- 실측: 576.1초 (9:36.1), -15.46 LUFS, True Peak -1.65 dBTP, LRA 9.20 LU, 하드 클리핑 0, 48 kHz / Stereo / 192 kbps, 13,828,076 bytes
+- 생성 시도: 006a 1회, 006b 1회, 006c 1회
+- SHA-256: `5f85354b54293f24768ebca8d1ab6f233a2615740cfdf22fd960dbc138c7406e`
+
+#### 007 Echoes in the Hallway (복도의 메아리) — C minor → E-flat major, 58/62/54 BPM, 총 9분 24초 (563.5초) · 9:23.5
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 | 사용 길이(꼬리 정리) |
+|:---:|:---:|---:|---:|---:|---:|
+| I. The Door Left Open | 열린 채 남은 문 | 58 BPM | 198.29초 | 195.00초 | 187.50초 |
+| II. Footsteps Fading Away | 저편으로 멀어지는 발걸음 | 62 BPM | 199.94초 | 195.85초 | 195.85초 |
+| III. What the House Remembers | 집이 기억하는 것 | 54 BPM | 198.94초 | 196.15초 | 196.15초 |
+
+- 편성: 콘서트 그랜드 피아노(성긴 듯 섬세한 솔로 리드) + 따뜻한 스트링 패드(1악장) + 표현력 깊은 첼로(2악장) + 따뜻한 스트링 패드·실키한 바이올린(3악장)
+- 연결: 크로스페이드 **8.0초** ×2, 연결부 시작 179.5초 · 367.35초, 연결부 0.5초 RMS 최저 **-29.2 dB / -29.16 dB**
+- 실측: 563.5초 (9:23.5), -15.31 LUFS, True Peak -1.71 dBTP, LRA 8.50 LU, 하드 클리핑 0, 48 kHz / Stereo / 192 kbps, 13,525,676 bytes
+- 생성 시도: 007a 1회, 007b 2회, 007c 1회
+- SHA-256: `5171b7587c8f09a59dfa325c28383fab807601b58622b6c7eef104c790bd3dab`
+
+#### 008 A Song for the Quiet Hours (고요한 시간의 노래) — G major (through E minor), 58/62/56 BPM, 총 9분 36초 (575.8초) · 9:35.8
+
+| 악장 | 한국어 | 템포 | 원본 생성 길이 | 무음 정리 후 | 사용 길이(꼬리 정리) |
+|:---:|:---:|---:|---:|---:|---:|
+| I. When the House Falls Asleep | 집이 잠든 시간 | 58 BPM | 200.42초 | 196.70초 | 196.70초 |
+| II. The Lamp Still Glowing | 아직 켜진 등불 | 62 BPM | 198.67초 | 193.85초 | 193.85초 |
+| III. A Song for the Quiet Hours | 고요한 시간의 노래 | 56 BPM | 200.30초 | 197.25초 | 197.25초 |
+
+- 편성: 콘서트 그랜드 피아노(리드) + 따뜻한 스트링 패드(1악장) + 실키한 바이올린·표현력 깊은 첼로(2악장) + 표현력 깊은 첼로·실키한 바이올린·스트링 패드(3악장)
+- 연결: 크로스페이드 **6.0초** ×2, 연결부 시작 190.7초 · 378.55초, 연결부 0.5초 RMS 최저 **-32.08 dB / -33.57 dB**
+- 실측: 575.8초 (9:35.8), -15.43 LUFS, True Peak -1.63 dBTP, LRA 9.10 LU, 하드 클리핑 0, 48 kHz / Stereo / 192 kbps, 13,820,588 bytes
+- 생성 시도: 008a 1회, 008b 1회, 008c 2회
+- SHA-256: `04000672385960b821a571257fa0918593cc70a619859badd09064fa985c9b08`
+
+## 예정 트랙 (009~030, 22곡 — 제목은 임시)
 
 | 트랙 | 제목 (EN) | 한국어 제목 | Key |
 |:---:|---|---|---|
-| 005 | The Piano by the Window | 창가의 피아노 | F major |
-| 006 | If Winter Comes Gently | 겨울이 조용히 온다면 | A minor |
-| 007 | Echoes in the Hallway | 복도의 메아리 | C minor |
-| 008 | A Song for the Quiet Hours | 고요한 시간의 노래 | G major |
 | 009 | Where the River Remembers | 강이 기억하는 곳 | E minor |
 | 010 | Old Photographs | 오래된 사진들 | Bb major |
 | 011 | Snowfall Lullaby | 눈 내리는 자장가 | D major |
@@ -149,9 +205,10 @@
 
 ## 제작 노트 (2026-12-24)
 
-- 무료 `music` CLI 총 **16회 호출**: 저장 14회, `content_blocked`(recitation, 미과금) 2회, `energy_exhausted` 0회. 유료 결제·추가 크레딧 0원, 브라우저 미사용.
+- 무료 `music` CLI 총 **30회 호출**: 저장 26회, `content_blocked`(recitation, 미과금) 4회, `energy_exhausted` 0회. 유료 결제·추가 크레딧 0원, 브라우저 미사용.
 - 1차 9악장 중 `001b`가 1회 `content_blocked` → 표현을 바꿔 재생성 성공. 연결부 여백을 줄이기 위해 `003a`·`003b`는 v2를 추가 생성해 채택(`001a_v2`는 `content_blocked` 미과금 → 기존 `001a` 유지).
-- 2차 배치(2026-12-24 07:10~07:15): `004 Letters Never Sent` 3악장(`004a`·`004b`·`004c`) 각 1회 호출로 완성 — 004 추가(4/30곡). 사용량 절약을 위해 005~007은 12:00 KST 이후로 연기했습니다.
+- 2차 배치(2026-12-24 07:10~07:15): `004 Letters Never Sent` 3악장(`004a`·`004b`·`004c`) 각 1회 호출로 완성 — 004 추가(4/30곡).
+- 3차 배치(2026-12-24 23:20~): `005 The Piano by the Window`·`006 If Winter Comes Gently`·`007 Echoes in the Hallway`·`008 A Song for the Quiet Hours` 4곡(12악장)을 완성 — 8/30곡. 007b·008c는 `content_blocked`(미과금) 후 문구를 순화해 재생성했습니다.
 - 연결부는 4초 트라이앵글 대신 **이퀄파워(cos/sin) 크로스페이드(6.0~8.0초)**를 적용하고, 악장이 자연히 잦아드는 꼬리는 필요한 만큼만 정리해 연결부 최저 레벨을 -38 dB 이상으로 맞췄습니다.
 - 기존 앨범 폴더는 수정하지 않았습니다.
 
