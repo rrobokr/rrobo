@@ -43,10 +43,10 @@
    "emotional-piano (30곡, 약 9~10분대 3악장 서정 클래식)"
   ],
   "total_tracks": 30,
-  "completed_tracks": 8,
-  "planned_tracks": 22,
-  "completed_duration_sec": 4560.2,
-  "completed_duration_display": "76분 0초 (4560.2초)",
+  "completed_tracks": 20,
+  "planned_tracks": 10,
+  "completed_duration_sec": 11357.85,
+  "completed_duration_display": "189분 18초 (11357.85초)",
   "estimated_full_album_minutes": 285,
   "instrumental": true,
   "explicit": false,
@@ -73,7 +73,7 @@
    "감성적인 피아노곡 30곡 해야겠어 마음을 울리는",
    "영어 제목으로 해도되"
   ],
-  "progress_note": "2026-12-24 1차 배치 001~003, 2차 004에 이어 3차 배치 005~008(The Piano by the Window, If Winter Comes Gently, Echoes in the Hallway, A Song for the Quiet Hours) 추가 완성 — 8/30곡. 다음 배치: 009~012 예정."
+  "progress_note": "2026-12-24 1차 배치 001~003, 2차 004, 3차 005~006, 4차 007~008에 이어 5~10차 배치 009~020(Autumn Bench Memory, Quiet Harbor Dusk, Unspoken Promise, Candlelight Echoes, First Snow on the Roof, Farewell at Platform Four, Fading Polaroid, Tea by the Rainy Glass, Empty Music Room, Still Water Reflection, Footsteps in the Mist, Borrowed Umbrella) 추가 완성 — 20/30곡. 다음 배치: 021~025 원음 생성 완료 후 조립 예정."
  },
  "categories": [
   {
@@ -121,12 +121,24 @@
     "005",
     "006",
     "007",
-    "008"
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020"
    ],
    "target_length": "9:30~9:50 (약 9분 30초~10분대, 3악장 모음곡)",
    "bpm_range": [
     52,
-    66
+    68
    ],
    "keys": [
     "D minor → F major",
@@ -135,7 +147,14 @@
     "F major",
     "A minor → C major",
     "C minor → E-flat major",
-    "G major (through E minor)"
+    "G major (through E minor)",
+    "D major (through B minor)",
+    "F major (through D minor)",
+    "E minor → G major",
+    "B minor → D major",
+    "G minor → G major (through B-flat major)",
+    "A minor → A major (through D minor)",
+    "F-sharp minor (through A major)"
    ],
    "character": "깊이 감동적이고 마음을 울리는 서정 솔로 콘서트 그랜드 피아노가 확실한 주인공. 감정을 더 깊게 하는 대목에서만 은은하고 절제된 첼로·바이올린·따뜻한 스트링 패드가 살짝 감싼다. 1회 생성 상한(약 5분) 때문에 같은 조성의 3악장을 만들어 6~8초 이퀄파워 크로스페이드로 유기적으로 연결.",
    "sub_moods": [
@@ -147,18 +166,18 @@
     "창가의 첫눈 아다지오",
     "열린 문 너머 밤의 아다지오",
     "집이 잠든 시간의 녹턴",
-    "강이 기억하는 곳",
-    "오래된 사진들",
-    "눈 내리는 자장가",
-    "머나먼 귀갓길",
-    "빈 거리의 달빛",
-    "어제에게 보내는 편지",
-    "두 심장 박동 사이",
-    "비 갠 뒤의 정원",
-    "속삭이는 피아노",
-    "가을의 마지막 왈츠",
-    "호숫가 벤치",
-    "지친 마음을 위한 자장가",
+    "낙엽 지는 벤치의 녹턴",
+    "항구 황혼의 녹턴",
+    "말하지 못한 약속의 아다지오",
+    "촛불 흔들리는 밤의 녹턴",
+    "지붕 위 첫눈의 아다지오",
+    "4번 플랫폼의 작별",
+    "바래가는 폴라로이드 녹턴",
+    "비 내리는 창가의 아다지오",
+    "텅 빈 음악실의 아다지오",
+    "고요한 물결의 녹턴",
+    "안개 속 발자국의 아다지오",
+    "빌려 쓴 우산의 녹턴",
     "구월의 작별",
     "황혼의 종이배",
     "별이 귀 기울일 때",
@@ -187,8 +206,8 @@
   "hard_clipping_max": 0,
   "max_unintended_silence_sec": 1.0,
   "long_track_seam_check": "악장 연결부(크로스페이드 구간) 앞뒤의 0.5초 RMS가 -38 dB 아래로 떨어지지 않을 것",
-  "normalization_method": "3 movements → trim(< -45 dB) → 필요 시 꼬리 여분 정리 → 2× 이퀄파워(cos/sin) 크로스페이드(6.0~8.0초) → two-pass loudnorm (I=-15.2, TP=-1.5, LRA=14) → libmp3lame 192 kbps 48 kHz stereo; 실측 -15.49 ~ -15.31 LUFS",
-  "verified_batches": "001~004: 실측 LUFS -15.49 ~ -15.31, True Peak -1.71 ~ -1.56 dBTP, LRA 8.1 ~ 9.2 LU, 하드 클리핑 0, 1초 이상 무음 없음, 연결부 0.5초 RMS 최저 -35.97 dB (≥ -38 dB)."
+  "normalization_method": "3 movements → trim(< -45 dB) → 필요 시 꼬리 여분 정리 → 2× 이퀄파워(cos/sin) 크로스페이드(6.0~8.0초) → two-pass loudnorm (I=-15.2, TP=-1.5, LRA=14) → libmp3lame 192 kbps 48 kHz stereo; 실측 -15.49 ~ -15.27 LUFS",
+  "verified_batches": "001~020: 실측 LUFS -15.49 ~ -15.27, True Peak -1.71 ~ -1.56 dBTP, LRA 7.2 ~ 9.6 LU, 하드 클리핑 0, 1초 이상 무음 없음, 길이 562.05 ~ 576.10초, 연결부 0.5초 RMS 최저 -37.49 dB (≥ -38 dB)."
  },
  "generation_method": {
   "cli": "music (free CLI, media-generation skill)",
@@ -196,11 +215,11 @@
   "note": "skill reference: 'A length named in the prompt is followed, up to about five minutes.' 10분대 곡은 3악장(각 197~200초)을 각각 생성해 이퀄파워 크로스페이드로 연결.",
   "paid_credit_used": false,
   "calls": {
-   "total": 30,
-   "saved": 26,
-   "content_blocked_not_charged": 4,
+   "total": 73,
+   "saved": 62,
+   "content_blocked_not_charged": 11,
    "energy_exhausted": 0,
-   "detail": "1차 9악장: 001b content_blocked(recitation, 미과금) 1회 → 표현을 바꿔 재생성 성공. 001a·003a·003b는 연결부 여백을 줄이기 위해 v2를 추가 생성(003a_v2·003b_v2 채택, 001a_v2는 content_blocked 미과금 → 기존 001a 유지). 2차 004 3악장(004a·004b·004c): 각 1회 호출 모두 성공(content_blocked 0, energy_exhausted 0). 3차 005~008 12악장: 14회 호출 중 12회 저장, 007b·008c가 content_blocked(recitation, 미과금) → 문구를 순화해 1회씩 재시도해 성공, energy_exhausted 0."
+   "detail": "1차 9악장: 001b content_blocked(recitation, 미과금) 1회 → 표현을 바꿔 재생성 성공. 001a·003a·003b는 연결부 여백을 줄이기 위해 v2를 추가 생성(003a_v2·003b_v2 채택, 001a_v2는 content_blocked 미과금 → 기존 001a 유지). 2차 004 3악장: 각 1회 호출 모두 성공. 3차·4차 005~008 12악장: 14회 호출 중 12회 저장, 007b·008c content_blocked(미과금) → 문구 순화 후 1회씩 재시도 성공. 5~6차(병렬 생성) 009~014 18악장: 20회 호출 중 18회 저장, 013a·013c content_blocked(미과금) → 문구 순화 후 재시도 성공. 7~10차(병렬 생성) 015~020 18악장: 23회 호출 중 18회 저장, 016b·017b(2회)·019b·020c content_blocked(미과금) → 표현을 바꿔 재시도해 모두 성공. energy_exhausted 0."
   }
  },
  "naming_rule": "{number}-{kebab-case-title-en}.mp3",
@@ -228,7 +247,43 @@
   "007c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노 솔로. 조용하고 깊이 감동적인 밤의 창작 클래식 아다지오 모음곡 3악장 '집이 기억하는 것'. 1악장과 같은 피아노 음색, C minor(다단조)에서 E-flat major(내림마장조)로 따뜻하게 풀리는 피날레. 아주 느린 약 54 BPM, 4/4. 1악장 주제가 부드럽게 되살아나 다정하게 전개되고, 은은한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 맑고 투명하고 따뜻한 콘서트 그랜드 피아노 솔로에, 따뜻한 스트링 패드와 실키한 바이올린이 아주 은은하고 절제된 선율로 살짝 감싼다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며, 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 마지막은 길고 평화로운 잔향 속에 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도.",
   "008a": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 녹턴 모음곡 1악장 '집이 잠든 시간'. 늦은 밤 불을 하나씩 끄고 고요해진 집 안, 창밖의 별빛 아래 마음이 천천히 가라앉는 평온하고 다정한 시작. G major(사장조), 약 58 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, 따뜻한 스트링 패드가 아주 은은하고 여리게 공간을 채우며 감싼다. 스트링은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며, 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도.",
   "008b": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 녹턴 모음곡 2악장 '아직 켜진 등불'. 1악장과 이어지는 같은 피아노 음색. 고요한 밤 거실에 아직 꺼지지 않은 작은 등불처럼, 마음 한켠이 따뜻하게 차오르며 잔잔히 고조되는 흐름. G major(사장조)에서 E minor(마단조)를 스치며 다시 G major로 돌아오는, 약 62 BPM, 4/4. 곡의 시작부터 부드러운 피아노 선율이 여리지만 또렷하게 시작되고, 중간에 긴 정적 없이 잔잔하게 이어지는 유려한 왼손 아르페지오와 노래하듯 흐르는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, 실키한 레가토의 바이올린과 표현력 깊은 첼로가 따뜻하고 부드러운 긴 선율로 은은하게 어우러진다. 현악은 강하지 않고 절제된 감정으로 피아노를 받쳐 줄 뿐이며, 피아노가 확실히 주인공이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도.",
-  "008c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 녹턴 모음곡 3악장 '고요히 흐르는 노래'. 1악장과 같은 피아노 음색, G major(사장조)로 평온하게 머무는 피날레. 아주 느린 약 56 BPM, 4/4. 1악장의 선율이 부드럽게 다시 떠오르며 노래하듯 이어지고, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, 표현력 깊은 첼로와 실키한 바이올린, 따뜻한 스트링 패드가 아주 은은하고 절제된 선율로만 살짝 감싸 준다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며, 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 마지막은 길고 평화로운 잔향 속에 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도."
+  "008c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 녹턴 모음곡 3악장 '고요히 흐르는 노래'. 1악장과 같은 피아노 음색, G major(사장조)로 평온하게 머무는 피날레. 아주 느린 약 56 BPM, 4/4. 1악장의 선율이 부드럽게 다시 떠오르며 노래하듯 이어지고, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, 표현력 깊은 첼로와 실키한 바이올린, 따뜻한 스트링 패드가 아주 은은하고 절제된 선율로만 살짝 감싸 준다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며, 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 마지막은 길고 평화로운 잔향 속에 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도.",
+  "009a": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Autumn Bench Memory'(가을 벤치의 기억). 1악장 'The Bench in October (10월의 벤치)'. D major(라장조), 약 58 BPM, 4/4. 가을 오후 공원의 나무 벤치에 앉아 황금빛 낙엽 사이로 스며드는 부드러운 햇살을 바라보는 다정하고 잔잔한 시작. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 감정을 절제한 차분한 전개. 피아노가 선명하게 앞에 있고, 따뜻한 스트링 패드가 아주 은은하고 여리게 공간을 채우며 감싼다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+  "009b": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Autumn Bench Memory'(가을 벤치의 기억). 2악장 'Falling Leaves Waltz (낙엽의 왈츠)'. 1악장과 이어지는 같은 피아노 음색. D major(라장조)에서 B minor(나단조)를 살짝 스치며 다시 D major로 돌아오는, 약 66 BPM, 3/4. 낙엽이 한 잎 두 잎 왈츠처럼 떨어지는 유려한 흐름. 곡의 시작부터 부드러운 피아노 선율이 여리지만 또렷하게 시작되고, 중간에 긴 정적 없이 잔잔하게 이어지는 왼손 아르페지오와 노래하는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림. 표현력 깊은 첼로가 따뜻하고 애틋한 긴 선율로 부드럽게 스웰하며 감싸 주고, 실키한 바이올린이 아주 은은하게 빛을 더한다. 현악은 강하지 않고 절제된 감정으로 피아노를 받쳐 줄 뿐이며 피아노가 확실히 주인공이다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+  "009c": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Autumn Bench Memory'(가을 벤치의 기억). 3악장 'What Autumn Kept (가을이 남긴 것)'. 1악장과 같은 피아노 음색, D major(라장조)로 평온하게 머무는 피날레. 아주 느린 약 56 BPM, 4/4. 1악장의 선율이 부드럽게 다시 떠오르며 노래하듯 이어지고, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 표현력 깊은 첼로와 실키한 바이올린, 따뜻한 스트링 패드가 아주 은은하고 절제된 선율로만 살짝 감싸 준다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+  "010a": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Quiet Harbor Dusk'(고요한 항구의 황혼). 1악장 'Amber Tide (호박빛 물결)'. F major(바장조), 약 60 BPM, 4/4. 해 질 녘 고요한 항구, 호박빛 노을이 잔잔한 물결 위에 내려앉는 평온하고 따뜻한 시작. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 감정을 절제한 차분한 전개. 피아노가 선명하게 앞에 있고, 따뜻한 스트링 패드가 아주 은은하고 여리게 공간을 채우며 감싼다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+  "010b": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Quiet Harbor Dusk'(고요한 항구의 황혼). 2악장 'Lanterns on the Pier (부두의 등불)'. 1악장과 이어지는 같은 피아노 음색. F major(바장조)에서 D minor(라단조)를 스치며 다시 F major로 돌아오는, 약 64 BPM, 4/4. 해가 저물며 부두를 따라 하나둘 켜지는 등불처럼 마음이 잔잔히 차오르는 흐름. 곡의 시작부터 부드러운 피아노 선율이 여리지만 또렷하게 시작되고, 중간에 긴 정적 없이 잔잔하게 이어지는 유려한 왼손 아르페지오와 노래하는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림. 표현력 깊은 첼로가 따뜻하고 부드러운 긴 선율로 은은하게 어우러지고, 실키한 바이올린이 아주 은은하게 빛을 더한다. 현악은 강하지 않고 절제된 감정으로 피아노를 받쳐 줄 뿐이며 피아노가 확실히 주인공이다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+  "010c": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Quiet Harbor Dusk'(고요한 항구의 황혼). 3악장 'Harbor Lullaby (항구의 자장가)'. 1악장과 같은 피아노 음색, F major(바장조)로 평온하게 머무는 피날레. 아주 느린 약 56 BPM, 4/4. 1악장의 선율이 부드럽게 다시 떠오르며 노래하듯 이어지고, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 표현력 깊은 첼로와 실키한 바이올린, 따뜻한 스트링 패드가 아주 은은하고 절제된 선율로만 살짝 감싸 준다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+  "011a": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Unspoken Promise'(말하지 못한 약속). 1악장 'Words Held Back (삼켜 버린 말)'. A minor(가단조), 약 58 BPM, 4/4. 하고 싶은 말을 삼킨 채 조용히 앉아 있는 듯한 애틋하고 절제된 시작. 성긴 듯 여백이 많은 섬세한 피아노, 낮고 부드러운 왼손 아르페지오와 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 피아노가 선명하게 앞에 있고, 따뜻한 스트링 패드가 아주 은은하고 여리게 공간을 채우며 감싼다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+  "011b": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Unspoken Promise'(말하지 못한 약속). 2악장 'A Promise in Silence (침묵 속 약속)'. 1악장과 이어지는 같은 피아노 음색. A minor(가단조)에서 C major(다장조)로 부드럽게 열리는, 약 62 BPM, 4/4. 말없이 나눈 약속처럼 가슴이 서서히 따뜻하게 차오르는 은은한 감정의 고조. 곡의 시작부터 부드러운 피아노 선율이 여리지만 또렷하게 시작되고, 중간에 긴 정적 없이 잔잔하게 이어지는 유려한 왼손 아르페지오와 노래하는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림. 표현력 깊은 첼로가 따뜻하고 애절한 긴 선율로 부드럽게 스웰하며 감싸 주며, 실키한 바이올린이 아주 은은하게 빛을 더한다. 현악은 강하지 않고 절제된 감정으로 피아노를 받쳐 줄 뿐이며 피아노가 확실히 주인공이다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+  "011c": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Unspoken Promise'(말하지 못한 약속). 3악장 'When You Return (돌아오는 날에)'. 1악장과 같은 피아노 음색, C major(다장조)로 평온하게 머무는 피날레. 아주 느린 약 56 BPM, 4/4. 1악장의 선율이 부드럽게 다시 떠오르며 노래하듯 이어지고, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 표현력 깊은 첼로와 실키한 바이올린, 따뜻한 스트링 패드가 아주 은은하고 절제된 선율로만 살짝 감싸 준다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+  "012a": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Candlelight Echoes'(촛불의 메아리). 1악장 'One Small Flame (작은 촛불 하나)'. E minor(마단조), 약 56 BPM, 4/4. 어두운 방 안 작은 촛불 하나가 조용히 흔들리며 방을 데우는 듯한 고요하고 다정한 시작. 성긴 듯 여백이 많은 섬세한 피아노, 낮고 부드러운 왼손 아르페지오와 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 피아노가 선명하게 앞에 있고, 따뜻한 스트링 패드가 아주 은은하고 여리게 공간을 채우며 감싼다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+  "012b": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Candlelight Echoes'(촛불의 메아리). 2악장 'Shadows on the Wall (벽 위의 그림자)'. 1악장과 이어지는 같은 피아노 음색. E minor(마단조)에서 G major(사장조)로 부드럽게 열리는, 약 62 BPM, 4/4. 촛불에 흔들리는 그림자처럼 마음이 잔잔히 고조되는 흐름. 곡의 시작부터 부드러운 피아노 선율이 여리지만 또렷하게 시작되고, 중간에 긴 정적 없이 잔잔하게 이어지는 유려한 왼손 아르페지오와 노래하는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림. 표현력 깊은 첼로가 따뜻하고 애절한 긴 선율로 부드럽게 스웰하며 감싸 주며, 실키한 바이올린이 아주 은은하게 빛을 더한다. 현악은 강하지 않고 절제된 감정으로 피아노를 받쳐 줄 뿐이며 피아노가 확실히 주인공이다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+  "012c": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Candlelight Echoes'(촛불의 메아리). 3악장 'Echoes at Midnight (자정의 메아리)'. 1악장과 같은 피아노 음색, G major(사장조)로 평온하게 머무는 피날레. 아주 느린 약 54 BPM, 4/4. 1악장의 선율이 부드럽게 다시 떠오르며 노래하듯 이어지고, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 표현력 깊은 첼로와 실키한 바이올린, 따뜻한 스트링 패드가 아주 은은하고 절제된 선율로만 살짝 감싸 준다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+  "013a": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'First Snow on the Roof'(지붕 위 첫눈). 1악장 'Soft Powder Morning (부드러운 첫눈 아침)'. G major(사장조), 약 64 BPM, 4/4. 아침에 눈을 뜨니 지붕 위에 소복하게 첫눈이 내려앉아 있는, 숨죽인 듯 맑고 따뜻한 시작. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 감정을 절제한 차분한 전개. 피아노가 선명하게 앞에 있고, 따뜻한 스트링 패드가 아주 은은하고 여리게 공간을 채우며 감싼다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+  "013b": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'First Snow on the Roof'(지붕 위 첫눈). 2악장 'Breath of Winter (겨울의 숨결)'. 1악장과 이어지는 같은 피아노 음색. G major(사장조)에서 E minor(마단조)를 스치며 다시 G major로 돌아오는, 약 68 BPM, 4/4. 차가운 공기 속 하얀 입김처럼 마음이 서서히 따뜻하게 차오르는 은은한 감정의 고조. 곡의 시작부터 부드러운 피아노 선율이 여리지만 또렷하게 시작되고, 중간에 긴 정적 없이 잔잔하게 이어지는 유려한 왼손 아르페지오와 노래하는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림. 표현력 깊은 첼로가 따뜻하고 부드러운 긴 선율로 은은하게 어우러지고, 실키한 바이올린이 아주 은은하게 빛을 더한다. 현악은 강하지 않고 절제된 감정으로 피아노를 받쳐 줄 뿐이며 피아노가 확실히 주인공이다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+  "013c": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'First Snow on the Roof'(지붕 위 첫눈). 3악장 'Roof of White (하얗게 덮인 지붕)'. 1악장과 같은 피아노 음색, G major(사장조)로 평온하게 머무는 피날레. 아주 느린 약 58 BPM, 4/4. 1악장의 선율이 부드럽게 다시 떠오르며 노래하듯 이어지고, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 표현력 깊은 첼로와 실키한 바이올린, 따뜻한 스트링 패드가 아주 은은하고 절제된 선율로만 살짝 감싸 준다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+  "014a": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Farewell at Platform Four'(4번 플랫폼의 작별). 1악장 'Announcement at Dusk (해 질 녘 안내 방송)'. B minor(나단조), 약 54 BPM, 4/4. 해 질 녘 4번 플랫폼에 울려 퍼지는 마지막 안내 방송처럼, 떠나야 한다는 것을 알리는 애틋하고 절제된 시작. 성긴 듯 여백이 많은 섬세한 피아노, 낮고 부드러운 왼손 아르페지오와 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 피아노가 선명하게 앞에 있고, 따뜻한 스트링 패드가 아주 은은하고 여리게 공간을 채우며 감싼다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+  "014b": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Farewell at Platform Four'(4번 플랫폼의 작별). 2악장 'Last Embrace (마지막 포옹)'. 1악장과 이어지는 같은 피아노 음색. B minor(나단조)에서 D major(라장조)로 부드럽게 열리는, 약 60 BPM, 4/4. 마지막으로 꼭 안아 주는 듯 가슴이 뜨겁게 차오르는 은은한 감정의 고조. 곡의 시작부터 부드러운 피아노 선율이 여리지만 또렷하게 시작되고, 중간에 긴 정적 없이 잔잔하게 이어지는 유려한 왼손 아르페지오와 노래하는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림. 표현력 깊은 첼로가 따뜻하고 애절한 긴 선율로 부드럽게 스웰하며 감싸 주며, 실키한 바이올린이 아주 은은하게 빛을 더한다. 현악은 강하지 않고 절제된 감정으로 피아노를 받쳐 줄 뿐이며 피아노가 확실히 주인공이다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+  "014c": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Farewell at Platform Four'(4번 플랫폼의 작별). 3악장 'The Train Disappears (기차가 멀어지며)'. 1악장과 같은 피아노 음색, D major(라장조)로 평온하게 머무는 피날레. 아주 느린 약 54 BPM, 4/4. 1악장의 선율이 부드럽게 다시 떠오르며 노래하듯 이어지고, 멀어지는 기차처럼 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 표현력 깊은 첼로와 실키한 바이올린, 따뜻한 스트링 패드가 아주 은은하고 절제된 선율로만 살짝 감싸 준다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+  "015a": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Fading Polaroid'(바래가는 폴라로이드) 1악장 '오래된 사진 속 햇살'. 따뜻한 오후의 빛이 사진 위를 스치는 듯한 다정하고 아련한 시작. F major(바장조), 느린 약 64 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+  "015b": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Fading Polaroid'(바래가는 폴라로이드) 2악장 '흐려지는 가장자리'. 기억의 윤곽이 물처럼 번지듯 조용히 가라앉는 쓸쓸하지만 평온한 전개. D minor(라단조), 느린 약 60 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello and violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+  "015c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Fading Polaroid'(바래가는 폴라로이드) 3악장 '다시 빛나는 순간'. 빛바랜 기억이 다시 따뜻하게 피어오르며 잔잔한 감동으로 마무리되는 대목. F major(바장조), 느린 약 66 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello and violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+  "016a": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Tea by the Rainy Glass'(비 내리는 창가의 차 한 잔) 1악장 '창에 맺힌 빗방울'. 비가 조용히 내리기 시작하는 창가의 차분하고 다정한 시작. G minor(사단조), 느린 약 58 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+  "016b": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Tea by the Rainy Glass'(비 내리는 창가의 차 한 잔) 2악장 '천천히 식어가는 오후'. 유리잔에 남은 온기가 서서히 사라지듯 시간이 조용히 흐르는 고요하고 아련한 전개. 내림나장조(B-flat major), 아주 느린 약 56 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도. 빗소리를 닮은 유리 같은 고음 아르페지오가 잔잔히 흐른다.",
+  "016c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Tea by the Rainy Glass'(비 내리는 창가의 차 한 잔) 3악장 '비가 그치고'. 빗소리가 잦아들며 따뜻한 여운을 남기고 평온하게 마무리되는 대목. G major(사장조), 느린 약 62 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello and violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+  "017a": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Empty Music Room'(텅 빈 음악실) 1악장 '먼지 쌓인 건반'. 아무도 없는 음악실에 남은 고요함과 지난날의 온기가 겹치는 잔잔한 시작. A minor(가단조), 느린 약 56 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+  "017b": "순수 연주곡, 보컬 없음, 노래 없음. 실제 그랜드 피아노 솔로가 이끄는 깊이 감동적인 서정 클래식. Emotional Piano 30 수록곡 'Empty Music Room' 2악장. 오후 수업이 끝난 뒤 고요한 교실 한쪽, 창가에 놓인 피아노가 해 질 녘의 빛을 받으며 지난 계절의 선율을 조용히 되뇌는 장면. 라단조(D minor), 아주 느린 약 54 BPM, 4/4박자. 왼손의 낮고 둥근 아르페지오, 노래하듯 길게 이어지는 오른손 선율, 7도와 9도 텐션의 포근한 화음, 긴 페달이 남기는 잔향. 표현력 깊은 첼로가 낮은 음역에서 긴 호흡으로 은은하게 받쳐 주고, 피아노는 선명하게 앞에 있다. 따뜻한 나무 콘서트홀의 넓은 공간감과 자연스러운 잔향, 맑고 부드럽고 투명한 소리. 곡의 시작부터 마지막까지 선율이 끊이지 않고 이어지며 조기에 가라앉지 않는다. 마지막 화음은 길게 울려 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 끝난다. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+  "017c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Empty Music Room'(텅 빈 음악실) 3악장 '불 꺼지기 전 마지막 선율'. 마지막 남은 불빛 아래 피아노가 조용히 노래하다 따뜻한 여운을 남기는 대목. A major(가장조), 느린 약 60 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello and violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+  "018a": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Still Water Reflection'(고요한 물결의 거울) 1악장 '수면 위의 달빛'. 고요한 호수 위로 달빛이 잔잔히 내려앉는 맑고 평온한 시작. D major(라장조), 느린 약 60 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+  "018b": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Still Water Reflection'(고요한 물결의 거울) 2악장 '일렁이는 그림자'. 물결이 아주 가늘게 일렁이며 비친 풍경이 흔들리는 섬세하고 애틋한 전개. B minor(나단조), 느린 약 58 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+  "018c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Still Water Reflection'(고요한 물결의 거울) 3악장 '거울처럼 맑게'. 수면이 다시 거울처럼 고요해지며 맑고 투명한 울림으로 마무리되는 대목. D major(라장조), 느린 약 62 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello and violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+  "019a": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Footsteps in the Mist'(안개 속 발자국) 1악장 '안개가 걷히기 전'. 희뿌연 안개 속을 한 걸음씩 내딛는 조용하고 신비로운 시작. F-sharp minor(올림바단조), 느린 약 58 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+  "019b": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Footsteps in the Mist'(안개 속 발자국) 2악장 '안개 너머의 등불'. 안개 너머로 희미하게 깜빡이는 작은 불빛을 바라보며 천천히 걸어가는 듯 아련한 전개. 가장조(A major), 아주 느린 약 56 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello and violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+  "019c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Footsteps in the Mist'(안개 속 발자국) 3악장 '빛이 스며드는 길'. 안개 사이로 아침 햇살이 스며들며 따뜻한 희망으로 마무리되는 대목. F-sharp minor(올림바단조), 느린 약 62 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello and violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+  "020a": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Borrowed Umbrella'(빌려 쓴 우산) 1악장 '우산 하나의 폭'. 비 오는 거리, 하나의 우산 아래 나란히 걷는 다정하고 포근한 시작. G major(사장조), 느린 약 66 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+  "020b": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Borrowed Umbrella'(빌려 쓴 우산) 2악장 '돌아가는 길'. 약속했던 길을 혼자 걸으며 우산의 온기를 떠올리는 아련한 전개. E minor(마단조), 느린 약 60 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello and violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+  "020c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Borrowed Umbrella'(빌려 쓴 우산) 3악장 '또 내리는 빗속에서'. 다시 빗방울이 떨어지기 시작하고 그 다정한 기억이 잔잔히 되살아나며 따뜻하게 마무리되는 대목. 사장조(G major), 느린 약 64 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello and violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도. 오른손 멜로디가 한 옥타브 위로 맑게 노래한다."
  },
  "tracks": [
   {
@@ -1043,121 +1098,1213 @@
    "number": "009",
    "category": "emotional-piano",
    "category_ko": "감성 피아노 서정 클래식",
-   "title_en": "Where the River Remembers",
-   "title_ko": "강이 기억하는 곳",
-   "key": "E minor",
-   "title_status": "provisional",
-   "status": "planned"
+   "sub_mood": "낙엽 지는 벤치의 녹턴",
+   "title_en": "Autumn Bench Memory",
+   "title_ko": "가을 벤치의 기억",
+   "target_bpm": "56~66",
+   "meter": "4/4 (mvt II 3/4 waltz)",
+   "key": "D major (through B minor)",
+   "instrumentation": "Concert Grand Piano (lead) + Warm Soft String Pad (mvt I) + Expressive Cello swell & Silky Violin (mvt II) + Expressive Cello, Silky Violin & Warm Soft String Pad (mvt III)",
+   "instrumentation_ko": "콘서트 그랜드 피아노(리드) + 따뜻한 스트링 패드(1악장) + 표현력 깊은 첼로·실키한 바이올린(2악장) + 표현력 깊은 첼로·실키한 바이올린·스트링 패드(3악장)",
+   "target_duration": "9:20~9:40 (약 9분 20초~40초, 3악장 모음곡)",
+   "mood": [
+    "Emotional",
+    "Nocturne",
+    "Autumn",
+    "Warm",
+    "Nostalgic"
+   ],
+   "description": "가을 오후 공원의 나무 벤치에 앉아 황금빛 낙엽 사이로 스며드는 햇살과 지난 계절의 기억을 그린 D major 녹턴 모음곡. 2악장은 3/4박자 왈츠로 낙엽이 한 잎 두 잎 떨어지는 유려한 흐름을 노래한다.",
+   "movements": [
+    {
+     "movement": "I. The Bench in October",
+     "movement_ko": "10월의 벤치",
+     "bpm": 58,
+     "raw_duration_sec": 199.15,
+     "trimmed_duration_sec": 195.9,
+     "used_duration_sec": 195.9,
+     "extra_tail_cut_sec": 0,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린·스트링 패드"
+    },
+    {
+     "movement": "II. Falling Leaves Waltz",
+     "movement_ko": "낙엽의 왈츠",
+     "bpm": 66,
+     "raw_duration_sec": 199.97,
+     "trimmed_duration_sec": 197.6,
+     "used_duration_sec": 192.6,
+     "extra_tail_cut_sec": 5,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린·스트링 패드"
+    },
+    {
+     "movement": "III. What Autumn Kept",
+     "movement_ko": "가을이 남긴 것",
+     "bpm": 56,
+     "raw_duration_sec": 198.53,
+     "trimmed_duration_sec": 195.6,
+     "used_duration_sec": 195.6,
+     "extra_tail_cut_sec": 0.0,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린·스트링 패드"
+    }
+   ],
+   "filename": "009-autumn-bench-memory.mp3",
+   "relative_path": "music-library-emotional-piano-30/tracks/009-autumn-bench-memory.mp3",
+   "status": "complete",
+   "batch": 5,
+   "duration_sec": 568.1,
+   "duration_display": "9분 28초 (568.1초)",
+   "duration_mmss": "9:28.1",
+   "codec": "mp3",
+   "sample_rate": 48000,
+   "channels": 2,
+   "bit_rate": 192000,
+   "file_size_bytes": 13635692,
+   "loudness_lufs": -15.42,
+   "loudness_range_lu": 7.8,
+   "true_peak_dbtp": -1.6,
+   "hard_clipping_samples": 0,
+   "sha256": "18b6518655c1aa2e6e4d454891aacd01df623331b89bbae0dd077f515ef9223a",
+   "generated_at": "2026-12-24",
+   "generator": "music (free CLI, media-generation)",
+   "movement_count": 3,
+   "max_single_generation_sec": 200.0,
+   "assembly": {
+    "method": "3 movements (same key, same piano tone) → trim leading/trailing silence below -45 dB (0.1 s pre-roll, 0.5 s post-roll) → extra tail trim where needed (mvt I/II) → 2× equal-power (cos/sin) crossfade of 8.0 s → two-pass loudnorm (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → MP3 48 kHz/192 kbps",
+    "crossfade_sec": 8.0,
+    "crossfade_curve": "equal-power (cos/sin)",
+    "seam_times_sec": [
+     187.9,
+     372.5
+    ],
+    "seam_min_rms_db": [
+     -28.16,
+     -33.3
+    ],
+    "seam_check_window": "연결부(크로스페이드 시작) 앞 5초 ~ 크로스페이드 끝 + 3초 구간, 0.5초 RMS 최솟값",
+    "loudness_note": "무압축에 가까운 선형 다이내믹 유지(LRA 7~10 LU). 방송·음원 스트리밍 기준 -15.2 ±0.8 LUFS."
+   },
+   "generation_attempts": {
+    "009a": 1,
+    "009b": 1,
+    "009c": 1
+   },
+   "prompts": {
+    "009a": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Autumn Bench Memory'(가을 벤치의 기억). 1악장 'The Bench in October (10월의 벤치)'. D major(라장조), 약 58 BPM, 4/4. 가을 오후 공원의 나무 벤치에 앉아 황금빛 낙엽 사이로 스며드는 부드러운 햇살을 바라보는 다정하고 잔잔한 시작. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 감정을 절제한 차분한 전개. 피아노가 선명하게 앞에 있고, 따뜻한 스트링 패드가 아주 은은하고 여리게 공간을 채우며 감싼다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+    "009b": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Autumn Bench Memory'(가을 벤치의 기억). 2악장 'Falling Leaves Waltz (낙엽의 왈츠)'. 1악장과 이어지는 같은 피아노 음색. D major(라장조)에서 B minor(나단조)를 살짝 스치며 다시 D major로 돌아오는, 약 66 BPM, 3/4. 낙엽이 한 잎 두 잎 왈츠처럼 떨어지는 유려한 흐름. 곡의 시작부터 부드러운 피아노 선율이 여리지만 또렷하게 시작되고, 중간에 긴 정적 없이 잔잔하게 이어지는 왼손 아르페지오와 노래하는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림. 표현력 깊은 첼로가 따뜻하고 애틋한 긴 선율로 부드럽게 스웰하며 감싸 주고, 실키한 바이올린이 아주 은은하게 빛을 더한다. 현악은 강하지 않고 절제된 감정으로 피아노를 받쳐 줄 뿐이며 피아노가 확실히 주인공이다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+    "009c": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Autumn Bench Memory'(가을 벤치의 기억). 3악장 'What Autumn Kept (가을이 남긴 것)'. 1악장과 같은 피아노 음색, D major(라장조)로 평온하게 머무는 피날레. 아주 느린 약 56 BPM, 4/4. 1악장의 선율이 부드럽게 다시 떠오르며 노래하듯 이어지고, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 표현력 깊은 첼로와 실키한 바이올린, 따뜻한 스트링 패드가 아주 은은하고 절제된 선율로만 살짝 감싸 준다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad."
+   },
+   "structure": "3 movements, continuous suite: I (calm opening) → II (gently rising middle) → III (theme return & peaceful finale)"
   },
   {
    "number": "010",
    "category": "emotional-piano",
    "category_ko": "감성 피아노 서정 클래식",
-   "title_en": "Old Photographs",
-   "title_ko": "오래된 사진들",
-   "key": "Bb major",
-   "title_status": "provisional",
-   "status": "planned"
+   "sub_mood": "항구 황혼의 녹턴",
+   "title_en": "Quiet Harbor Dusk",
+   "title_ko": "고요한 항구의 황혼",
+   "target_bpm": "56~64",
+   "meter": "4/4",
+   "key": "F major (through D minor)",
+   "instrumentation": "Concert Grand Piano (lead) + Warm Soft String Pad (mvt I) + Expressive Cello & Silky Violin (mvt II) + Expressive Cello, Silky Violin & Warm Soft String Pad (mvt III)",
+   "instrumentation_ko": "콘서트 그랜드 피아노(리드) + 따뜻한 스트링 패드(1악장) + 표현력 깊은 첼로·실키한 바이올린(2악장) + 표현력 깊은 첼로·실키한 바이올린·스트링 패드(3악장)",
+   "target_duration": "9:20~9:40 (약 9분 20초~40초, 3악장 모음곡)",
+   "mood": [
+    "Emotional",
+    "Nocturne",
+    "Calm",
+    "Warm",
+    "Peaceful"
+   ],
+   "description": "해 질 녘 고요한 항구에 호박빛 노을이 내려앉고 부두의 등불이 하나둘 켜지는 풍경을 담은 F major 녹턴 모음곡. 잔잔한 물결 위로 항구의 자장가가 평화롭게 이어진다.",
+   "movements": [
+    {
+     "movement": "I. Amber Tide",
+     "movement_ko": "호박빛 물결",
+     "bpm": 60,
+     "raw_duration_sec": 198.82,
+     "trimmed_duration_sec": 196.05,
+     "used_duration_sec": 189.55,
+     "extra_tail_cut_sec": 6.5,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린·스트링 패드"
+    },
+    {
+     "movement": "II. Lanterns on the Pier",
+     "movement_ko": "부두의 등불",
+     "bpm": 64,
+     "raw_duration_sec": 200.62,
+     "trimmed_duration_sec": 197.55,
+     "used_duration_sec": 197.55,
+     "extra_tail_cut_sec": 0,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린·스트링 패드"
+    },
+    {
+     "movement": "III. Harbor Lullaby",
+     "movement_ko": "항구의 자장가",
+     "bpm": 56,
+     "raw_duration_sec": 199.85,
+     "trimmed_duration_sec": 196.95,
+     "used_duration_sec": 196.95,
+     "extra_tail_cut_sec": 0.0,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린·스트링 패드"
+    }
+   ],
+   "filename": "010-quiet-harbor-dusk.mp3",
+   "relative_path": "music-library-emotional-piano-30/tracks/010-quiet-harbor-dusk.mp3",
+   "status": "complete",
+   "batch": 5,
+   "duration_sec": 568.05,
+   "duration_display": "9분 28초 (568.0초)",
+   "duration_mmss": "9:28.0",
+   "codec": "mp3",
+   "sample_rate": 48000,
+   "channels": 2,
+   "bit_rate": 192000,
+   "file_size_bytes": 13634540,
+   "loudness_lufs": -15.47,
+   "loudness_range_lu": 7.4,
+   "true_peak_dbtp": -1.65,
+   "hard_clipping_samples": 0,
+   "sha256": "73f73cdd6446aaae5ff60db9e4c47898f79a9775ee7d13ee944e61eb927cdeaa",
+   "generated_at": "2026-12-24",
+   "generator": "music (free CLI, media-generation)",
+   "movement_count": 3,
+   "max_single_generation_sec": 200.0,
+   "assembly": {
+    "method": "3 movements (same key, same piano tone) → trim leading/trailing silence below -45 dB (0.1 s pre-roll, 0.5 s post-roll) → extra tail trim where needed (mvt I/II) → 2× equal-power (cos/sin) crossfade of 8.0 s → two-pass loudnorm (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → MP3 48 kHz/192 kbps",
+    "crossfade_sec": 8.0,
+    "crossfade_curve": "equal-power (cos/sin)",
+    "seam_times_sec": [
+     181.55,
+     371.1
+    ],
+    "seam_min_rms_db": [
+     -35.02,
+     -29.19
+    ],
+    "seam_check_window": "연결부(크로스페이드 시작) 앞 5초 ~ 크로스페이드 끝 + 3초 구간, 0.5초 RMS 최솟값",
+    "loudness_note": "무압축에 가까운 선형 다이내믹 유지(LRA 7~10 LU). 방송·음원 스트리밍 기준 -15.2 ±0.8 LUFS."
+   },
+   "generation_attempts": {
+    "010a": 1,
+    "010b": 1,
+    "010c": 1
+   },
+   "prompts": {
+    "010a": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Quiet Harbor Dusk'(고요한 항구의 황혼). 1악장 'Amber Tide (호박빛 물결)'. F major(바장조), 약 60 BPM, 4/4. 해 질 녘 고요한 항구, 호박빛 노을이 잔잔한 물결 위에 내려앉는 평온하고 따뜻한 시작. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 감정을 절제한 차분한 전개. 피아노가 선명하게 앞에 있고, 따뜻한 스트링 패드가 아주 은은하고 여리게 공간을 채우며 감싼다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+    "010b": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Quiet Harbor Dusk'(고요한 항구의 황혼). 2악장 'Lanterns on the Pier (부두의 등불)'. 1악장과 이어지는 같은 피아노 음색. F major(바장조)에서 D minor(라단조)를 스치며 다시 F major로 돌아오는, 약 64 BPM, 4/4. 해가 저물며 부두를 따라 하나둘 켜지는 등불처럼 마음이 잔잔히 차오르는 흐름. 곡의 시작부터 부드러운 피아노 선율이 여리지만 또렷하게 시작되고, 중간에 긴 정적 없이 잔잔하게 이어지는 유려한 왼손 아르페지오와 노래하는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림. 표현력 깊은 첼로가 따뜻하고 부드러운 긴 선율로 은은하게 어우러지고, 실키한 바이올린이 아주 은은하게 빛을 더한다. 현악은 강하지 않고 절제된 감정으로 피아노를 받쳐 줄 뿐이며 피아노가 확실히 주인공이다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+    "010c": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Quiet Harbor Dusk'(고요한 항구의 황혼). 3악장 'Harbor Lullaby (항구의 자장가)'. 1악장과 같은 피아노 음색, F major(바장조)로 평온하게 머무는 피날레. 아주 느린 약 56 BPM, 4/4. 1악장의 선율이 부드럽게 다시 떠오르며 노래하듯 이어지고, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 표현력 깊은 첼로와 실키한 바이올린, 따뜻한 스트링 패드가 아주 은은하고 절제된 선율로만 살짝 감싸 준다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad."
+   },
+   "structure": "3 movements, continuous suite: I (calm opening) → II (gently rising middle) → III (theme return & peaceful finale)"
   },
   {
    "number": "011",
    "category": "emotional-piano",
    "category_ko": "감성 피아노 서정 클래식",
-   "title_en": "Snowfall Lullaby",
-   "title_ko": "눈 내리는 자장가",
-   "key": "D major",
-   "title_status": "provisional",
-   "status": "planned"
+   "sub_mood": "말하지 못한 약속의 아다지오",
+   "title_en": "Unspoken Promise",
+   "title_ko": "말하지 못한 약속",
+   "target_bpm": "56~62",
+   "meter": "4/4",
+   "key": "A minor → C major",
+   "instrumentation": "Concert Grand Piano (sparse, tender, solo lead) + Warm Soft String Pad (mvt I) + Expressive Cello swell & Silky Violin (mvt II) + Expressive Cello, Silky Violin & Warm Soft String Pad (mvt III)",
+   "instrumentation_ko": "콘서트 그랜드 피아노(성긴 듯 여백 많은 솔로 리드) + 따뜻한 스트링 패드(1악장) + 표현력 깊은 첼로·실키한 바이올린(2악장) + 표현력 깊은 첼로·실키한 바이올린·스트링 패드(3악장)",
+   "target_duration": "9:20~9:40 (약 9분 20초~40초, 3악장 모음곡)",
+   "mood": [
+    "Emotional",
+    "Adagio",
+    "Sparse",
+    "Longing",
+    "Tender"
+   ],
+   "description": "하고 싶은 말을 삼킨 채 조용히 앉아 있는 듯한 애틋함과, 말없이 나눈 약속의 온기를 그린 A minor→C major 아다지오 모음곡. 여백이 많은 성긴 피아노가 다정하게 이어진다.",
+   "movements": [
+    {
+     "movement": "I. Words Held Back",
+     "movement_ko": "삼켜 버린 말",
+     "bpm": 58,
+     "raw_duration_sec": 200.57,
+     "trimmed_duration_sec": 197.9,
+     "used_duration_sec": 193.9,
+     "extra_tail_cut_sec": 4,
+     "texture": "성긴 듯 여백 많은 콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린·스트링 패드"
+    },
+    {
+     "movement": "II. A Promise in Silence",
+     "movement_ko": "침묵 속 약속",
+     "bpm": 62,
+     "raw_duration_sec": 191.62,
+     "trimmed_duration_sec": 188.65,
+     "used_duration_sec": 188.65,
+     "extra_tail_cut_sec": 0,
+     "texture": "성긴 듯 여백 많은 콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린·스트링 패드"
+    },
+    {
+     "movement": "III. When You Return",
+     "movement_ko": "돌아오는 날에",
+     "bpm": 56,
+     "raw_duration_sec": 197.26,
+     "trimmed_duration_sec": 193.8,
+     "used_duration_sec": 193.8,
+     "extra_tail_cut_sec": 0.0,
+     "texture": "성긴 듯 여백 많은 콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린·스트링 패드"
+    }
+   ],
+   "filename": "011-unspoken-promise.mp3",
+   "relative_path": "music-library-emotional-piano-30/tracks/011-unspoken-promise.mp3",
+   "status": "complete",
+   "batch": 6,
+   "duration_sec": 564.35,
+   "duration_display": "9분 24초 (564.4초)",
+   "duration_mmss": "9:24.4",
+   "codec": "mp3",
+   "sample_rate": 48000,
+   "channels": 2,
+   "bit_rate": 192000,
+   "file_size_bytes": 13545836,
+   "loudness_lufs": -15.49,
+   "loudness_range_lu": 9.5,
+   "true_peak_dbtp": -1.68,
+   "hard_clipping_samples": 0,
+   "sha256": "8bb9597b66bd25ccb0004ab7cafa732ca9dd08d90709cb6ecc0a66e3979acb80",
+   "generated_at": "2026-12-24",
+   "generator": "music (free CLI, media-generation)",
+   "movement_count": 3,
+   "max_single_generation_sec": 200.0,
+   "assembly": {
+    "method": "3 movements (same key, same piano tone) → trim leading/trailing silence below -45 dB (0.1 s pre-roll, 0.5 s post-roll) → extra tail trim where needed (mvt I/II) → 2× equal-power (cos/sin) crossfade of 6.0 s → two-pass loudnorm (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → MP3 48 kHz/192 kbps",
+    "crossfade_sec": 6.0,
+    "crossfade_curve": "equal-power (cos/sin)",
+    "seam_times_sec": [
+     187.9,
+     370.55
+    ],
+    "seam_min_rms_db": [
+     -36.32,
+     -29.55
+    ],
+    "seam_check_window": "연결부(크로스페이드 시작) 앞 5초 ~ 크로스페이드 끝 + 3초 구간, 0.5초 RMS 최솟값",
+    "loudness_note": "무압축에 가까운 선형 다이내믹 유지(LRA 7~10 LU). 방송·음원 스트리밍 기준 -15.2 ±0.8 LUFS."
+   },
+   "generation_attempts": {
+    "011a": 1,
+    "011b": 1,
+    "011c": 1
+   },
+   "prompts": {
+    "011a": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Unspoken Promise'(말하지 못한 약속). 1악장 'Words Held Back (삼켜 버린 말)'. A minor(가단조), 약 58 BPM, 4/4. 하고 싶은 말을 삼킨 채 조용히 앉아 있는 듯한 애틋하고 절제된 시작. 성긴 듯 여백이 많은 섬세한 피아노, 낮고 부드러운 왼손 아르페지오와 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 피아노가 선명하게 앞에 있고, 따뜻한 스트링 패드가 아주 은은하고 여리게 공간을 채우며 감싼다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+    "011b": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Unspoken Promise'(말하지 못한 약속). 2악장 'A Promise in Silence (침묵 속 약속)'. 1악장과 이어지는 같은 피아노 음색. A minor(가단조)에서 C major(다장조)로 부드럽게 열리는, 약 62 BPM, 4/4. 말없이 나눈 약속처럼 가슴이 서서히 따뜻하게 차오르는 은은한 감정의 고조. 곡의 시작부터 부드러운 피아노 선율이 여리지만 또렷하게 시작되고, 중간에 긴 정적 없이 잔잔하게 이어지는 유려한 왼손 아르페지오와 노래하는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림. 표현력 깊은 첼로가 따뜻하고 애절한 긴 선율로 부드럽게 스웰하며 감싸 주며, 실키한 바이올린이 아주 은은하게 빛을 더한다. 현악은 강하지 않고 절제된 감정으로 피아노를 받쳐 줄 뿐이며 피아노가 확실히 주인공이다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+    "011c": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Unspoken Promise'(말하지 못한 약속). 3악장 'When You Return (돌아오는 날에)'. 1악장과 같은 피아노 음색, C major(다장조)로 평온하게 머무는 피날레. 아주 느린 약 56 BPM, 4/4. 1악장의 선율이 부드럽게 다시 떠오르며 노래하듯 이어지고, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 표현력 깊은 첼로와 실키한 바이올린, 따뜻한 스트링 패드가 아주 은은하고 절제된 선율로만 살짝 감싸 준다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad."
+   },
+   "structure": "3 movements, continuous suite: I (calm opening) → II (gently rising middle) → III (theme return & peaceful finale)"
   },
   {
    "number": "012",
    "category": "emotional-piano",
    "category_ko": "감성 피아노 서정 클래식",
-   "title_en": "The Long Way Home",
-   "title_ko": "머나먼 귀갓길",
-   "key": "B minor",
-   "title_status": "provisional",
-   "status": "planned"
+   "sub_mood": "촛불 흔들리는 밤의 녹턴",
+   "title_en": "Candlelight Echoes",
+   "title_ko": "촛불의 메아리",
+   "target_bpm": "54~62",
+   "meter": "4/4",
+   "key": "E minor → G major",
+   "instrumentation": "Concert Grand Piano (sparse, tender, solo lead) + Warm Soft String Pad (mvt I) + Expressive Cello swell & Silky Violin (mvt II) + Expressive Cello, Silky Violin & Warm Soft String Pad (mvt III)",
+   "instrumentation_ko": "콘서트 그랜드 피아노(성긴 듯 여백 많은 솔로 리드) + 따뜻한 스트링 패드(1악장) + 표현력 깊은 첼로·실키한 바이올린(2악장) + 표현력 깊은 첼로·실키한 바이올린·스트링 패드(3악장)",
+   "target_duration": "9:20~9:40 (약 9분 20초~40초, 3악장 모음곡)",
+   "mood": [
+    "Nocturnal",
+    "Nocturne",
+    "Sparse",
+    "Intimate",
+    "Tender"
+   ],
+   "description": "어두운 방 안 작은 촛불 하나가 흔들리며 방을 데우는 고요한 밤을 그린 E minor→G major 녹턴 모음곡. 벽 위의 그림자처럼 마음이 잔잔히 고조되고 자정의 메아리로 평화롭게 마무리된다.",
+   "movements": [
+    {
+     "movement": "I. One Small Flame",
+     "movement_ko": "작은 촛불 하나",
+     "bpm": 56,
+     "raw_duration_sec": 199.85,
+     "trimmed_duration_sec": 196.3,
+     "used_duration_sec": 195.3,
+     "extra_tail_cut_sec": 1,
+     "texture": "성긴 듯 여백 많은 콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린·스트링 패드"
+    },
+    {
+     "movement": "II. Shadows on the Wall",
+     "movement_ko": "벽 위의 그림자",
+     "bpm": 62,
+     "raw_duration_sec": 197.86,
+     "trimmed_duration_sec": 194.05,
+     "used_duration_sec": 189.05,
+     "extra_tail_cut_sec": 5,
+     "texture": "성긴 듯 여백 많은 콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린·스트링 패드"
+    },
+    {
+     "movement": "III. Echoes at Midnight",
+     "movement_ko": "자정의 메아리",
+     "bpm": 54,
+     "raw_duration_sec": 198.22,
+     "trimmed_duration_sec": 195.5,
+     "used_duration_sec": 195.5,
+     "extra_tail_cut_sec": 0.0,
+     "texture": "성긴 듯 여백 많은 콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린·스트링 패드"
+    }
+   ],
+   "filename": "012-candlelight-echoes.mp3",
+   "relative_path": "music-library-emotional-piano-30/tracks/012-candlelight-echoes.mp3",
+   "status": "complete",
+   "batch": 6,
+   "duration_sec": 563.85,
+   "duration_display": "9분 24초 (563.9초)",
+   "duration_mmss": "9:23.9",
+   "codec": "mp3",
+   "sample_rate": 48000,
+   "channels": 2,
+   "bit_rate": 192000,
+   "file_size_bytes": 13533740,
+   "loudness_lufs": -15.38,
+   "loudness_range_lu": 9.2,
+   "true_peak_dbtp": -1.58,
+   "hard_clipping_samples": 0,
+   "sha256": "a11445adbbc2baae081961c2684a555cf301ad78b0d462578b70886ecc2cfce0",
+   "generated_at": "2026-12-24",
+   "generator": "music (free CLI, media-generation)",
+   "movement_count": 3,
+   "max_single_generation_sec": 200.0,
+   "assembly": {
+    "method": "3 movements (same key, same piano tone) → trim leading/trailing silence below -45 dB (0.1 s pre-roll, 0.5 s post-roll) → extra tail trim where needed (mvt I/II) → 2× equal-power (cos/sin) crossfade of 8.0 s → two-pass loudnorm (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → MP3 48 kHz/192 kbps",
+    "crossfade_sec": 8.0,
+    "crossfade_curve": "equal-power (cos/sin)",
+    "seam_times_sec": [
+     187.3,
+     368.35
+    ],
+    "seam_min_rms_db": [
+     -30.79,
+     -34.16
+    ],
+    "seam_check_window": "연결부(크로스페이드 시작) 앞 5초 ~ 크로스페이드 끝 + 3초 구간, 0.5초 RMS 최솟값",
+    "loudness_note": "무압축에 가까운 선형 다이내믹 유지(LRA 7~10 LU). 방송·음원 스트리밍 기준 -15.2 ±0.8 LUFS."
+   },
+   "generation_attempts": {
+    "012a": 1,
+    "012b": 1,
+    "012c": 1
+   },
+   "prompts": {
+    "012a": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Candlelight Echoes'(촛불의 메아리). 1악장 'One Small Flame (작은 촛불 하나)'. E minor(마단조), 약 56 BPM, 4/4. 어두운 방 안 작은 촛불 하나가 조용히 흔들리며 방을 데우는 듯한 고요하고 다정한 시작. 성긴 듯 여백이 많은 섬세한 피아노, 낮고 부드러운 왼손 아르페지오와 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 피아노가 선명하게 앞에 있고, 따뜻한 스트링 패드가 아주 은은하고 여리게 공간을 채우며 감싼다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+    "012b": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Candlelight Echoes'(촛불의 메아리). 2악장 'Shadows on the Wall (벽 위의 그림자)'. 1악장과 이어지는 같은 피아노 음색. E minor(마단조)에서 G major(사장조)로 부드럽게 열리는, 약 62 BPM, 4/4. 촛불에 흔들리는 그림자처럼 마음이 잔잔히 고조되는 흐름. 곡의 시작부터 부드러운 피아노 선율이 여리지만 또렷하게 시작되고, 중간에 긴 정적 없이 잔잔하게 이어지는 유려한 왼손 아르페지오와 노래하는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림. 표현력 깊은 첼로가 따뜻하고 애절한 긴 선율로 부드럽게 스웰하며 감싸 주며, 실키한 바이올린이 아주 은은하게 빛을 더한다. 현악은 강하지 않고 절제된 감정으로 피아노를 받쳐 줄 뿐이며 피아노가 확실히 주인공이다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+    "012c": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Candlelight Echoes'(촛불의 메아리). 3악장 'Echoes at Midnight (자정의 메아리)'. 1악장과 같은 피아노 음색, G major(사장조)로 평온하게 머무는 피날레. 아주 느린 약 54 BPM, 4/4. 1악장의 선율이 부드럽게 다시 떠오르며 노래하듯 이어지고, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 표현력 깊은 첼로와 실키한 바이올린, 따뜻한 스트링 패드가 아주 은은하고 절제된 선율로만 살짝 감싸 준다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad."
+   },
+   "structure": "3 movements, continuous suite: I (calm opening) → II (gently rising middle) → III (theme return & peaceful finale)"
   },
   {
    "number": "013",
    "category": "emotional-piano",
    "category_ko": "감성 피아노 서정 클래식",
-   "title_en": "Moonlight on the Empty Street",
-   "title_ko": "빈 거리의 달빛",
-   "key": "C# minor",
-   "title_status": "provisional",
-   "status": "planned"
+   "sub_mood": "지붕 위 첫눈의 아다지오",
+   "title_en": "First Snow on the Roof",
+   "title_ko": "지붕 위 첫눈",
+   "target_bpm": "58~68",
+   "meter": "4/4",
+   "key": "G major (through E minor)",
+   "instrumentation": "Concert Grand Piano (lead) + Warm Soft String Pad (mvt I) + Expressive Cello & Silky Violin (mvt II) + Expressive Cello, Silky Violin & Warm Soft String Pad (mvt III)",
+   "instrumentation_ko": "콘서트 그랜드 피아노(리드) + 따뜻한 스트링 패드(1악장) + 표현력 깊은 첼로·실키한 바이올린(2악장) + 표현력 깊은 첼로·실키한 바이올린·스트링 패드(3악장)",
+   "target_duration": "9:20~9:40 (약 9분 20초~40초, 3악장 모음곡)",
+   "mood": [
+    "Emotional",
+    "Adagio",
+    "Winter",
+    "Bright",
+    "Warm"
+   ],
+   "description": "아침에 눈을 뜨니 지붕 위에 소복하게 첫눈이 내려앉아 있는, 숨죽인 듯 맑고 따뜻한 G major 아다지오 모음곡. 차가운 공기 속 하얀 입김처럼 마음이 서서히 따뜻하게 차오른다.",
+   "movements": [
+    {
+     "movement": "I. Soft Powder Morning",
+     "movement_ko": "부드러운 첫눈 아침",
+     "bpm": 64,
+     "raw_duration_sec": 200.38,
+     "trimmed_duration_sec": 197.05,
+     "used_duration_sec": 195.05,
+     "extra_tail_cut_sec": 2,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린·스트링 패드"
+    },
+    {
+     "movement": "II. Breath of Winter",
+     "movement_ko": "겨울의 숨결",
+     "bpm": 68,
+     "raw_duration_sec": 198.94,
+     "trimmed_duration_sec": 196.05,
+     "used_duration_sec": 191.05,
+     "extra_tail_cut_sec": 5,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린·스트링 패드"
+    },
+    {
+     "movement": "III. Roof of White",
+     "movement_ko": "하얗게 덮인 지붕",
+     "bpm": 58,
+     "raw_duration_sec": 200.21,
+     "trimmed_duration_sec": 198.05,
+     "used_duration_sec": 198.05,
+     "extra_tail_cut_sec": 0.0,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린·스트링 패드"
+    }
+   ],
+   "filename": "013-first-snow-on-the-roof.mp3",
+   "relative_path": "music-library-emotional-piano-30/tracks/013-first-snow-on-the-roof.mp3",
+   "status": "complete",
+   "batch": 7,
+   "duration_sec": 569.15,
+   "duration_display": "9분 29초 (569.1초)",
+   "duration_mmss": "9:29.1",
+   "codec": "mp3",
+   "sample_rate": 48000,
+   "channels": 2,
+   "bit_rate": 192000,
+   "file_size_bytes": 13661036,
+   "loudness_lufs": -15.42,
+   "loudness_range_lu": 8.3,
+   "true_peak_dbtp": -1.61,
+   "hard_clipping_samples": 0,
+   "sha256": "08f24ea703069f2fc7a0cb0bfb45c7ff66fc22929b121ee57c312195a612bc7a",
+   "generated_at": "2026-12-24",
+   "generator": "music (free CLI, media-generation)",
+   "movement_count": 3,
+   "max_single_generation_sec": 200.0,
+   "assembly": {
+    "method": "3 movements (same key, same piano tone) → trim leading/trailing silence below -45 dB (0.1 s pre-roll, 0.5 s post-roll) → extra tail trim where needed (mvt I/II) → 2× equal-power (cos/sin) crossfade of 7.5 s → two-pass loudnorm (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → MP3 48 kHz/192 kbps",
+    "crossfade_sec": 7.5,
+    "crossfade_curve": "equal-power (cos/sin)",
+    "seam_times_sec": [
+     187.55,
+     371.1
+    ],
+    "seam_min_rms_db": [
+     -29.13,
+     -30.32
+    ],
+    "seam_check_window": "연결부(크로스페이드 시작) 앞 5초 ~ 크로스페이드 끝 + 3초 구간, 0.5초 RMS 최솟값",
+    "loudness_note": "무압축에 가까운 선형 다이내믹 유지(LRA 7~10 LU). 방송·음원 스트리밍 기준 -15.2 ±0.8 LUFS."
+   },
+   "generation_attempts": {
+    "013a": 2,
+    "013b": 1,
+    "013c": 2
+   },
+   "prompts": {
+    "013a": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'First Snow on the Roof'(지붕 위 첫눈). 1악장 'Soft Powder Morning (부드러운 첫눈 아침)'. G major(사장조), 약 64 BPM, 4/4. 아침에 눈을 뜨니 지붕 위에 소복하게 첫눈이 내려앉아 있는, 숨죽인 듯 맑고 따뜻한 시작. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 감정을 절제한 차분한 전개. 피아노가 선명하게 앞에 있고, 따뜻한 스트링 패드가 아주 은은하고 여리게 공간을 채우며 감싼다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+    "013b": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'First Snow on the Roof'(지붕 위 첫눈). 2악장 'Breath of Winter (겨울의 숨결)'. 1악장과 이어지는 같은 피아노 음색. G major(사장조)에서 E minor(마단조)를 스치며 다시 G major로 돌아오는, 약 68 BPM, 4/4. 차가운 공기 속 하얀 입김처럼 마음이 서서히 따뜻하게 차오르는 은은한 감정의 고조. 곡의 시작부터 부드러운 피아노 선율이 여리지만 또렷하게 시작되고, 중간에 긴 정적 없이 잔잔하게 이어지는 유려한 왼손 아르페지오와 노래하는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림. 표현력 깊은 첼로가 따뜻하고 부드러운 긴 선율로 은은하게 어우러지고, 실키한 바이올린이 아주 은은하게 빛을 더한다. 현악은 강하지 않고 절제된 감정으로 피아노를 받쳐 줄 뿐이며 피아노가 확실히 주인공이다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+    "013c": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'First Snow on the Roof'(지붕 위 첫눈). 3악장 'Roof of White (하얗게 덮인 지붕)'. 1악장과 같은 피아노 음색, G major(사장조)로 평온하게 머무는 피날레. 아주 느린 약 58 BPM, 4/4. 1악장의 선율이 부드럽게 다시 떠오르며 노래하듯 이어지고, 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 표현력 깊은 첼로와 실키한 바이올린, 따뜻한 스트링 패드가 아주 은은하고 절제된 선율로만 살짝 감싸 준다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad."
+   },
+   "structure": "3 movements, continuous suite: I (calm opening) → II (gently rising middle) → III (theme return & peaceful finale)"
   },
   {
    "number": "014",
    "category": "emotional-piano",
    "category_ko": "감성 피아노 서정 클래식",
-   "title_en": "A Letter to Yesterday",
-   "title_ko": "어제에게 보내는 편지",
-   "key": "A major",
-   "title_status": "provisional",
-   "status": "planned"
+   "sub_mood": "4번 플랫폼의 작별",
+   "title_en": "Farewell at Platform Four",
+   "title_ko": "4번 플랫폼의 작별",
+   "target_bpm": "54~60",
+   "meter": "4/4",
+   "key": "B minor → D major",
+   "instrumentation": "Concert Grand Piano (sparse, tender, solo lead) + Warm Soft String Pad (mvt I) + Expressive Cello swell & Silky Violin (mvt II) + Expressive Cello, Silky Violin & Warm Soft String Pad (mvt III)",
+   "instrumentation_ko": "콘서트 그랜드 피아노(성긴 듯 여백 많은 솔로 리드) + 따뜻한 스트링 패드(1악장) + 표현력 깊은 첼로·실키한 바이올린(2악장) + 표현력 깊은 첼로·실키한 바이올린·스트링 패드(3악장)",
+   "target_duration": "9:20~9:40 (약 9분 20초~40초, 3악장 모음곡)",
+   "mood": [
+    "Bittersweet",
+    "Adagio",
+    "Farewell",
+    "Sparse",
+    "Tender"
+   ],
+   "description": "해 질 녘 4번 플랫폼에 울려 퍼지는 마지막 안내 방송처럼, 떠나야 한다는 것을 알리는 애틋한 작별을 그린 B minor→D major 모음곡. 마지막 포옹 뒤 멀어지는 기차를 바라보며 평화롭게 마무리된다.",
+   "movements": [
+    {
+     "movement": "I. Announcement at Dusk",
+     "movement_ko": "해 질 녘 안내 방송",
+     "bpm": 54,
+     "raw_duration_sec": 198.38,
+     "trimmed_duration_sec": 194.1,
+     "used_duration_sec": 194.1,
+     "extra_tail_cut_sec": 0,
+     "texture": "성긴 듯 여백 많은 콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린·스트링 패드"
+    },
+    {
+     "movement": "II. Last Embrace",
+     "movement_ko": "마지막 포옹",
+     "bpm": 60,
+     "raw_duration_sec": 200.18,
+     "trimmed_duration_sec": 198.1,
+     "used_duration_sec": 194.1,
+     "extra_tail_cut_sec": 4,
+     "texture": "성긴 듯 여백 많은 콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린·스트링 패드"
+    },
+    {
+     "movement": "III. The Train Disappears",
+     "movement_ko": "기차가 멀어지며",
+     "bpm": 54,
+     "raw_duration_sec": 195.22,
+     "trimmed_duration_sec": 191.65,
+     "used_duration_sec": 191.65,
+     "extra_tail_cut_sec": 0.0,
+     "texture": "성긴 듯 여백 많은 콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린·스트링 패드"
+    }
+   ],
+   "filename": "014-farewell-at-platform-four.mp3",
+   "relative_path": "music-library-emotional-piano-30/tracks/014-farewell-at-platform-four.mp3",
+   "status": "complete",
+   "batch": 7,
+   "duration_sec": 563.85,
+   "duration_display": "9분 24초 (563.9초)",
+   "duration_mmss": "9:23.9",
+   "codec": "mp3",
+   "sample_rate": 48000,
+   "channels": 2,
+   "bit_rate": 192000,
+   "file_size_bytes": 13533740,
+   "loudness_lufs": -15.46,
+   "loudness_range_lu": 9.0,
+   "true_peak_dbtp": -1.67,
+   "hard_clipping_samples": 0,
+   "sha256": "500403ce5cdbe90358efaad55d25b95ac40da3e762be264f5523f8bfef75b546",
+   "generated_at": "2026-12-24",
+   "generator": "music (free CLI, media-generation)",
+   "movement_count": 3,
+   "max_single_generation_sec": 200.0,
+   "assembly": {
+    "method": "3 movements (same key, same piano tone) → trim leading/trailing silence below -45 dB (0.1 s pre-roll, 0.5 s post-roll) → extra tail trim where needed (mvt I/II) → 2× equal-power (cos/sin) crossfade of 8.0 s → two-pass loudnorm (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → MP3 48 kHz/192 kbps",
+    "crossfade_sec": 8.0,
+    "crossfade_curve": "equal-power (cos/sin)",
+    "seam_times_sec": [
+     186.1,
+     372.2
+    ],
+    "seam_min_rms_db": [
+     -29.55,
+     -30.4
+    ],
+    "seam_check_window": "연결부(크로스페이드 시작) 앞 5초 ~ 크로스페이드 끝 + 3초 구간, 0.5초 RMS 최솟값",
+    "loudness_note": "무압축에 가까운 선형 다이내믹 유지(LRA 7~10 LU). 방송·음원 스트리밍 기준 -15.2 ±0.8 LUFS."
+   },
+   "generation_attempts": {
+    "014a": 1,
+    "014b": 1,
+    "014c": 1
+   },
+   "prompts": {
+    "014a": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Farewell at Platform Four'(4번 플랫폼의 작별). 1악장 'Announcement at Dusk (해 질 녘 안내 방송)'. B minor(나단조), 약 54 BPM, 4/4. 해 질 녘 4번 플랫폼에 울려 퍼지는 마지막 안내 방송처럼, 떠나야 한다는 것을 알리는 애틋하고 절제된 시작. 성긴 듯 여백이 많은 섬세한 피아노, 낮고 부드러운 왼손 아르페지오와 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 피아노가 선명하게 앞에 있고, 따뜻한 스트링 패드가 아주 은은하고 여리게 공간을 채우며 감싼다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+    "014b": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Farewell at Platform Four'(4번 플랫폼의 작별). 2악장 'Last Embrace (마지막 포옹)'. 1악장과 이어지는 같은 피아노 음색. B minor(나단조)에서 D major(라장조)로 부드럽게 열리는, 약 60 BPM, 4/4. 마지막으로 꼭 안아 주는 듯 가슴이 뜨겁게 차오르는 은은한 감정의 고조. 곡의 시작부터 부드러운 피아노 선율이 여리지만 또렷하게 시작되고, 중간에 긴 정적 없이 잔잔하게 이어지는 유려한 왼손 아르페지오와 노래하는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림. 표현력 깊은 첼로가 따뜻하고 애절한 긴 선율로 부드럽게 스웰하며 감싸 주며, 실키한 바이올린이 아주 은은하게 빛을 더한다. 현악은 강하지 않고 절제된 감정으로 피아노를 받쳐 줄 뿐이며 피아노가 확실히 주인공이다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad.",
+    "014c": "순수 연주곡, 보컬 없음, 노래 없음. 실제 어쿠스틱 녹음 질감의 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Farewell at Platform Four'(4번 플랫폼의 작별). 3악장 'The Train Disappears (기차가 멀어지며)'. 1악장과 같은 피아노 음색, D major(라장조)로 평온하게 머무는 피날레. 아주 느린 약 54 BPM, 4/4. 1악장의 선율이 부드럽게 다시 떠오르며 노래하듯 이어지고, 멀어지는 기차처럼 잔잔한 감정의 고조 후 평화롭게 마무리, 긴 잔향의 여운. 표현력 깊은 첼로와 실키한 바이올린, 따뜻한 스트링 패드가 아주 은은하고 절제된 선율로만 살짝 감싸 준다. 현악은 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로. 펠트 해머의 부드러운 타건, 나무 울림판의 공명, 페달이 이어 주는 자연스러운 잔향이 살아 있는 실제 어쿠스틱 그랜드 피아노 음색이다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 시작부터 끝까지 노래하듯 이어지는 멜로디와 부드러운 피아노의 울림이 끊김 없이 계속 이어지며, 중간에 조기 감쇠나 긴 정적 없이 마지막 화음까지 선율과 여운이 이어진다. 끝은 마지막 화음을 잔잔하게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 길이 3분 20초 정도. 장르와 분위기는 서정적 감성 피아노 클래식. recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad."
+   },
+   "structure": "3 movements, continuous suite: I (calm opening) → II (gently rising middle) → III (theme return & peaceful finale)"
   },
   {
    "number": "015",
    "category": "emotional-piano",
    "category_ko": "감성 피아노 서정 클래식",
-   "title_en": "Between Two Heartbeats",
-   "title_ko": "두 심장 박동 사이",
-   "key": "F# minor",
-   "title_status": "provisional",
-   "status": "planned"
+   "sub_mood": "바래가는 폴라로이드 녹턴",
+   "title_en": "Fading Polaroid",
+   "title_ko": "바래가는 폴라로이드",
+   "target_bpm": "60~66",
+   "meter": "4/4",
+   "key": "F major (through D minor)",
+   "instrumentation": "Concert Grand Piano (lead) + Expressive Cello (mvt I) + Expressive Cello & Silky Violin (mvt II–III)",
+   "instrumentation_ko": "콘서트 그랜드 피아노(리드) + 표현력 깊은 첼로(1악장) + 표현력 깊은 첼로·실키한 바이올린(2~3악장)",
+   "target_duration": "9:20~9:40 (약 9분 20초~40초, 3악장 모음곡)",
+   "mood": [
+    "Emotional",
+    "Nocturne",
+    "Nostalgic",
+    "Wistful",
+    "Warm"
+   ],
+   "description": "서랍 속 오래된 폴라로이드 한 장을 꺼내 든 순간, 햇살과 웃음이 서서히 빛바래며 따뜻하게 번지는 아련한 그리움의 F major 녹턴 모음곡.",
+   "movements": [
+    {
+     "movement": "I. 오래된 사진 속 햇살",
+     "movement_ko": "오래된 사진 속 햇살",
+     "bpm": 64,
+     "raw_duration_sec": 198.1,
+     "trimmed_duration_sec": 195.0,
+     "used_duration_sec": 189.5,
+     "extra_tail_cut_sec": 5.5,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    },
+    {
+     "movement": "II. 흐려지는 가장자리",
+     "movement_ko": "흐려지는 가장자리",
+     "bpm": 60,
+     "raw_duration_sec": 200.3,
+     "trimmed_duration_sec": 196.15,
+     "used_duration_sec": 192.15,
+     "extra_tail_cut_sec": 4,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    },
+    {
+     "movement": "III. 다시 빛나는 순간",
+     "movement_ko": "다시 빛나는 순간",
+     "bpm": 66,
+     "raw_duration_sec": 199.82,
+     "trimmed_duration_sec": 198.05,
+     "used_duration_sec": 198.05,
+     "extra_tail_cut_sec": 0.0,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    }
+   ],
+   "filename": "015-fading-polaroid.mp3",
+   "relative_path": "music-library-emotional-piano-30/tracks/015-fading-polaroid.mp3",
+   "status": "complete",
+   "batch": 8,
+   "duration_sec": 563.7,
+   "duration_display": "9분 24초 (563.7초)",
+   "duration_mmss": "9:23.7",
+   "codec": "mp3",
+   "sample_rate": 48000,
+   "channels": 2,
+   "bit_rate": 192000,
+   "file_size_bytes": 13530284,
+   "loudness_lufs": -15.47,
+   "loudness_range_lu": 7.2,
+   "true_peak_dbtp": -1.66,
+   "hard_clipping_samples": 0,
+   "sha256": "9158c2700d3cbfce724eeb26ec2d236f69456c33330a71555de275c64f3435e5",
+   "generated_at": "2026-12-24",
+   "generator": "music (free CLI, media-generation)",
+   "movement_count": 3,
+   "max_single_generation_sec": 200.0,
+   "assembly": {
+    "method": "3 movements (same key, same piano tone) → trim leading/trailing silence below -45 dB (0.1 s pre-roll, 0.5 s post-roll) → extra tail trim where needed (mvt I/II) → 2× equal-power (cos/sin) crossfade of 8.0 s → two-pass loudnorm (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → MP3 48 kHz/192 kbps",
+    "crossfade_sec": 8.0,
+    "crossfade_curve": "equal-power (cos/sin)",
+    "seam_times_sec": [
+     181.5,
+     365.65
+    ],
+    "seam_min_rms_db": [
+     -28.36,
+     -29.1
+    ],
+    "seam_check_window": "연결부(크로스페이드 시작) 앞 5초 ~ 크로스페이드 끝 + 3초 구간, 0.5초 RMS 최솟값",
+    "loudness_note": "무압축에 가까운 선형 다이내믹 유지(LRA 7~10 LU). 방송·음원 스트리밍 기준 -15.2 ±0.8 LUFS."
+   },
+   "generation_attempts": {
+    "015a": 1,
+    "015b": 1,
+    "015c": 1
+   },
+   "prompts": {
+    "015a": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Fading Polaroid'(바래가는 폴라로이드) 1악장 '오래된 사진 속 햇살'. 따뜻한 오후의 빛이 사진 위를 스치는 듯한 다정하고 아련한 시작. F major(바장조), 느린 약 64 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+    "015b": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Fading Polaroid'(바래가는 폴라로이드) 2악장 '흐려지는 가장자리'. 기억의 윤곽이 물처럼 번지듯 조용히 가라앉는 쓸쓸하지만 평온한 전개. D minor(라단조), 느린 약 60 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello and violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+    "015c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Fading Polaroid'(바래가는 폴라로이드) 3악장 '다시 빛나는 순간'. 빛바랜 기억이 다시 따뜻하게 피어오르며 잔잔한 감동으로 마무리되는 대목. F major(바장조), 느린 약 66 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello and violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도."
+   },
+   "structure": "3 movements, continuous suite: I (calm opening) → II (gently rising middle) → III (theme return & peaceful finale)"
   },
   {
    "number": "016",
    "category": "emotional-piano",
    "category_ko": "감성 피아노 서정 클래식",
-   "title_en": "The Garden After Rain",
-   "title_ko": "비 갠 뒤의 정원",
-   "key": "Eb major",
-   "title_status": "provisional",
-   "status": "planned"
+   "sub_mood": "비 내리는 창가의 아다지오",
+   "title_en": "Tea by the Rainy Glass",
+   "title_ko": "비 내리는 창가의 차 한 잔",
+   "target_bpm": "56~62",
+   "meter": "4/4",
+   "key": "G minor → G major (through B-flat major)",
+   "instrumentation": "Concert Grand Piano (lead) + Expressive Cello (mvt I–II) + Expressive Cello & Silky Violin (mvt III)",
+   "instrumentation_ko": "콘서트 그랜드 피아노(리드) + 표현력 깊은 첼로(1~2악장) + 표현력 깊은 첼로·실키한 바이올린(3악장)",
+   "target_duration": "9:20~9:40 (약 9분 20초~40초, 3악장 모음곡)",
+   "mood": [
+    "Emotional",
+    "Adagio",
+    "Rainy",
+    "Quiet",
+    "Warm"
+   ],
+   "description": "빗방울 맺힌 창가에 놓인 식어가는 차 한 잔, 유리창을 타고 흐르는 빗소리와 함께 마음이 잔잔히 가라앉는 창작 클래식 아다지오 모음곡.",
+   "movements": [
+    {
+     "movement": "I. 창에 맺힌 빗방울",
+     "movement_ko": "창에 맺힌 빗방울",
+     "bpm": 58,
+     "raw_duration_sec": 199.97,
+     "trimmed_duration_sec": 197.45,
+     "used_duration_sec": 197.45,
+     "extra_tail_cut_sec": 0,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    },
+    {
+     "movement": "II. 천천히 식어가는 오후",
+     "movement_ko": "천천히 식어가는 오후",
+     "bpm": 56,
+     "raw_duration_sec": 196.73,
+     "trimmed_duration_sec": 193.7,
+     "used_duration_sec": 190.2,
+     "extra_tail_cut_sec": 3.5,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    },
+    {
+     "movement": "III. 비가 그치고",
+     "movement_ko": "비가 그치고",
+     "bpm": 62,
+     "raw_duration_sec": 200.28,
+     "trimmed_duration_sec": 196.8,
+     "used_duration_sec": 196.8,
+     "extra_tail_cut_sec": 0.0,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    }
+   ],
+   "filename": "016-tea-by-the-rainy-glass.mp3",
+   "relative_path": "music-library-emotional-piano-30/tracks/016-tea-by-the-rainy-glass.mp3",
+   "status": "complete",
+   "batch": 8,
+   "duration_sec": 568.45,
+   "duration_display": "9분 28초 (568.5초)",
+   "duration_mmss": "9:28.5",
+   "codec": "mp3",
+   "sample_rate": 48000,
+   "channels": 2,
+   "bit_rate": 192000,
+   "file_size_bytes": 13644332,
+   "loudness_lufs": -15.47,
+   "loudness_range_lu": 8.2,
+   "true_peak_dbtp": -1.66,
+   "hard_clipping_samples": 0,
+   "sha256": "6cf59d7e57488531f053d8d95e4537adcd3a0aac295d7a55150726d70806076c",
+   "generated_at": "2026-12-24",
+   "generator": "music (free CLI, media-generation)",
+   "movement_count": 3,
+   "max_single_generation_sec": 200.0,
+   "assembly": {
+    "method": "3 movements (same key, same piano tone) → trim leading/trailing silence below -45 dB (0.1 s pre-roll, 0.5 s post-roll) → extra tail trim where needed (mvt I/II) → 2× equal-power (cos/sin) crossfade of 8.0 s → two-pass loudnorm (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → MP3 48 kHz/192 kbps",
+    "crossfade_sec": 8.0,
+    "crossfade_curve": "equal-power (cos/sin)",
+    "seam_times_sec": [
+     189.45,
+     371.65
+    ],
+    "seam_min_rms_db": [
+     -30.75,
+     -35.18
+    ],
+    "seam_check_window": "연결부(크로스페이드 시작) 앞 5초 ~ 크로스페이드 끝 + 3초 구간, 0.5초 RMS 최솟값",
+    "loudness_note": "무압축에 가까운 선형 다이내믹 유지(LRA 7~10 LU). 방송·음원 스트리밍 기준 -15.2 ±0.8 LUFS."
+   },
+   "generation_attempts": {
+    "016a": 1,
+    "016b": 2,
+    "016c": 1
+   },
+   "prompts": {
+    "016a": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Tea by the Rainy Glass'(비 내리는 창가의 차 한 잔) 1악장 '창에 맺힌 빗방울'. 비가 조용히 내리기 시작하는 창가의 차분하고 다정한 시작. G minor(사단조), 느린 약 58 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+    "016b": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Tea by the Rainy Glass'(비 내리는 창가의 차 한 잔) 2악장 '천천히 식어가는 오후'. 유리잔에 남은 온기가 서서히 사라지듯 시간이 조용히 흐르는 고요하고 아련한 전개. 내림나장조(B-flat major), 아주 느린 약 56 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도. 빗소리를 닮은 유리 같은 고음 아르페지오가 잔잔히 흐른다.",
+    "016c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Tea by the Rainy Glass'(비 내리는 창가의 차 한 잔) 3악장 '비가 그치고'. 빗소리가 잦아들며 따뜻한 여운을 남기고 평온하게 마무리되는 대목. G major(사장조), 느린 약 62 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello and violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도."
+   },
+   "structure": "3 movements, continuous suite: I (calm opening) → II (gently rising middle) → III (theme return & peaceful finale)"
   },
   {
    "number": "017",
    "category": "emotional-piano",
    "category_ko": "감성 피아노 서정 클래식",
-   "title_en": "Whispering Piano",
-   "title_ko": "속삭이는 피아노",
-   "key": "C minor",
-   "title_status": "provisional",
-   "status": "planned"
+   "sub_mood": "텅 빈 음악실의 아다지오",
+   "title_en": "Empty Music Room",
+   "title_ko": "텅 빈 음악실",
+   "target_bpm": "54~60",
+   "meter": "4/4",
+   "key": "A minor → A major (through D minor)",
+   "instrumentation": "Concert Grand Piano (sparse, tender, solo lead) + Silky Violin (mvt I) + Expressive Cello (mvt II) + Expressive Cello & Silky Violin (mvt III)",
+   "instrumentation_ko": "콘서트 그랜드 피아노(성긴 듯 여백 많은 솔로 리드) + 실키한 바이올린(1악장) + 표현력 깊은 첼로(2악장) + 표현력 깊은 첼로·실키한 바이올린(3악장)",
+   "target_duration": "9:20~9:40 (약 9분 20초~40초, 3악장 모음곡)",
+   "mood": [
+    "Emotional",
+    "Adagio",
+    "Sparse",
+    "Wistful",
+    "Tender"
+   ],
+   "description": "방과 후 텅 빈 음악실, 먼지 쌓인 그랜드 피아노 위로 지난 연주회의 메아리가 조용히 울리는 쓸쓸하고 깊이 감동적인 모음곡.",
+   "movements": [
+    {
+     "movement": "I. 먼지 쌓인 건반",
+     "movement_ko": "먼지 쌓인 건반",
+     "bpm": 56,
+     "raw_duration_sec": 200.21,
+     "trimmed_duration_sec": 197.45,
+     "used_duration_sec": 190.45,
+     "extra_tail_cut_sec": 7,
+     "texture": "성긴 듯 여백 많은 콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    },
+    {
+     "movement": "II. 지난 연주회의 메아리",
+     "movement_ko": "지난 연주회의 메아리",
+     "bpm": 54,
+     "raw_duration_sec": 199.22,
+     "trimmed_duration_sec": 195.45,
+     "used_duration_sec": 193.45,
+     "extra_tail_cut_sec": 2,
+     "texture": "성긴 듯 여백 많은 콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    },
+    {
+     "movement": "III. 불 꺼지기 전 마지막 선율",
+     "movement_ko": "불 꺼지기 전 마지막 선율",
+     "bpm": 60,
+     "raw_duration_sec": 197.59,
+     "trimmed_duration_sec": 194.15,
+     "used_duration_sec": 194.15,
+     "extra_tail_cut_sec": 0.0,
+     "texture": "성긴 듯 여백 많은 콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    }
+   ],
+   "filename": "017-empty-music-room.mp3",
+   "relative_path": "music-library-emotional-piano-30/tracks/017-empty-music-room.mp3",
+   "status": "complete",
+   "batch": 9,
+   "duration_sec": 562.05,
+   "duration_display": "9분 22초 (562.0초)",
+   "duration_mmss": "9:22.0",
+   "codec": "mp3",
+   "sample_rate": 48000,
+   "channels": 2,
+   "bit_rate": 192000,
+   "file_size_bytes": 13490540,
+   "loudness_lufs": -15.42,
+   "loudness_range_lu": 8.9,
+   "true_peak_dbtp": -1.67,
+   "hard_clipping_samples": 0,
+   "sha256": "4f4252d25cd3e1c2ba66b1aa9d5b944c4bf0c195572d396cd091dee2bc5a752c",
+   "generated_at": "2026-12-24",
+   "generator": "music (free CLI, media-generation)",
+   "movement_count": 3,
+   "max_single_generation_sec": 200.0,
+   "assembly": {
+    "method": "3 movements (same key, same piano tone) → trim leading/trailing silence below -45 dB (0.1 s pre-roll, 0.5 s post-roll) → extra tail trim where needed (mvt I/II) → 2× equal-power (cos/sin) crossfade of 8.0 s → two-pass loudnorm (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → MP3 48 kHz/192 kbps",
+    "crossfade_sec": 8.0,
+    "crossfade_curve": "equal-power (cos/sin)",
+    "seam_times_sec": [
+     182.45,
+     367.9
+    ],
+    "seam_min_rms_db": [
+     -28.57,
+     -30.72
+    ],
+    "seam_check_window": "연결부(크로스페이드 시작) 앞 5초 ~ 크로스페이드 끝 + 3초 구간, 0.5초 RMS 최솟값",
+    "loudness_note": "무압축에 가까운 선형 다이내믹 유지(LRA 7~10 LU). 방송·음원 스트리밍 기준 -15.2 ±0.8 LUFS."
+   },
+   "generation_attempts": {
+    "017a": 1,
+    "017b": 3,
+    "017c": 1
+   },
+   "prompts": {
+    "017a": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Empty Music Room'(텅 빈 음악실) 1악장 '먼지 쌓인 건반'. 아무도 없는 음악실에 남은 고요함과 지난날의 온기가 겹치는 잔잔한 시작. A minor(가단조), 느린 약 56 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+    "017b": "순수 연주곡, 보컬 없음, 노래 없음. 실제 그랜드 피아노 솔로가 이끄는 깊이 감동적인 서정 클래식. Emotional Piano 30 수록곡 'Empty Music Room' 2악장. 오후 수업이 끝난 뒤 고요한 교실 한쪽, 창가에 놓인 피아노가 해 질 녘의 빛을 받으며 지난 계절의 선율을 조용히 되뇌는 장면. 라단조(D minor), 아주 느린 약 54 BPM, 4/4박자. 왼손의 낮고 둥근 아르페지오, 노래하듯 길게 이어지는 오른손 선율, 7도와 9도 텐션의 포근한 화음, 긴 페달이 남기는 잔향. 표현력 깊은 첼로가 낮은 음역에서 긴 호흡으로 은은하게 받쳐 주고, 피아노는 선명하게 앞에 있다. 따뜻한 나무 콘서트홀의 넓은 공간감과 자연스러운 잔향, 맑고 부드럽고 투명한 소리. 곡의 시작부터 마지막까지 선율이 끊이지 않고 이어지며 조기에 가라앉지 않는다. 마지막 화음은 길게 울려 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 끝난다. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+    "017c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Empty Music Room'(텅 빈 음악실) 3악장 '불 꺼지기 전 마지막 선율'. 마지막 남은 불빛 아래 피아노가 조용히 노래하다 따뜻한 여운을 남기는 대목. A major(가장조), 느린 약 60 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello and violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도."
+   },
+   "structure": "3 movements, continuous suite: I (calm opening) → II (gently rising middle) → III (theme return & peaceful finale)"
   },
   {
    "number": "018",
    "category": "emotional-piano",
    "category_ko": "감성 피아노 서정 클래식",
-   "title_en": "Last Waltz of Autumn",
-   "title_ko": "가을의 마지막 왈츠",
-   "key": "G minor",
-   "title_status": "provisional",
-   "status": "planned"
+   "sub_mood": "고요한 물결의 녹턴",
+   "title_en": "Still Water Reflection",
+   "title_ko": "고요한 물결의 거울",
+   "target_bpm": "58~62",
+   "meter": "4/4",
+   "key": "D major (through B minor)",
+   "instrumentation": "Concert Grand Piano (lead) + Silky Violin (mvt I) + Expressive Cello (mvt II) + Expressive Cello & Silky Violin (mvt III)",
+   "instrumentation_ko": "콘서트 그랜드 피아노(리드) + 실키한 바이올린(1악장) + 표현력 깊은 첼로(2악장) + 표현력 깊은 첼로·실키한 바이올린(3악장)",
+   "target_duration": "9:20~9:40 (약 9분 20초~40초, 3악장 모음곡)",
+   "mood": [
+    "Emotional",
+    "Nocturne",
+    "Calm",
+    "Clear",
+    "Peaceful"
+   ],
+   "description": "바람 한 점 없는 새벽 호수에 하늘과 달빛이 거울처럼 비치는, 맑고 투명하며 깊이 평온한 D major 녹턴 모음곡.",
+   "movements": [
+    {
+     "movement": "I. 수면 위의 달빛",
+     "movement_ko": "수면 위의 달빛",
+     "bpm": 60,
+     "raw_duration_sec": 199.18,
+     "trimmed_duration_sec": 195.95,
+     "used_duration_sec": 195.95,
+     "extra_tail_cut_sec": 0,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    },
+    {
+     "movement": "II. 일렁이는 그림자",
+     "movement_ko": "일렁이는 그림자",
+     "bpm": 58,
+     "raw_duration_sec": 198.62,
+     "trimmed_duration_sec": 195.5,
+     "used_duration_sec": 195.5,
+     "extra_tail_cut_sec": 0,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    },
+    {
+     "movement": "III. 거울처럼 맑게",
+     "movement_ko": "거울처럼 맑게",
+     "bpm": 62,
+     "raw_duration_sec": 196.46,
+     "trimmed_duration_sec": 193.3,
+     "used_duration_sec": 193.3,
+     "extra_tail_cut_sec": 0.0,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    }
+   ],
+   "filename": "018-still-water-reflection.mp3",
+   "relative_path": "music-library-emotional-piano-30/tracks/018-still-water-reflection.mp3",
+   "status": "complete",
+   "batch": 9,
+   "duration_sec": 572.75,
+   "duration_display": "9분 33초 (572.8초)",
+   "duration_mmss": "9:32.8",
+   "codec": "mp3",
+   "sample_rate": 48000,
+   "channels": 2,
+   "bit_rate": 192000,
+   "file_size_bytes": 13747436,
+   "loudness_lufs": -15.45,
+   "loudness_range_lu": 8.3,
+   "true_peak_dbtp": -1.68,
+   "hard_clipping_samples": 0,
+   "sha256": "ffed81fd5beba3561c3f43e98878612380631b748fed1a343bbf58e37ed28837",
+   "generated_at": "2026-12-24",
+   "generator": "music (free CLI, media-generation)",
+   "movement_count": 3,
+   "max_single_generation_sec": 200.0,
+   "assembly": {
+    "method": "3 movements (same key, same piano tone) → trim leading/trailing silence below -45 dB (0.1 s pre-roll, 0.5 s post-roll) → extra tail trim where needed (mvt I/II) → 2× equal-power (cos/sin) crossfade of 6.0 s → two-pass loudnorm (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → MP3 48 kHz/192 kbps",
+    "crossfade_sec": 6.0,
+    "crossfade_curve": "equal-power (cos/sin)",
+    "seam_times_sec": [
+     189.95,
+     379.45
+    ],
+    "seam_min_rms_db": [
+     -37.49,
+     -33.63
+    ],
+    "seam_check_window": "연결부(크로스페이드 시작) 앞 5초 ~ 크로스페이드 끝 + 3초 구간, 0.5초 RMS 최솟값",
+    "loudness_note": "무압축에 가까운 선형 다이내믹 유지(LRA 7~10 LU). 방송·음원 스트리밍 기준 -15.2 ±0.8 LUFS."
+   },
+   "generation_attempts": {
+    "018a": 1,
+    "018b": 1,
+    "018c": 1
+   },
+   "prompts": {
+    "018a": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Still Water Reflection'(고요한 물결의 거울) 1악장 '수면 위의 달빛'. 고요한 호수 위로 달빛이 잔잔히 내려앉는 맑고 평온한 시작. D major(라장조), 느린 약 60 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+    "018b": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Still Water Reflection'(고요한 물결의 거울) 2악장 '일렁이는 그림자'. 물결이 아주 가늘게 일렁이며 비친 풍경이 흔들리는 섬세하고 애틋한 전개. B minor(나단조), 느린 약 58 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+    "018c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Still Water Reflection'(고요한 물결의 거울) 3악장 '거울처럼 맑게'. 수면이 다시 거울처럼 고요해지며 맑고 투명한 울림으로 마무리되는 대목. D major(라장조), 느린 약 62 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello and violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도."
+   },
+   "structure": "3 movements, continuous suite: I (calm opening) → II (gently rising middle) → III (theme return & peaceful finale)"
   },
   {
    "number": "019",
    "category": "emotional-piano",
    "category_ko": "감성 피아노 서정 클래식",
-   "title_en": "The Bench by the Lake",
-   "title_ko": "호숫가 벤치",
-   "key": "D major",
-   "title_status": "provisional",
-   "status": "planned"
+   "sub_mood": "안개 속 발자국의 아다지오",
+   "title_en": "Footsteps in the Mist",
+   "title_ko": "안개 속 발자국",
+   "target_bpm": "56~62",
+   "meter": "4/4",
+   "key": "F-sharp minor (through A major)",
+   "instrumentation": "Concert Grand Piano (lead) + Expressive Cello (mvt I) + Expressive Cello & Silky Violin (mvt II–III)",
+   "instrumentation_ko": "콘서트 그랜드 피아노(리드) + 표현력 깊은 첼로(1악장) + 표현력 깊은 첼로·실키한 바이올린(2~3악장)",
+   "target_duration": "9:20~9:40 (약 9분 20초~40초, 3악장 모음곡)",
+   "mood": [
+    "Emotional",
+    "Adagio",
+    "Misty",
+    "Mysterious",
+    "Hopeful"
+   ],
+   "description": "이른 아침 짙은 안개 속을 천천히 걷는 발자국 소리, 희미하지만 다정한 길 위에서 피어나는 조용한 위로의 F-sharp minor 아다지오 모음곡.",
+   "movements": [
+    {
+     "movement": "I. 안개가 걷히기 전",
+     "movement_ko": "안개가 걷히기 전",
+     "bpm": 58,
+     "raw_duration_sec": 197.42,
+     "trimmed_duration_sec": 194.0,
+     "used_duration_sec": 194.0,
+     "extra_tail_cut_sec": 0,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    },
+    {
+     "movement": "II. 안개 너머의 등불",
+     "movement_ko": "안개 너머의 등불",
+     "bpm": 56,
+     "raw_duration_sec": 200.28,
+     "trimmed_duration_sec": 197.05,
+     "used_duration_sec": 192.05,
+     "extra_tail_cut_sec": 5,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    },
+    {
+     "movement": "III. 빛이 스며드는 길",
+     "movement_ko": "빛이 스며드는 길",
+     "bpm": 62,
+     "raw_duration_sec": 200.06,
+     "trimmed_duration_sec": 197.65,
+     "used_duration_sec": 197.65,
+     "extra_tail_cut_sec": 0.0,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    }
+   ],
+   "filename": "019-footsteps-in-the-mist.mp3",
+   "relative_path": "music-library-emotional-piano-30/tracks/019-footsteps-in-the-mist.mp3",
+   "status": "complete",
+   "batch": 10,
+   "duration_sec": 567.7,
+   "duration_display": "9분 28초 (567.7초)",
+   "duration_mmss": "9:27.7",
+   "codec": "mp3",
+   "sample_rate": 48000,
+   "channels": 2,
+   "bit_rate": 192000,
+   "file_size_bytes": 13626476,
+   "loudness_lufs": -15.41,
+   "loudness_range_lu": 9.2,
+   "true_peak_dbtp": -1.59,
+   "hard_clipping_samples": 0,
+   "sha256": "ef5a03d251b9e2ffb87f16498b7f26edb5175f9c5b0d3a932504c12e737741de",
+   "generated_at": "2026-12-24",
+   "generator": "music (free CLI, media-generation)",
+   "movement_count": 3,
+   "max_single_generation_sec": 200.0,
+   "assembly": {
+    "method": "3 movements (same key, same piano tone) → trim leading/trailing silence below -45 dB (0.1 s pre-roll, 0.5 s post-roll) → extra tail trim where needed (mvt I/II) → 2× equal-power (cos/sin) crossfade of 8.0 s → two-pass loudnorm (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → MP3 48 kHz/192 kbps",
+    "crossfade_sec": 8.0,
+    "crossfade_curve": "equal-power (cos/sin)",
+    "seam_times_sec": [
+     186.0,
+     370.05
+    ],
+    "seam_min_rms_db": [
+     -31.95,
+     -37.33
+    ],
+    "seam_check_window": "연결부(크로스페이드 시작) 앞 5초 ~ 크로스페이드 끝 + 3초 구간, 0.5초 RMS 최솟값",
+    "loudness_note": "무압축에 가까운 선형 다이내믹 유지(LRA 7~10 LU). 방송·음원 스트리밍 기준 -15.2 ±0.8 LUFS."
+   },
+   "generation_attempts": {
+    "019a": 1,
+    "019b": 2,
+    "019c": 1
+   },
+   "prompts": {
+    "019a": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Footsteps in the Mist'(안개 속 발자국) 1악장 '안개가 걷히기 전'. 희뿌연 안개 속을 한 걸음씩 내딛는 조용하고 신비로운 시작. F-sharp minor(올림바단조), 느린 약 58 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+    "019b": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Footsteps in the Mist'(안개 속 발자국) 2악장 '안개 너머의 등불'. 안개 너머로 희미하게 깜빡이는 작은 불빛을 바라보며 천천히 걸어가는 듯 아련한 전개. 가장조(A major), 아주 느린 약 56 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello and violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+    "019c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Footsteps in the Mist'(안개 속 발자국) 3악장 '빛이 스며드는 길'. 안개 사이로 아침 햇살이 스며들며 따뜻한 희망으로 마무리되는 대목. F-sharp minor(올림바단조), 느린 약 62 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello and violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도."
+   },
+   "structure": "3 movements, continuous suite: I (calm opening) → II (gently rising middle) → III (theme return & peaceful finale)"
   },
   {
    "number": "020",
    "category": "emotional-piano",
    "category_ko": "감성 피아노 서정 클래식",
-   "title_en": "Lullaby for a Weary Heart",
-   "title_ko": "지친 마음을 위한 자장가",
-   "key": "Ab major",
-   "title_status": "provisional",
-   "status": "planned"
+   "sub_mood": "빌려 쓴 우산의 녹턴",
+   "title_en": "Borrowed Umbrella",
+   "title_ko": "빌려 쓴 우산",
+   "target_bpm": "60~66",
+   "meter": "4/4",
+   "key": "G major (through E minor)",
+   "instrumentation": "Concert Grand Piano (lead) + Expressive Cello (mvt I) + Expressive Cello & Silky Violin (mvt II–III)",
+   "instrumentation_ko": "콘서트 그랜드 피아노(리드) + 표현력 깊은 첼로(1악장) + 표현력 깊은 첼로·실키한 바이올린(2~3악장)",
+   "target_duration": "9:20~9:40 (약 9분 20초~40초, 3악장 모음곡)",
+   "mood": [
+    "Bittersweet",
+    "Nocturne",
+    "Rainy",
+    "Tender",
+    "Warm"
+   ],
+   "description": "비 오는 날 빌려 쓴 우산 아래 나란히 걸었던 빗길, 갚지 않고 간 우산처럼 남아 있는 다정하고 bittersweet한 기억의 G major 녹턴 모음곡.",
+   "movements": [
+    {
+     "movement": "I. 우산 하나의 폭",
+     "movement_ko": "우산 하나의 폭",
+     "bpm": 66,
+     "raw_duration_sec": 198.48,
+     "trimmed_duration_sec": 195.95,
+     "used_duration_sec": 195.95,
+     "extra_tail_cut_sec": 0,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    },
+    {
+     "movement": "II. 돌아가는 길",
+     "movement_ko": "돌아가는 길",
+     "bpm": 60,
+     "raw_duration_sec": 198.55,
+     "trimmed_duration_sec": 195.5,
+     "used_duration_sec": 190.5,
+     "extra_tail_cut_sec": 5,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    },
+    {
+     "movement": "III. 또 내리는 빗속에서",
+     "movement_ko": "또 내리는 빗속에서",
+     "bpm": 64,
+     "raw_duration_sec": 197.81,
+     "trimmed_duration_sec": 195.2,
+     "used_duration_sec": 195.2,
+     "extra_tail_cut_sec": 0.0,
+     "texture": "콘서트 그랜드 피아노(리드) + 은은한 첼로·바이올린"
+    }
+   ],
+   "filename": "020-borrowed-umbrella.mp3",
+   "relative_path": "music-library-emotional-piano-30/tracks/020-borrowed-umbrella.mp3",
+   "status": "complete",
+   "batch": 10,
+   "duration_sec": 565.65,
+   "duration_display": "9분 26초 (565.6초)",
+   "duration_mmss": "9:25.6",
+   "codec": "mp3",
+   "sample_rate": 48000,
+   "channels": 2,
+   "bit_rate": 192000,
+   "file_size_bytes": 13576940,
+   "loudness_lufs": -15.27,
+   "loudness_range_lu": 9.6,
+   "true_peak_dbtp": -1.56,
+   "hard_clipping_samples": 0,
+   "sha256": "37c11aa07fd76aa8db9ec8571742b55db453891ecee7486d4084e84ce833d22b",
+   "generated_at": "2026-12-24",
+   "generator": "music (free CLI, media-generation)",
+   "movement_count": 3,
+   "max_single_generation_sec": 200.0,
+   "assembly": {
+    "method": "3 movements (same key, same piano tone) → trim leading/trailing silence below -45 dB (0.1 s pre-roll, 0.5 s post-roll) → extra tail trim where needed (mvt I/II) → 2× equal-power (cos/sin) crossfade of 8.0 s → two-pass loudnorm (I=-15.2 LUFS, TP=-1.5 dBTP, LRA=14) → MP3 48 kHz/192 kbps",
+    "crossfade_sec": 8.0,
+    "crossfade_curve": "equal-power (cos/sin)",
+    "seam_times_sec": [
+     187.95,
+     370.45
+    ],
+    "seam_min_rms_db": [
+     -30.03,
+     -34.55
+    ],
+    "seam_check_window": "연결부(크로스페이드 시작) 앞 5초 ~ 크로스페이드 끝 + 3초 구간, 0.5초 RMS 최솟값",
+    "loudness_note": "무압축에 가까운 선형 다이내믹 유지(LRA 7~10 LU). 방송·음원 스트리밍 기준 -15.2 ±0.8 LUFS."
+   },
+   "generation_attempts": {
+    "020a": 1,
+    "020b": 1,
+    "020c": 2
+   },
+   "prompts": {
+    "020a": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Borrowed Umbrella'(빌려 쓴 우산) 1악장 '우산 하나의 폭'. 비 오는 거리, 하나의 우산 아래 나란히 걷는 다정하고 포근한 시작. G major(사장조), 느린 약 66 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+    "020b": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Borrowed Umbrella'(빌려 쓴 우산) 2악장 '돌아가는 길'. 약속했던 길을 혼자 걸으며 우산의 온기를 떠올리는 아련한 전개. E minor(마단조), 느린 약 60 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello and violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도.",
+    "020c": "순수 연주곡, 보컬 없음, 노래 없음. 콘서트 그랜드 피아노가 확실한 주인공인 깊이 감동적인 서정 솔로 피아노. 감성적이고 마음을 울리는 창작 클래식 모음곡 'Borrowed Umbrella'(빌려 쓴 우산) 3악장 '또 내리는 빗속에서'. 다시 빗방울이 떨어지기 시작하고 그 다정한 기억이 잔잔히 되살아나며 따뜻하게 마무리되는 대목. 사장조(G major), 느린 약 64 BPM, 4/4. 낮고 부드러운 왼손 아르페지오 위로 노래하듯 이어지는 오른손 멜로디, 7th와 9th 텐션의 은은한 울림, 긴 페달의 잔향, 감정을 절제한 차분한 전개. 맑고 따뜻하며 깊은 울림의 콘서트 그랜드 피아노 솔로에, real solo cello and violin가 아주 은은하고 절제된 긴 선율로 살짝 감싸 준다. 현악기는 강하지 않고 조용히 피아노를 받쳐 줄 뿐이며 피아노가 선명하게 앞에 있다. 넓은 스테레오 콘서트홀 공간감과 공기처럼 자연스러운 잔향. 탁하거나 먹먹하거나 무겁거나 날카롭지 않은 맑고 따뜻한 소리. 곡의 처음부터 끝까지 선율과 여운이 끊김 없이 이어지며 조기에 가라앉지 않고, 끝은 마지막 화음을 잔잔하게 길게 울리며 또렷한 여운을 남기고 긴 정적 없이 자연스럽게 마무리. 실제 녹음된 어쿠스틱 악기의 질감: recorded real acoustic Steinway concert grand piano with natural felt hammer attack, wooden soundboard resonance, subtle pedal sustain noise, real solo cello and violin with natural bow rosin texture and organic vibrato, captured in a warm wooden concert hall with natural room microphones, human rubato timing and breath. Strictly no synthesizer, no digital electric piano, no synthetic MIDI strings, no artificial pad. 길이 3분 20초 정도. 오른손 멜로디가 한 옥타브 위로 맑게 노래한다."
+   },
+   "structure": "3 movements, continuous suite: I (calm opening) → II (gently rising middle) → III (theme return & peaceful finale)"
   },
   {
    "number": "021",
