@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F5F1E8">
+<title>Spread Your Dreams (꿈을 펼쳐라) · 2027 화이팅</title>
+<meta name="description" content="꿈과 희망을 담은 10곡을 한 번에 들어 보세요. 올 한 해도 힘차게, 2027 화이팅!">
+<!-- Open Graph / Twitter card (KakaoTalk, SMS, SNS link previews) -->
+<meta property="og:title" content="Spread Your Dreams (꿈을 펼쳐라) · 2027 화이팅">
+<meta property="og:description" content="꿈과 희망을 담은 10곡을 한 번에 들어 보세요. 올 한 해도 힘차게, 2027 화이팅!">
+<meta property="og:image" content="https://rrobokr.github.io/rrobo/spread-your-dreams/og-cover.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="Spread Your Dreams — 꿈을 펼쳐라 · 한지 수묵 아침 하늘과 종이비행기 표지">
+<meta property="og:url" content="https://rrobokr.github.io/rrobo/spread-your-dreams/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="스타의 음악창고">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Spread Your Dreams (꿈을 펼쳐라) · 2027 화이팅">
+<meta name="twitter:description" content="꿈과 희망을 담은 10곡을 한 번에 들어 보세요. 올 한 해도 힘차게, 2027 화이팅!">
+<meta name="twitter:image" content="https://rrobokr.github.io/rrobo/spread-your-dreams/og-cover.jpg">
+<meta name="twitter:image:alt" content="Spread Your Dreams — 꿈을 펼쳐라 · 한지 수묵 아침 하늘과 종이비행기 표지">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/*
+  LOOK: one warm hanji greeting card for 2027 —
+  the Spread Your Dreams cover (hanji morning sky, paper airplane, ink ridges) at the head,
+  a small "2027 화이팅" brushed beneath it, and a quiet ten-song player to hear the whole album.
+  Ground: warm hanji paper #F5F1E8; ink navy #202838; antique gold #B08A46; warm clay #B8603F.
+*/
+:root{
+  --paper:#F5F1E8;
+  --paper-soft:#FBF8F1;
+  --card:#FDFBF6;
+  --ink:#202838;
+  --ink-soft:#5E584C;
+  --gold:#B08A46;
+  --gold-text:#7E5A1C;
+  --clay:#B8603F;
+  --clay-deep:#9A4B2E;
+  --line:rgba(176,138,70,.30);
+  --line-soft:rgba(176,138,70,.18);
+  color-scheme: light;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+html,body{min-height:100%;background:var(--paper);}
+body{
+  font-family:"Hahmlet","Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  color:var(--ink);
+  -webkit-font-smoothing:antialiased;
+  background:
+    radial-gradient(120% 70% at 50% 0%, #FBF7EC 0%, var(--paper) 55%, #EFE9DB 100%) fixed;
+}
+.wrap{
+  width:100%;max-width:640px;margin:0 auto;
+  padding:18px 18px calc(26px + env(safe-area-inset-bottom));
+}
+
+/* ---------- hero: cover, title, 2027 화이팅 ---------- */
+.hero{text-align:center;}
+.cover{
+  position:relative;width:min(74vw,300px);aspect-ratio:1/1;margin:2px auto 0;
+  border-radius:14px;overflow:hidden;
+  box-shadow:0 22px 44px -26px rgba(32,40,58,.5),0 0 0 1px rgba(176,138,70,.32);
+  background:#F1EAD9;
+}
+.cover img{display:block;width:100%;height:100%;object-fit:cover;}
+h1{
+  font-family:"Playfair Display",Georgia,"Times New Roman",serif;
+  font-weight:600;letter-spacing:.005em;
+  font-size:clamp(30px,8.6vw,42px);line-height:1.15;
+  color:var(--ink);margin-top:18px;
+}
+.kr{
+  font-family:"Hahmlet","Apple SD Gothic Neo",serif;font-weight:400;
+  font-size:clamp(14.5px,4vw,17px);letter-spacing:.34em;padding-left:.34em;
+  color:var(--ink-soft);margin-top:6px;
+}
+.cheer{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:"Hahmlet","Apple SD Gothic Neo",serif;font-weight:600;
+  font-size:clamp(17px,4.9vw,21px);letter-spacing:.10em;
+  color:var(--clay-deep);margin-top:14px;
+}
+.cheer::before,.cheer::after{
+  content:"";height:1px;width:30px;flex:none;
+  background:linear-gradient(to right,rgba(176,138,70,0),rgba(176,138,70,.8));
+}
+.cheer::after{transform:scaleX(-1);}
+
+/* ---------- player ---------- */
+.player{
+  margin-top:22px;padding:16px 16px 14px;
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:18px;
+  box-shadow:0 14px 34px -24px rgba(32,40,58,.38),0 1px 0 rgba(255,255,255,.9) inset;
+}
+.now{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-height:46px;}
+.now-title{font-weight:600;font-size:16px;letter-spacing:-.005em;color:var(--ink);line-height:1.3;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.now-sub{font-size:12.5px;color:var(--ink-soft);margin-top:3px;line-height:1.35;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.bars{display:flex;align-items:flex-end;gap:2.5px;height:18px;flex:none;padding-bottom:2px;margin-top:3px;}
+.bars i{display:block;width:2.5px;height:4px;border-radius:2px;background:var(--gold);opacity:.55;
+  transform-origin:bottom;animation:wave 1.15s ease-in-out infinite;animation-play-state:paused;}
+.bars i:nth-child(1){animation-delay:-.9s;}
+.bars i:nth-child(2){animation-delay:-.55s;}
+.bars i:nth-child(3){animation-delay:-.2s;}
+.bars i:nth-child(4){animation-delay:-.75s;}
+.bars i:nth-child(5){animation-delay:-.4s;}
+.playing .bars i{animation-play-state:running;opacity:.95;background:var(--clay-deep);}
+@keyframes wave{0%,100%{height:4px}50%{height:17px}}
+
+.track{
+  position:relative;height:22px;margin-top:9px;cursor:pointer;touch-action:none;
+  -webkit-user-select:none;user-select:none;
+}
+.track::before{
+  content:"";position:absolute;left:0;right:0;top:9px;height:4px;border-radius:4px;
+  background:rgba(176,138,70,.24);
+}
+.fill{
+  position:absolute;left:0;top:9px;height:4px;width:0%;border-radius:4px;
+  background:linear-gradient(to right,var(--gold),var(--clay));
+  pointer-events:none;
+}
+.knob{
+  position:absolute;top:3px;left:0%;width:16px;height:16px;margin-left:-8px;border-radius:50%;
+  background:var(--card);border:2px solid var(--clay);
+  box-shadow:0 2px 5px rgba(32,40,58,.25);pointer-events:none;
+  transform:scale(.82);transition:transform .12s ease;
+}
+.track.dragging .knob,.track:hover .knob{transform:scale(1);}
+.times{
+  display:flex;justify-content:space-between;margin-top:-1px;
+  font-size:11.5px;font-variant-numeric:tabular-nums;letter-spacing:.02em;color:var(--ink-soft);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+
+.controls{
+  display:flex;align-items:center;justify-content:center;gap:18px;margin-top:10px;
+}
+.ctl{
+  display:grid;place-items:center;border:0;background:transparent;color:var(--ink);
+  cursor:pointer;border-radius:50%;-webkit-touch-callout:none;
+  transition:transform .12s ease,background .2s ease,color .2s ease;touch-action:manipulation;
+}
+.ctl:active{transform:scale(.92);}
+.ctl svg{display:block;}
+.ctl.small{width:48px;height:48px;color:var(--ink-soft);}
+.ctl.small svg{width:24px;height:24px;}
+.ctl.small:hover{background:rgba(176,138,70,.12);}
+.ctl.big{
+  width:68px;height:68px;border-radius:50%;
+  background:linear-gradient(160deg,#26314A,#1B2233);
+  color:#FBF6E9;border:1.5px solid rgba(176,138,70,.85);
+  box-shadow:0 12px 22px -12px rgba(32,40,58,.65),0 1px 0 rgba(255,255,255,.25) inset;
+}
+.ctl.big svg{width:28px;height:28px;}
+.ctl.big .ico-pause{display:none;color:#F3D9A8;}
+.playing .ctl.big .ico-play{display:none;}
+.playing .ctl.big .ico-pause{display:block;}
+#shuffleBtn{position:relative;}
+#shuffleBtn.on{color:var(--clay-deep);background:rgba(184,96,63,.12);}
+#shuffleBtn.on::after{
+  content:"";position:absolute;bottom:5px;left:50%;width:4px;height:4px;margin-left:-2px;border-radius:50%;
+  background:var(--clay);
+}
+.ctl-label{font-size:10.5px;letter-spacing:.06em;color:var(--gold-text);text-align:center;margin-top:6px;}
+.ctl-wrap{display:flex;flex-direction:column;align-items:center;}
+
+/* ---------- track list ---------- */
+.list-head{
+  display:flex;align-items:baseline;justify-content:space-between;
+  margin:24px 4px 8px;
+}
+.list-head h2{
+  font-family:"Playfair Display",Georgia,serif;font-weight:600;
+  font-size:20px;letter-spacing:.005em;color:var(--ink);
+}
+.list-head span{font-size:11.5px;letter-spacing:.08em;color:var(--gold-text);}
+.tracks{list-style:none;border-top:1px solid var(--line);}
+.tracks li{border-bottom:1px solid var(--line-soft);}
+.trow{
+  display:flex;align-items:center;gap:11px;width:100%;
+  padding:10px 4px;border:0;background:transparent;text-align:left;color:inherit;
+  font:inherit;cursor:pointer;touch-action:manipulation;
+}
+.trow:active{background:rgba(176,138,70,.09);}
+.tnum{
+  flex:none;width:26px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  font-size:12px;color:var(--gold-text);letter-spacing:.02em;
+}
+.tmain{flex:1;min-width:0;}
+.tko{font-weight:600;font-size:15px;color:var(--ink);letter-spacing:-.01em;}
+.ten{font-family:"Playfair Display",Georgia,serif;font-size:13.5px;color:var(--ink-soft);margin-left:7px;letter-spacing:.01em;}
+.tstyle{
+  display:block;font-size:11.5px;color:var(--ink-soft);margin-top:3px;line-height:1.35;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.tdur{
+  flex:none;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:12px;font-variant-numeric:tabular-nums;color:var(--ink-soft);
+}
+.trow .eq{display:none;flex:none;width:14px;height:14px;}
+.tracks li.active .trow{background:rgba(184,96,63,.075);}
+.tracks li.active .tnum{color:var(--clay-deep);}
+.tracks li.active .tko{color:var(--clay-deep);}
+.tracks li.active .eq{display:block;}
+.tracks li.active .tdur{display:none;}
+.eq i{display:block;width:2px;height:5px;background:var(--clay);border-radius:1px;margin:0 auto;animation:eq 0.9s ease-in-out infinite;}
+.eq{display:flex;align-items:flex-end;gap:2px;height:14px;}
+.eq i:nth-child(1){animation-delay:-.2s;}
+.eq i:nth-child(2){animation-delay:-.5s;height:9px;}
+.eq i:nth-child(3){animation-delay:-.1s;height:6px;}
+@keyframes eq{0%,100%{height:4px}50%{height:13px}}
+.paused .eq i{animation-play-state:paused;}
+
+/* ---------- footer links ---------- */
+.links{
+  margin:22px 0 0;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;
+}
+.links a{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  min-height:40px;padding:0 15px;border:1px solid var(--line);border-radius:999px;
+  background:rgba(253,250,244,.75);text-decoration:none;color:#4A3E30;
+  font-size:12.5px;font-weight:500;letter-spacing:.02em;font-family:"Hahmlet",sans-serif;
+  transition:background .15s ease,transform .12s ease;
+}
+.links a:active{background:rgba(176,138,70,.14);transform:scale(.97);}
+.foot{
+  text-align:center;margin-top:12px;
+  font-size:10.5px;letter-spacing:.16em;color:#7A6C5A;
+}
+
+@media (min-width:700px){
+  .wrap{padding-top:30px;}
+  .cover{width:min(36vw,320px);}
+  .player{padding:18px 20px 16px;}
+  .cheer{font-size:22px;}
+}
+@media (max-width:360px){
+  .controls{gap:10px;}
+  .ctl.small{width:42px;height:42px;}
+  .ctl.big{width:62px;height:62px;}
+}
+@media (prefers-reduced-motion:reduce){
+  .bars i,.eq i{animation:none;height:10px;}
+}
+</style>
+</head>
+<body>
+<div class="wrap" id="app">
+
+  <header class="hero">
+    <figure class="cover">
+      <img src="og-cover.jpg" width="1080" height="1080" alt="Spread Your Dreams — 꿈을 펼쳐라 앨범 표지: 한지 수묵 아침 하늘과 종이비행기">
+    </figure>
+    <h1>Spread Your Dreams</h1>
+    <p class="kr">꿈을 펼쳐라</p>
+    <p class="cheer">2027 화이팅</p>
+  </header>
+
+  <section class="player" aria-label="앨범 플레이어">
+    <div class="now">
+      <div style="min-width:0">
+        <p class="now-title" id="nowTitle">꿈을 펼쳐라</p>
+        <p class="now-sub" id="nowSub">Spread Your Dreams · Full Orchestra Power Ballad</p>
+      </div>
+      <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="track" id="seek" role="slider" aria-label="재생 위치" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+      <div class="fill" id="fill"></div>
+      <div class="knob" id="knob"></div>
+    </div>
+    <div class="times"><span id="cur">0:00</span><span id="dur">3:58</span></div>
+
+    <div class="controls">
+      <div class="ctl-wrap">
+        <button class="ctl small" id="shuffleBtn" type="button" aria-label="셔플 켜기" aria-pressed="false" title="셔플">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3.5l3.2 3.2L17 9.9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.5 6.7h3.2c2 0 3.4.9 4.6 2.7l1.4 2.2c1.2 1.8 2.6 2.7 4.6 2.7h2.9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 14.1l3.2 3.2L17 20.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.5 17.3h3.2c1.2 0 2.2-.3 3-1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M14.2 8c.6-.7 1.4-1.1 2.4-1.1h3.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+        <span class="ctl-label" id="shuffleLabel">셔플 꺼짐</span>
+      </div>
+
+      <button class="ctl small" id="prevBtn" type="button" aria-label="이전 곡" title="이전 곡">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 5.5v13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M18.6 6.1v11.8a.7.7 0 0 1-1.1.6l-8.6-5.9a.7.7 0 0 1 0-1.2l8.6-5.9a.7.7 0 0 1 1.1.6z" fill="currentColor"/></svg>
+      </button>
+
+      <button class="ctl big" id="playBtn" type="button" aria-label="재생" aria-pressed="false" title="재생 / 일시정지">
+        <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.4 5.3v13.4a.8.8 0 0 0 1.2.7l10.8-6.7a.8.8 0 0 0 0-1.4L9.6 4.6a.8.8 0 0 0-1.2.7z" fill="currentColor"/></svg>
+        <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.4" y="4.8" width="4" height="14.4" rx="1.3" fill="currentColor"/><rect x="13.6" y="4.8" width="4" height="14.4" rx="1.3" fill="currentColor"/></svg>
+      </button>
+
+      <button class="ctl small" id="nextBtn" type="button" aria-label="다음 곡" title="다음 곡">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 5.5v13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M5.4 6.1v11.8a.7.7 0 0 0 1.1.6l8.6-5.9a.7.7 0 0 0 0-1.2L6.5 5.5a.7.7 0 0 0-1.1.6z" fill="currentColor"/></svg>
+      </button>
+
+      <div class="ctl-wrap" aria-hidden="true" style="visibility:hidden;">
+        <button class="ctl small" type="button" tabindex="-1"></button>
+        <span class="ctl-label"> </span>
+      </div>
+    </div>
+  </section>
+
+  <div class="list-head">
+    <h2>Tracklist</h2>
+    <span>10 SONGS · 39:34 · OP. 12</span>
+  </div>
+  <ol class="tracks" id="tracks"></ol>
+
+  <nav class="links" aria-label="스타의 음악창고 바로가기">
+    <a href="https://withstarlee.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a>
+    <a href="https://www.tiktok.com/@withstar.lee" target="_blank" rel="noopener">틱톡</a>
+    <a href="https://www.instagram.com/withstar.lee" target="_blank" rel="noopener">인스타그램</a>
+  </nav>
+
+  <p class="foot">AI Music · R.ROBO · star.lee</p>
+</div>
+
+<audio id="audio" preload="metadata" playsinline></audio>
+
+<script>
+(function(){
+  var BASE = '../music-library-spread-your-dreams-10/tracks/';
+  var TRACKS = [
+    {f:'001-spread-your-dreams.mp3', ko:'꿈을 펼쳐라',        en:'Spread Your Dreams', style:'Full Orchestra Power Ballad',        dur:'3:58'},
+    {f:'002-the-first-step.mp3',      ko:'첫걸음',            en:'The First Step',     style:'Acoustic Guitar & Percussion Pop Ballad', dur:'3:56'},
+    {f:'003-song-of-the-stars.mp3',   ko:'별의 노래',         en:'Song of the Stars',  style:'Piano & Cello Cinematic Ballad',    dur:'3:57'},
+    {f:'004-fly-higher.mp3',          ko:'저 높이 날아',      en:'Fly Higher',         style:'Bright Band Rock Ballad',           dur:'3:58'},
+    {f:'005-shine-today.mp3',         ko:'오늘도 빛나',       en:'Shine Today',        style:'R&B Soul Groove Ballad',            dur:'3:58'},
+    {f:'006-sunshine-stroll.mp3',     ko:'햇살 산책',         en:'Sunshine Stroll',    style:'Bossa Nova & Acoustic Jazz',        dur:'3:58'},
+    {f:'007-dreaming-river.mp3',      ko:'꿈꾸는 강',         en:'Dreaming River',     style:'Korean Gugak Fusion Crossover',     dur:'3:57'},
+    {f:'008-toward-the-light.mp3',    ko:'빛을 향해',         en:'Toward the Light',   style:'90s-Style Stadium Rock Anthem',     dur:'3:54'},
+    {f:'009-we-are-one.mp3',          ko:'우리는 하나',       en:'We Are One',         style:'Gospel Choir Uplifting Ballad',     dur:'3:58'},
+    {f:'010-dream-garden.mp3',        ko:'꿈꾸는 정원',       en:'Dream Garden',       style:'Whimsical Folk-Pop Anthem',         dur:'4:00'}
+  ];
+
+  var app = document.getElementById('app');
+  var audio = document.getElementById('audio');
+  var playBtn = document.getElementById('playBtn');
+  var prevBtn = document.getElementById('prevBtn');
+  var nextBtn = document.getElementById('nextBtn');
+  var shuffleBtn = document.getElementById('shuffleBtn');
+  var shuffleLabel = document.getElementById('shuffleLabel');
+  var seek = document.getElementById('seek');
+  var fill = document.getElementById('fill');
+  var knob = document.getElementById('knob');
+  var curEl = document.getElementById('cur');
+  var durEl = document.getElementById('dur');
+  var nowTitle = document.getElementById('nowTitle');
+  var nowSub = document.getElementById('nowSub');
+  var listEl = document.getElementById('tracks');
+
+  audio.setAttribute('playsinline', '');
+  audio.setAttribute('webkit-playsinline', '');
+  audio.preload = 'metadata';
+
+  var idx = 0;
+  var shuffle = false;
+  var dragging = false;
+  var raf = null;
+  var started = false;
+
+  function fmt(s){
+    if (!isFinite(s) || s < 0) s = 0;
+    var m = Math.floor(s / 60), r = Math.floor(s % 60);
+    return m + ':' + (r < 10 ? '0' : '') + r;
+  }
+
+  // ---------- build tracklist ----------
+  TRACKS.forEach(function(t, i){
+    var li = document.createElement('li');
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'trow';
+    btn.setAttribute('aria-label', (i + 1) + '번 곡 ' + t.ko + ' ' + t.en + ' 재생');
+    btn.innerHTML =
+      '<span class="tnum">' + ('0' + (i + 1)).slice(-2) + '</span>' +
+      '<span class="tmain"><span class="tko">' + t.ko + '</span><span class="ten">' + t.en + '</span>' +
+      '<span class="tstyle">' + t.style + '</span></span>' +
+      '<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>' +
+      '<span class="tdur">' + t.dur + '</span>';
+    btn.addEventListener('click', function(){
+      load(i, true);
+    });
+    li.appendChild(btn);
+    listEl.appendChild(li);
+  });
+  var items = Array.prototype.slice.call(listEl.children);
+
+  function paintActive(){
+    items.forEach(function(li, i){
+      li.classList.toggle('active', i === idx);
+    });
+  }
+
+  function updateNow(){
+    var t = TRACKS[idx];
+    nowTitle.textContent = t.ko;
+    nowSub.textContent = t.en + ' · ' + t.style;
+    durEl.textContent = t.dur;
+    paintActive();
+    updateMediaSession();
+  }
+
+  function paint(){
+    var d = audio.duration;
+    if (isFinite(d) && d > 0){
+      var t = audio.currentTime;
+      if (t > d) t = d;
+      var pct = (t / d * 100);
+      fill.style.width = pct.toFixed(2) + '%';
+      knob.style.left = pct.toFixed(2) + '%';
+      curEl.textContent = fmt(t);
+      seek.setAttribute('aria-valuenow', Math.round(pct));
+    }
+    if (!audio.paused && !audio.ended) raf = requestAnimationFrame(paint);
+  }
+
+  function setPlaying(on){
+    app.classList.toggle('playing', on);
+    app.classList.toggle('paused', !on);
+    playBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    playBtn.setAttribute('aria-label', on ? '일시정지' : '재생');
+    if (on){
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(paint);
+    } else {
+      cancelAnimationFrame(raf);
+      paint();
+    }
+    if ('mediaSession' in navigator) navigator.mediaSession.playbackState = on ? 'playing' : 'paused';
+  }
+
+  function load(i, autoplay){
+    idx = (i + TRACKS.length) % TRACKS.length;
+    var t = TRACKS[idx];
+    audio.src = BASE + t.f;
+    started = true;
+    updateNow();
+    curEl.textContent = '0:00';
+    fill.style.width = '0%';
+    knob.style.left = '0%';
+    try { audio.load(); } catch(e){}
+    if (autoplay) play();
+  }
+
+  function play(){
+    var p = audio.play();
+    if (p && typeof p.catch === 'function'){
+      p.catch(function(){
+        // a first tap blocked by the browser: the next tap on play resumes
+        setPlaying(false);
+      });
+    }
+  }
+
+  function toggle(){
+    if (audio.paused || audio.ended){
+      if (!started || !audio.src) { load(idx, true); return; }
+      if (audio.ended) { audio.currentTime = 0; }
+      play();
+    } else {
+      audio.pause();
+    }
+  }
+
+  function pickRandom(){
+    if (TRACKS.length < 2) return 0;
+    var n = Math.floor(Math.random() * (TRACKS.length - 1));
+    if (n >= idx) n += 1;
+    return n;
+  }
+
+  function next(){
+    load(shuffle ? pickRandom() : idx + 1, true);
+  }
+
+  function prev(){
+    if (audio.currentTime > 3 && !audio.paused){
+      audio.currentTime = 0;
+      return;
+    }
+    if (shuffle) { load(pickRandom(), true); return; }
+    load(idx - 1, true);
+  }
+
+  // ---------- controls ----------
+  playBtn.addEventListener('click', toggle);
+  nextBtn.addEventListener('click', next);
+  prevBtn.addEventListener('click', prev);
+  shuffleBtn.addEventListener('click', function(){
+    shuffle = !shuffle;
+    shuffleBtn.classList.toggle('on', shuffle);
+    shuffleBtn.setAttribute('aria-pressed', shuffle ? 'true' : 'false');
+    shuffleBtn.setAttribute('aria-label', shuffle ? '셔플 끄기' : '셔플 켜기');
+    shuffleLabel.textContent = shuffle ? '셔플 켜짐' : '셔플 꺼짐';
+  });
+
+  // ---------- seek (pointer + keyboard) ----------
+  function ratioFromEvent(e){
+    var r = seek.getBoundingClientRect();
+    var x = (e.clientX !== undefined ? e.clientX : 0) - r.left;
+    return Math.max(0, Math.min(1, x / r.width));
+  }
+  function seekTo(ratio){
+    var d = audio.duration;
+    if (isFinite(d) && d > 0){
+      audio.currentTime = ratio * d;
+      fill.style.width = (ratio * 100).toFixed(2) + '%';
+      knob.style.left = (ratio * 100).toFixed(2) + '%';
+      curEl.textContent = fmt(ratio * d);
+    }
+  }
+  seek.addEventListener('pointerdown', function(e){
+    dragging = true;
+    seek.classList.add('dragging');
+    try { seek.setPointerCapture(e.pointerId); } catch(err){}
+    seekTo(ratioFromEvent(e));
+    e.preventDefault();
+  });
+  seek.addEventListener('pointermove', function(e){
+    if (!dragging) return;
+    seekTo(ratioFromEvent(e));
+    e.preventDefault();
+  });
+  function endDrag(e){
+    if (!dragging) return;
+    dragging = false;
+    seek.classList.remove('dragging');
+    try { seek.releasePointerCapture(e.pointerId); } catch(err){}
+    paint();
+  }
+  seek.addEventListener('pointerup', endDrag);
+  seek.addEventListener('pointercancel', endDrag);
+  // fallback for older touch-only browsers
+  seek.addEventListener('touchstart', function(e){
+    if (window.PointerEvent) return;
+    var t = e.touches[0];
+    seekTo(ratioFromEvent(t));
+  }, {passive:true});
+  seek.addEventListener('keydown', function(e){
+    var d = audio.duration;
+    if (!isFinite(d)) return;
+    var step = e.shiftKey ? 15 : 5;
+    if (e.key === 'ArrowRight'){ seekTo(Math.min(1, (audio.currentTime + step) / d)); e.preventDefault(); }
+    if (e.key === 'ArrowLeft'){ seekTo(Math.max(0, (audio.currentTime - step) / d)); e.preventDefault(); }
+  });
+
+  // ---------- audio events ----------
+  audio.addEventListener('play', function(){ setPlaying(true); });
+  audio.addEventListener('playing', function(){ setPlaying(true); });
+  audio.addEventListener('pause', function(){ setPlaying(false); });
+  audio.addEventListener('ended', function(){
+    setPlaying(false);
+    next();               // 곡이 끝나면 다음 곡 자동 재생
+  });
+  audio.addEventListener('loadedmetadata', function(){
+    if (isFinite(audio.duration)) durEl.textContent = fmt(audio.duration);
+    paint();
+  });
+  audio.addEventListener('durationchange', function(){
+    if (isFinite(audio.duration)) durEl.textContent = fmt(audio.duration);
+  });
+  audio.addEventListener('timeupdate', function(){
+    if (audio.paused || dragging) paint();
+  });
+  audio.addEventListener('error', function(){
+    nowSub.textContent = '음악을 불러오지 못했어요. 잠시 후 다시 눌러 주세요.';
+  });
+
+  // ---------- lock-screen / media keys ----------
+  function updateMediaSession(){
+    if (!('mediaSession' in navigator) || typeof window.MediaMetadata !== 'function') return;
+    try {
+      var t = TRACKS[idx];
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: t.ko + ' (' + t.en + ')',
+        artist: 'star.lee',
+        album: 'Spread Your Dreams (OP. 12) · 2027 화이팅',
+        artwork: [
+          {src: 'og-cover.jpg', sizes: '1080x1080', type: 'image/jpeg'}
+        ]
+      });
+    } catch(e){}
+  }
+  if ('mediaSession' in navigator){
+    try {
+      navigator.mediaSession.setActionHandler('play', function(){ play(); });
+      navigator.mediaSession.setActionHandler('pause', function(){ audio.pause(); });
+      navigator.mediaSession.setActionHandler('previoustrack', prev);
+      navigator.mediaSession.setActionHandler('nexttrack', next);
+      navigator.mediaSession.setActionHandler('seekto', function(d){
+        if (d && typeof d.seekTime === 'number') audio.currentTime = d.seekTime;
+      });
+    } catch(e){}
+  }
+
+  // first paint (no network request until the first tap: src is set on play)
+  updateNow();
+  audio.src = BASE + TRACKS[0].f;
+  started = false;
+})();
+</script>
+</body>
+</html>
