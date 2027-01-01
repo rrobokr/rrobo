@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F8F4EC">
+<title>2027 새해 인사 · 스타의 음악창고</title>
+<!-- Open Graph / Twitter card (KakaoTalk, SMS, SNS link previews) -->
+<meta property="og:title" content="2027 새해 복 많이 받으세요 — 스타의 음악창고">
+<meta property="og:description" content="지나온 날들의 수고를 토닥이고, 다가오는 날들이 잔잔한 기쁨으로 채워지기를 바랍니다. 표지를 누르면 음악이 흘러요.">
+<meta property="og:image" content="https://rrobokr.github.io/rrobo/newyear-2027/og-cover.png">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="2027 새해 복 많이 받으세요 — 소나무와 매화 가지 위로 솟는 새해 해">
+<meta property="og:url" content="https://rrobokr.github.io/rrobo/newyear-2027/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="스타의 음악창고">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2027 새해 복 많이 받으세요 — 스타의 음악창고">
+<meta name="twitter:description" content="지나온 날들의 수고를 토닥이고, 다가오는 날들이 잔잔한 기쁨으로 채워지기를 바랍니다. 표지를 누르면 음악이 흘러요.">
+<meta name="twitter:image" content="https://rrobokr.github.io/rrobo/newyear-2027/og-cover.png">
+<meta name="twitter:image:alt" content="2027 새해 복 많이 받으세요 — 소나무와 매화 가지 위로 솟는 새해 해">
+<style>
+/*
+  LOOK: a single 2027 New Year hanji card you hold in your hand —
+  pine and plum branches over an ink-wash sunrise, greeting brushed onto the mist below.
+  Three things it could be: (1) a printed hanji greeting card set on a warm desk,
+  (2) a sunrise seen through a paper window, (3) an unfolded folding screen (byeongpung).
+  Fits: (1) the printed hanji card — the artwork fills the whole screen, and on a wide
+  window it sits like a postcard on a linen-desk ground, casting a soft shadow.
+  Ground: warm hanji paper #F8F4EC; ink #261F1B; bronze #9E6C2C; vermilion #C85A4A.
+  Everything is laid on the painting itself: greeting in the mist, then one warm
+  New Year blessing in Hahmlet, a small bronze-ringed play seal, the track's ink line,
+  and — small and quiet at the very foot — three plain chips leading out.
+*/
+:root{
+  --paper:#F8F4EC;
+  --ink:#261F1B;
+  --ink-soft:#5E4B3B;
+  --bronze:#9E6C2C;
+  --bronze-text:#7E5219;
+  --vermilion:#C85A4A;
+  --vermilion-deep:#A14A36;
+  color-scheme: light;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+html,body{height:100%;background:var(--paper);}
+body{
+  font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;
+  color:var(--ink);
+  -webkit-font-smoothing:antialiased;
+  overflow:hidden;
+}
+
+/* ---------- the card ---------- */
+.stage{
+  position:relative;
+  width:100%;
+  height:100vh;
+  height:100dvh;
+  overflow:hidden;
+  background:var(--paper) url("bg.jpg") 55% top / cover no-repeat;
+  cursor:pointer;
+  -webkit-user-select:none;user-select:none;
+  -webkit-touch-callout:none;
+}
+.stage::after{ /* hanji veil so the greeting and controls sit in quiet mist */
+  content:"";
+  position:absolute;inset:0;
+  background:linear-gradient(to bottom,
+    rgba(248,244,236,0) 0%,
+    rgba(248,244,236,0) 40%,
+    rgba(248,244,236,.78) 55%,
+    rgba(248,244,236,.97) 67%,
+    #F8F4EC 80%);
+  pointer-events:none;
+}
+.content{
+  position:absolute;inset:0;z-index:2;
+  display:flex;flex-direction:column;
+  overflow-y:auto;
+  -webkit-overflow-scrolling:touch;
+  padding:0 22px calc(14px + env(safe-area-inset-bottom));
+}
+.spacer{flex:1 1 35%;min-height:120px;}
+
+/* ---------- greeting, brushed in the mist ---------- */
+.greet{text-align:center;}
+.eyebrow{
+  display:flex;align-items:center;justify-content:center;gap:12px;
+  font-family:"Bodoni Moda",Georgia,serif;
+  font-size:12px;letter-spacing:.26em;font-weight:600;
+  color:#8A5A1C;
+  padding-left:.26em;
+}
+.eyebrow::before,.eyebrow::after{
+  content:"";height:1px;width:32px;flex:none;
+  background:linear-gradient(to right,rgba(158,108,44,0),rgba(158,108,44,.75));
+}
+.eyebrow::after{transform:scaleX(-1);}
+h1{
+  font-family:"Hahmlet",Georgia,serif;
+  font-weight:600;
+  font-size:clamp(29px,8.8vw,42px);
+  line-height:1.22;
+  letter-spacing:-.01em;
+  color:var(--ink);
+  margin-top:10px;
+  word-break:keep-all;
+}
+.byline{
+  font-family:"Hahmlet",Georgia,serif;
+  font-size:14.5px;letter-spacing:.05em;
+  color:var(--ink-soft);
+  margin-top:8px;
+}
+
+/* ---------- one warm New Year blessing ---------- */
+.blessing{
+  margin:14px auto 0;
+  text-align:center;
+  font-family:"Hahmlet",Georgia,serif;
+  font-weight:400;
+  font-size:clamp(14.5px,4.2vw,17px);
+  line-height:1.88;
+  letter-spacing:-.015em;
+  color:#3E3229;
+  word-break:keep-all;
+}
+
+/* ---------- the play seal + track line ---------- */
+.player{
+  margin-top:20px;
+  display:flex;align-items:center;gap:14px;
+  padding:0 4px;
+}
+.disc{
+  position:relative;flex:none;
+  width:62px;height:62px;border-radius:50%;
+  border:1.5px solid rgba(158,108,44,.85);
+  background:rgba(248,244,236,.86);
+  box-shadow:0 1px 0 rgba(255,255,255,.8) inset,0 6px 14px -8px rgba(38,31,27,.35);
+  display:grid;place-items:center;
+  color:var(--ink);
+  cursor:pointer;
+  transition:transform .12s ease, background .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+.disc:active{transform:scale(.94);}
+.disc svg{width:22px;height:22px;display:block;grid-area:1/1;}
+.disc .ico-pause{display:none;color:var(--vermilion-deep);}
+.playing .disc{
+  background:rgba(200,90,74,.10);
+  border-color:var(--vermilion);
+  box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 0 0 0 rgba(200,90,74,.35);
+  animation:sealPulse 2.2s ease-out infinite;
+}
+.playing .disc .ico-play{display:none;}
+.playing .disc .ico-pause{display:block;}
+@keyframes sealPulse{
+  0%{box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 0 0 0 rgba(200,90,74,.34);}
+  70%{box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 0 0 12px rgba(200,90,74,0);}
+  100%{box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 0 0 0 rgba(200,90,74,0);}
+}
+.player-main{flex:1;min-width:0;}
+.song-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;}
+.song{font-size:15px;font-weight:650;letter-spacing:.005em;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.song-kr{font-size:12.5px;color:var(--ink-soft);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* five quiet ink strokes that breathe while the music plays */
+.bars{display:flex;align-items:flex-end;gap:2.5px;height:16px;flex:none;padding-bottom:2px;}
+.bars i{
+  display:block;width:2.5px;height:4px;border-radius:2px;
+  background:var(--bronze);
+  opacity:.55;
+  transform-origin:bottom;
+  animation:wave 1.15s ease-in-out infinite;
+  animation-play-state:paused;
+}
+.bars i:nth-child(1){animation-delay:-.9s;}
+.bars i:nth-child(2){animation-delay:-.55s;}
+.bars i:nth-child(3){animation-delay:-.2s;}
+.bars i:nth-child(4){animation-delay:-.75s;}
+.bars i:nth-child(5){animation-delay:-.4s;}
+.playing .bars i{animation-play-state:running;opacity:.9;background:var(--vermilion-deep);}
+@keyframes wave{0%,100%{height:4px}50%{height:15px}}
+
+.track{
+  position:relative;height:3px;border-radius:3px;margin-top:9px;
+  background:rgba(158,108,44,.22);
+  overflow:hidden;
+}
+.fill{
+  position:absolute;left:0;top:0;bottom:0;width:0%;
+  border-radius:3px;
+  background:linear-gradient(to right,var(--bronze),var(--vermilion));
+}
+.times{
+  display:flex;justify-content:space-between;
+  margin-top:5px;
+  font-size:11.5px;font-variant-numeric:tabular-nums;letter-spacing:.02em;
+  color:var(--ink-soft);
+}
+.hint{
+  text-align:center;
+  font-size:12.5px;letter-spacing:.03em;
+  color:var(--bronze-text);
+  margin-top:12px;
+  transition:opacity .25s ease;
+}
+
+/* ---------- three doors out: small, quiet chips at the foot ---------- */
+.links{
+  margin:16px 0 0;
+  display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:7px;
+}
+.links a{
+  display:inline-flex;align-items:center;justify-content:center;gap:5px;
+  min-height:42px;
+  padding:0 13px;
+  border:1px solid rgba(158,108,44,.36);
+  border-radius:999px;
+  background:rgba(253,250,244,.72);
+  text-decoration:none;color:#4A3B2E;
+  font-size:12.5px;font-weight:550;letter-spacing:.01em;
+  cursor:pointer;
+  transition:background .15s ease,transform .12s ease;
+  -webkit-touch-callout:default;
+}
+.links a:active{background:rgba(158,108,44,.14);transform:scale(.97);}
+.links .em{font-size:13.5px;line-height:1;}
+
+.foot{
+  text-align:center;
+  margin-top:11px;
+  font-size:10.5px;letter-spacing:.16em;
+  color:#6B5D4F;
+}
+
+/* ---------- wide window: the card rests like a postcard on a warm linen desk ---------- */
+@media (min-width:700px){
+  html,body{overflow:auto;}
+  body{
+    min-height:100dvh;
+    display:grid;place-items:center;
+    padding:26px 24px;
+    background:
+      radial-gradient(120% 90% at 50% 0%, #EFE7D9 0%, #E7DDCB 60%, #DED2BD 100%);
+  }
+  .stage{
+    height:min(90dvh,1040px);
+    width:auto;
+    aspect-ratio:4/5;
+    max-width:92vw;
+    border-radius:12px;
+    box-shadow:0 36px 70px -36px rgba(38,31,27,.5),0 2px 0 rgba(255,255,255,.65) inset;
+  }
+  .content{padding:0 30px calc(18px + env(safe-area-inset-bottom));}
+  .spacer{flex:1 1 30%;}
+  h1{font-size:clamp(36px,3.6vw,52px);}
+  .byline{font-size:16px;}
+  .blessing{font-size:clamp(16px,1.7vw,20px);}
+  .song{font-size:16px;}
+}
+@media (max-height:640px){
+  .spacer{flex:1 1 18%;min-height:60px;}
+  .blessing{margin-top:10px;line-height:1.7;}
+  .player{margin-top:12px;}
+  .links{margin-top:12px;}
+}
+@media (prefers-reduced-motion:reduce){
+  .bars i{animation:none;height:10px;}
+  .playing .disc{animation:none;}
+}
+</style>
+</head>
+<body>
+<main class="stage" id="stage" aria-label="2027 새해 인사 카드. 누르면 음악이 재생되거나 멈춥니다.">
+  <div class="content" id="content">
+    <div class="spacer" aria-hidden="true"></div>
+
+    <header class="greet">
+      <p class="eyebrow">HAPPY NEW YEAR 2027</p>
+      <h1>새해 복 많이 받으세요</h1>
+      <p class="byline">스타의 음악창고 · star.lee</p>
+    </header>
+
+    <p class="blessing">지나온 날들의 수고를 토닥이고,<br>다가오는 날들이 잔잔한 기쁨으로<br>채워지기를 바랍니다.<br>올 한 해도 건강하고 평안하세요.</p>
+
+    <section class="player" aria-label="음악 플레이어">
+      <button class="disc" id="playBtn" type="button" aria-label="음악 재생" aria-pressed="false">
+        <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.2 5.2v13.6a.8.8 0 0 0 1.2.7l11-6.8a.8.8 0 0 0 0-1.4l-11-6.8a.8.8 0 0 0-1.2.7z" fill="currentColor"/></svg>
+        <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="3.8" height="14" rx="1.2" fill="currentColor"/><rect x="13.7" y="5" width="3.8" height="14" rx="1.2" fill="currentColor"/></svg>
+      </button>
+      <div class="player-main">
+        <div class="song-top">
+          <div style="min-width:0">
+            <p class="song">Quiet Dawn Approaching</p>
+            <p class="song-kr">고요한 새벽이 오면 · star.lee</p>
+          </div>
+          <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="track" aria-hidden="true"><div class="fill" id="fill"></div></div>
+        <div class="times"><span id="cur">0:00</span><span id="dur">2:15</span></div>
+      </div>
+    </section>
+
+    <p class="hint" id="hint" aria-live="polite">표지를 누르면 음악이 흘러요</p>
+
+    <nav class="links" aria-label="스타의 음악창고 바로가기">
+      <a href="https://withstarlee.bandcamp.com" rel="noopener"><span class="em" aria-hidden="true">🎧</span>무료 음악 듣기</a>
+      <a href="https://www.tiktok.com/@withstar.lee" rel="noopener"><span class="em" aria-hidden="true">🎵</span>틱톡</a>
+      <a href="https://www.instagram.com/withstar.lee" rel="noopener"><span class="em" aria-hidden="true">📸</span>인스타그램</a>
+    </nav>
+
+    <p class="foot">AI Music · R.ROBO · star.lee</p>
+  </div>
+</main>
+
+<audio id="audio" src="music.mp3" loop preload="auto" playsinline></audio>
+
+<script>
+(function(){
+  var audio = document.getElementById('audio');
+  var stage = document.getElementById('stage');
+  var disc = document.getElementById('playBtn');
+  var fill = document.getElementById('fill');
+  var cur = document.getElementById('cur');
+  var dur = document.getElementById('dur');
+  var hint = document.getElementById('hint');
+  var raf = null;
+  var HINT_IDLE = '표지를 누르면 음악이 흘러요';
+  var HINT_PLAY = '다시 누르면 잠시 멈춰요';
+
+  function fmt(s){
+    if (!isFinite(s) || s < 0) s = 0;
+    var m = Math.floor(s / 60), r = Math.floor(s % 60);
+    return m + ':' + (r < 10 ? '0' : '') + r;
+  }
+  function paint(){
+    var d = audio.duration;
+    if (isFinite(d) && d > 0){
+      var t = audio.currentTime;
+      if (t > d) t = d;
+      fill.style.width = (t / d * 100).toFixed(2) + '%';
+      cur.textContent = fmt(t);
+    }
+    if (!audio.paused && !audio.ended) raf = requestAnimationFrame(paint);
+  }
+  function setPlaying(on){
+    stage.classList.toggle('playing', on);
+    disc.setAttribute('aria-pressed', on ? 'true' : 'false');
+    disc.setAttribute('aria-label', on ? '음악 일시정지' : '음악 재생');
+    hint.textContent = on ? HINT_PLAY : HINT_IDLE;
+    if (on){
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(paint);
+    } else {
+      cancelAnimationFrame(raf);
+      paint();
+    }
+  }
+  function toggle(){
+    if (audio.paused || audio.ended){
+      var p = audio.play();
+      if (p && typeof p.catch === 'function'){
+        p.catch(function(){
+          hint.textContent = '한 번 더 누르면 음악이 시작돼요';
+        });
+      }
+    } else {
+      audio.pause();
+    }
+  }
+
+  // One tap anywhere on the card toggles the music; the three link rows keep their own tap.
+  stage.addEventListener('click', function(e){
+    if (e.target && e.target.closest && e.target.closest('a')) return;
+    toggle();
+  });
+
+  audio.addEventListener('play', function(){ setPlaying(true); });
+  audio.addEventListener('pause', function(){ setPlaying(false); });
+  audio.addEventListener('ended', function(){ setPlaying(false); });
+  audio.addEventListener('loadedmetadata', function(){
+    if (isFinite(audio.duration)) dur.textContent = fmt(audio.duration);
+  });
+  audio.addEventListener('timeupdate', function(){
+    if (audio.paused) paint();
+  });
+  audio.addEventListener('error', function(){
+    hint.textContent = '음악을 불러오지 못했어요';
+  });
+
+  paint();
+})();
+</script>
+</body>
+</html>
